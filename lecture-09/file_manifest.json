@@ -1,0 +1,65 @@
+{
+  "lecture": 9,
+  "files": [
+    {
+      "path": "Lecture09_prompts.txt",
+      "bytes": 3338,
+      "sha256": "48b1b4214dbd030489b477b7b56cebff1d1e3fd1f539f0dd7d213ea983530c89"
+    },
+    {
+      "path": "README.md",
+      "bytes": 21313,
+      "sha256": "44a2ec6018a83ee198df025687ae6e049c6babab7ae0ec4932513bb8bffec124"
+    },
+    {
+      "path": "chapters.txt",
+      "bytes": 416,
+      "sha256": "b3460154de3c8e15b7a54f91aa43f1761deb641726effb407665cd195f089a6b"
+    },
+    {
+      "path": "results/base_vs_lora.png",
+      "bytes": 2745321,
+      "sha256": "f92106cdaf9712a3e781a42e4b06ce559e3813f1aa791a2da93b95411359e29a"
+    },
+    {
+      "path": "results/grid_prompt1_close_portrait.png",
+      "bytes": 5364703,
+      "sha256": "debd1509a36e740103e7302e5888456b8f129cafc29dc2335e992b2c0267b0d2"
+    },
+    {
+      "path": "results/grid_prompt2_winter_park.png",
+      "bytes": 7103137,
+      "sha256": "53e50cfb6535cf01f896142f84ddf828c9d8e1ef95a5534d9005bbd022918256"
+    },
+    {
+      "path": "results/grid_prompt3_animated_captain.png",
+      "bytes": 6559888,
+      "sha256": "c428ab69838f5e6e8795dfb1d9d1c7c4287ab2218a644e691306d4484499fbcc"
+    },
+    {
+      "path": "workflows/checkpoint_grid.json",
+      "bytes": 38652,
+      "sha256": "728aa5254cf0bc8066731e955718a5554843c881fada49f9b66db329581dfa29"
+    },
+    {
+      "path": "workflows/lora_training_start.json",
+      "bytes": 1774,
+      "sha256": "005c5509286f113902e49dd21950bca4da174dc9d4671c7de88cc829017ff1a4"
+    },
+    {
+      "path": "workflows/ohwx_lora_training.json",
+      "bytes": 9798,
+      "sha256": "8325a9f223a3d247793d8b258b3bcaa6152dc2b1a1600d02b82ff0d819f854ca"
+    },
+    {
+      "path": "workflows/ohwx_lora_use.json",
+      "bytes": 12319,
+      "sha256": "2bd7cfb09ca98a82fa744a7de343c0ea91c2efc851ec3f9fb96cb2418bdad56b"
+    },
+    {
+      "path": "workflows/zimage_turbo_lecture2.json",
+      "bytes": 6955,
+      "sha256": "e4eddf739bf5a487c2948334f652b4ae823eaf2e8ed5127363f7b252fce610ea"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Lecture 9 prompts
+
+1. Baseline prompt (Z-Image Turbo, before any training):
+full body studio photograph of ohwx man wearing an amazing suit with full-length trousers, standing alone in front of a plain light grey studio backdrop, looking at the camera, soft studio lighting, sharp focus
+
+2. Test prompt one (close studio portrait):
+close headshot portrait photograph of ohwx man wearing a super expensive white suit, a light blue shirt and a black tie in a photo studio, hdr lighting. The studio backdrop is a rich, deep black that makes the white suit pop dramatically. Professional lighting creates a perfect balance of highlights and shadows, accentuating his facial features. The suit is impeccably tailored, with subtle textures visible in the fabric. His tie is made of the finest silk, with a subtle pattern that catches the light. His expression is one of confident professionalism.
+
+3. Test prompt two (winter portrait in a city park):
+A crisp, outdoor winter portrait of ohwx man in a city park, designed to feel refreshing and composed; he stands near a snow-dusted pathway lined with bare trees, hands tucked casually into the pockets of a dark wool overcoat, a soft scarf wrapped neatly around his neck, looking toward the camera with a gentle, relaxed smile; he wears a knit beanie and full-length dark trousers, his breath just visible in the cold air; the background shows softly blurred snow, trees, and distant park lights, the park empty with no other people, lending a serene atmosphere; lighting is primarily overcast natural light acting as a giant softbox, subtly enhanced by a portable reflector at camera-right to bring a bit more light into the shadow side of his face; captured on a Nikon Z9 with an 85mm f/1.8 lens at f/2, ISO 200, 1/400s, producing a clean, soft portrait with cool tones balanced by warm skin.
+
+4. Test prompt three (3D animated film character):
+A 3D animated film character of ohwx man, stylized CGI render in the style of a modern family animation movie; he is a friendly sea captain standing on the deck of a wooden ship, wearing a navy blue captain's coat with gold buttons, full-length trousers and boots, one hand on the ship's wheel, smiling warmly; exaggerated stylized proportions, smooth skin shading, big expressive eyes, soft global illumination, vibrant colors, ocean and sunset sky in the background, highly detailed 3D render, not a photograph.
+
+5. Final prompt (beside a car at dusk):
+A polished, aspirational portrait of ohwx man beside a luxury car at dusk, built to suggest success and refined taste; he leans casually against the driver-side door of a sleek dark sedan, arms loosely crossed, one ankle resting over the other, looking toward the camera with a composed, self-assured smile; he wears a tailored dark blue suit with a white dress shirt, no tie, and a slim leather belt, along with a subtle metal watch; the background shows a modern cityscape with building lights beginning to glow, rendered softly out of focus, while the car's glossy surfaces reflect ambient light; lighting includes a large softbox key at camera-left angled to sculpt his face and the side of the car, and natural ambient blue-hour light filling the rest; photographed on a Canon EOS R with a 35mm f/1.4 lens at f/2, ISO 800, 1/125s, creating a cinematic, lifestyle image.

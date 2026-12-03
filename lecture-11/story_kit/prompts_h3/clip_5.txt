@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is Eric Cartman in <Picture 1>, preserving the familiar cyan-and-yellow beanie, red coat, yellow mittens, round child proportions, smug expression, and self-appointed consultant behavior.
+<Subject 2> is Donald Trump in <Picture 2>, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, and boastful stage gestures; only the character himself is taken from <Picture 2>, and the clip's own set is described in detailed_description.
+<Subject 3> is Kyle Broflovski in <Picture 3>, preserving the familiar green ushanka, orange coat, green mittens, compact child proportions, and incredulous skeptical expression.
+<Audio 1> is the high nasal voice-timbre, smug rhythm, and punchy comic delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+<Audio 2> is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+<Audio 3> is the clear high voice-timbre, incredulous skeptical rhythm, and crisp delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] A fan-made South Park political satire on a town-hall stage shows <Subject 1> unveiling an off-ramp diagram for <Subject 2> while <Subject 3> notices that the road points directly over a cliff. Newly generated dialogue follows <Audio 1>, <Audio 2>, and <Audio 3>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - cyan-and-yellow beanie, red coat, yellow mittens, round proportions, smug expression, and consultant behavior remain consistent.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, and boastful stage gestures remain consistent.
+<Subject 3> (appears in [Shot 1], [Shot 3]): fully_preserved - green ushanka, orange coat, green mittens, child proportions, and incredulous skeptical expression remain consistent.
+<Audio 1>: reference - its high nasal timbre, smug rhythm, and punchy comic delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 2>: reference - its low-mid nasal timbre, emphatic cadence, and clipped boastful delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 3>: reference - its clear high timbre, incredulous skeptical rhythm, and crisp delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video uses polished fan-made South Park cut-paper animation, thick outlines, limited mouth flaps, tiny abrupt movements, and brisk television-comedy timing. The 16:9 town-hall stage keeps Donald Trump at a podium, Eric Cartman beside a red curtain, Kyle Broflovski below the stage, and a large foam-board highway diagram readable at once. The diagram contains only a roadway, a bright green curved arrow, and a cartoon cliff edge, with no labels. All dialogue is quick, intelligible, and handed off with almost no pause. The approving snort-laugh after the final line lasts under 0.6 seconds and never overlaps speech.
+[Shot 1] A medium-wide shot shows <Subject 1>, Eric Cartman, gripping the curtain rope while <Subject 2>, Donald Trump, waits proudly at the podium and <Subject 3>, Kyle Broflovski, watches from the floor. Using only the voice characteristics referenced from <Audio 1>, <Subject 1> (S1) yanks the curtain and says briskly: <d>[English] Donald Trump, your off-ramp is ready.</d> Eric Cartman's mouth closes as the curtain reveals the green arrow curving directly over the cliff.
+[Shot 2] At 00:02.350, the camera cuts to Donald Trump beside the diagram. Using only the voice characteristics referenced from <Audio 2>, <Subject 2> (S2) spreads both hands and says rapidly: <d>[English] Greatest off-ramp ever. Nobody exits better.</d> Donald Trump's mouth closes on a proud grin.
+[Shot 3] At 00:05.150, the camera cuts to Kyle Broflovski in the foreground, keeping the cliff diagram visible behind. Using only the voice characteristics referenced from <Audio 3>, <Subject 3> (S3) points upward and says immediately: <d>[English] It points at a cliff.</d> Kyle Broflovski's mouth closes. Donald Trump (S2) leans around the podium and, using the same <Audio 2>-guided voice, replies in one clipped beat: <d>[English] Zero traffic.</d> Donald Trump's mouth closes. Guided by <Audio 1>, Eric Cartman (S1) gives one short nasal approving snort-laugh lasting under 0.6 seconds, then nods as if taking notes while Kyle Broflovski stares directly toward the audience and the foam board wobbles once.
+
+overall_soundscape:
+Dry town-hall room tone, a curtain-ring rattle, foam-board wobble, light podium handling, and clean close dialogue remain crisp. Eric Cartman's brief nasal snort-laugh lands after Donald Trump's final line while Kyle Broflovski remains silent, followed by one tiny audience cough during the stare.
+
+non_diegetic_music:
+The same original score expands into mock-epic theatrical brass, marching snare, pizzicato strings, bassoon, tuba, and a brief wordless choir accent on the curtain reveal. It ducks under dialogue, swells for Donald Trump's final claim, then collapses into a descending bassoon and muted cymbal choke while Eric Cartman's laugh lands; no recognizable existing melody.

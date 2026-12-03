@@ -1,0 +1,121 @@
+{
+  "updated_on": "2026-11-29",
+  "files": [
+    {
+      "file": "1_Donald_Trump.jpg",
+      "character": "Donald Trump",
+      "creator": "Reuben on Idyllic",
+      "source_page": "https://us.idyllic.app/gen/trump-south-park-92223",
+      "image_url": "https://files.idyllic.app/files/static/1504620",
+      "retrieved_on": "2026-11-29",
+      "format": "JPEG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "c9c10bd85f45b2349be26cdc6502d89a2ae32c600953a22231df98172cb792fb",
+      "note": "Full-body illustrated reference: navy suit, red tie, flag pin; the picture keeps a snowy town background with a wooden \"SOUTH PARK\" sign, which prompts must mark as weak_reference. Replaces the 1024 px file in earlier_record (2026-11-29).",
+      "earlier_record": {
+        "file": "1_Donald_Trump.jpg",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "ae1436c224f2dfa8b00fa2929937c101536864a3aa2d4f3e5db014ffeb5b126c"
+      }
+    },
+    {
+      "file": "2_Eric_Cartman_square.png",
+      "character": "Eric Cartman",
+      "creator": "South Park Studios",
+      "source_page": "https://www.southparkstudios.com/w/index.php/Eric_Cartman",
+      "image_url": "https://images.paramount.tech/path/mgid:file:gsp:entertainment-assets:/sps/shared/characters/kids/eric-cartman.png",
+      "retrieved_on": "2026-11-29",
+      "format": "PNG",
+      "width": 977,
+      "height": 977,
+      "mode": "RGB",
+      "sha256": "78346c9b2c0482404ece94f3968ef87f25e0824c9c2199fec75b8238b09b758d",
+      "note": "Square full-body version on white of the official artwork in earlier_record (the same drawing, re-framed by the user on 2026-11-29).",
+      "earlier_record": {
+        "file": "2_Eric_Cartman.png",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "e1d04a93ff1799c4efafcea582feab525969c19717193329ba3e888d49c711dc"
+      }
+    },
+    {
+      "file": "3_Kyle_Broflovski_square.png",
+      "character": "Kyle Broflovski",
+      "creator": "South Park Studios",
+      "source_page": "https://www.southparkstudios.com/w/index.php/Kyle_Broflovski",
+      "image_url": "https://images.paramount.tech/path/mgid:file:gsp:entertainment-assets:/sps/shared/characters/kids/kyle-broflovski.png",
+      "retrieved_on": "2026-11-29",
+      "format": "PNG",
+      "width": 928,
+      "height": 928,
+      "mode": "RGB",
+      "sha256": "c1d61d183e57a38bbaeb0b9aeccdd27b6b09d03c7b3a36cca83ce1a316393bcf",
+      "note": "Square full-body version on white of the official artwork in earlier_record (the same drawing, re-framed by the user on 2026-11-29).",
+      "earlier_record": {
+        "file": "3_Kyle_Broflovski.png",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "b4f20aebd068876c4021085a1ae0af989f82aae7200af567a4df05bb729fd2ac"
+      }
+    },
+    {
+      "file": "4_Randy_Marsh_square.png",
+      "character": "Randy Marsh",
+      "creator": "South Park Studios",
+      "source_page": "https://www.southparkstudios.com/w/index.php/Randy_Marsh",
+      "image_url": "https://images.paramount.tech/path/mgid:file:gsp:entertainment-assets:/sps/shared/characters/adults/randy-marsh.png",
+      "retrieved_on": "2026-11-29",
+      "format": "PNG",
+      "width": 1040,
+      "height": 1040,
+      "mode": "RGB",
+      "sha256": "4d637c948d85f932003ae8e11dc27ac4ae1fbebb4f7dea1ee9979ad0d4806674",
+      "note": "Square full-body version on white of the official artwork in earlier_record (the same drawing, re-framed by the user on 2026-11-29).",
+      "earlier_record": {
+        "file": "4_Randy_Marsh.png",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "ee9484902cbfe7d47ee590a49af29dab3085d119bcb7752cac48c93fbb12aebf"
+      }
+    },
+    {
+      "file": "5_Stan_Marsh_square.png",
+      "character": "Stan Marsh",
+      "creator": "South Park Studios",
+      "source_page": "https://www.southparkstudios.com/w/index.php/Stan_Marsh",
+      "image_url": "https://images.paramount.tech/path/mgid:file:gsp:entertainment-assets:/sps/shared/characters/kids/stan-marsh.png",
+      "retrieved_on": "2026-11-29",
+      "format": "PNG",
+      "width": 1029,
+      "height": 1029,
+      "mode": "RGB",
+      "sha256": "65e42a897c44aea4420254a95bb91abd6874bd6b7f67d79acfb2f1f57462509f",
+      "note": "Square full-body version on white of the official artwork in earlier_record (the same drawing, re-framed by the user on 2026-11-29).",
+      "earlier_record": {
+        "file": "5_Stan_Marsh.png",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "ce22ea44e826830e8ad7e7a97b756c0ef7be09c011684c9fe9f05dcb1605a03f"
+      }
+    }
+  ],
+  "count": 5,
+  "retrieved_but_not_in_kit": [
+    {
+      "file": "1_Donald_Trump_South_Park.png",
+      "character": "Donald Trump",
+      "creator": "South Park Studios",
+      "source_page": "https://southpark.cc.com/w/index.php/Donald_J._Trump",
+      "image_url": "https://images.paramount.tech/path/mgid:file:gsp:entertainment-assets:/sps/shared/characters/adults/politics-donaldJTrump-cc.png?height=1080",
+      "retrieved_on": "2026-11-29",
+      "format": "PNG",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "59da356640aff617976cad6524f21ed0474aa0319406acbd9cbb45e385d8db9b",
+      "note": "Official Season 27 alternate with a photographic face on an animated body. The CDN URL requests a height of 1080 px."
+    }
+  ]
+}

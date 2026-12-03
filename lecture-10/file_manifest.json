@@ -1,0 +1,100 @@
+{
+  "lecture": 10,
+  "files": [
+    {
+      "path": "Lecture10_prompts.txt",
+      "bytes": 2030,
+      "sha256": "58a55e1ea74699aa6bdd169484f8ee17795002a0a71dace207970030c3ba914e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3753,
+      "sha256": "211670cfcb7f8cd0270130fe2047e4acbf9c9b1b50e89fffacffb26da8e30533"
+    },
+    {
+      "path": "chapters.txt",
+      "bytes": 618,
+      "sha256": "cc1975b9d4ce8f822f92969d161f3276887ddcf0c4cdf68180b3aa62fd39c29a"
+    },
+    {
+      "path": "inputs/explorer_hilltop.png",
+      "bytes": 1534008,
+      "sha256": "5160823686c0f4a66d416624db9c5f1c476c9beae4e464b2c713750a1949df2e"
+    },
+    {
+      "path": "inputs/explorer_platform.png",
+      "bytes": 1774344,
+      "sha256": "1f412cccf79ba6d9a61766833fead55e832dc77248d917e33421a7db41eddaab"
+    },
+    {
+      "path": "inputs/explorer_workshop.png",
+      "bytes": 1783335,
+      "sha256": "f6d5a833fa41b0c9f77416ab391716a21f734892159be9044ce969631301fc87"
+    },
+    {
+      "path": "tools/benchmark_log.csv",
+      "bytes": 3855,
+      "sha256": "a6a142b39b2daf1cd6cfa0f1a75caffeb57542629b74f625034b6b3679744e6f"
+    },
+    {
+      "path": "tools/run_comfyui_small_vram.bat",
+      "bytes": 357,
+      "sha256": "5a3e5919a3128039aca90743397fc66664fec65f0140b5b77422b2296035d0ba"
+    },
+    {
+      "path": "tools/vram_monitor.bat",
+      "bytes": 347,
+      "sha256": "bfda205b0143d60442af3841d738b5926761b064a73d57942481f5d635283aaa"
+    },
+    {
+      "path": "tools/vram_monitor.py",
+      "bytes": 11489,
+      "sha256": "c1210c6612acf426b141cba04f5863b622af8ca03fde81f3f34fc8c04544d0a7"
+    },
+    {
+      "path": "workflows/lecture10_compare.json",
+      "bytes": 328,
+      "sha256": "9694af70d0c2416ed6c903a221f09af7b215338320e03b65098d2405258138e2"
+    },
+    {
+      "path": "workflows/lecture10_decode.json",
+      "bytes": 328,
+      "sha256": "5911d87a6f55565c5197cbdecc199883c784bef3177d2044eb9e091d2183ea51"
+    },
+    {
+      "path": "workflows/lecture10_precision_grid.json",
+      "bytes": 8930,
+      "sha256": "ec69548ae0c180f84c95eeb3508deded7a3f5c685e7e52ecd4af7dd4d6dd9f85"
+    },
+    {
+      "path": "workflows/lecture10_start.json",
+      "bytes": 328,
+      "sha256": "23094136b2748c11780fc89f08fa563ec332de464db06503d06a3ffd5d816bed"
+    },
+    {
+      "path": "workflows/lecture10_time_axis.json",
+      "bytes": 328,
+      "sha256": "09395ca682fb30336aabfa22d62360b3dba69f52dfc85d92de0ccef455de93a3"
+    },
+    {
+      "path": "workflows/video_minimax_h3_t2v.json",
+      "bytes": 68573,
+      "sha256": "8149b64db94375cd01a7d46da0b4a4c7349d83dedf6b5e1026b460e5e202626f"
+    },
+    {
+      "path": "workflows/video_wan2_2_14B_t2v.json",
+      "bytes": 81398,
+      "sha256": "ada4bacff1ae0889d0ee58e8dd36d7879d2d6a63d9f7430a536a84f4a45cd084"
+    },
+    {
+      "path": "workflows/video_wan2_2_5B_ti2v.json",
+      "bytes": 15099,
+      "sha256": "8f761d02dfd52fb769249cf240d04bdfb23c8bd722662828572362b98fc77ec6"
+    },
+    {
+      "path": "workflows/wan5b_block_swap.json",
+      "bytes": 12042,
+      "sha256": "d775ef081e1cbd208fc4da4db5882b9666dfb92787ef27434d3f49991f2a293b"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+0:00 Train your own LoRA inside ComfyUI: the result
+0:47 Update ComfyUI before the training
+1:54 Should you train at all?
+2:48 Dataset autopsy: what a bad dataset teaches
+5:23 Z Image Base: the model to train on
+6:23 Build the training graph: dataset and caption
+11:08 Start the training and read its progress
+15:21 Loss is not the judge
+19:28 Use the LoRA in a clean workflow
+20:21 What you take with you

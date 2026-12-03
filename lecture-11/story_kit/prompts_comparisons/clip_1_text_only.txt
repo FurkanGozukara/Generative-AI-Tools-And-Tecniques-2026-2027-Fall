@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is Donald Trump, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, small accordion-like hand gestures, and boastful podium mannerisms.
+<Subject 2> is Kyle Broflovski, preserving the familiar green ushanka, orange coat, green mittens, compact child proportions, and alert skeptical expression.
+<Subject 3> is Eric Cartman, preserving the familiar cyan-and-yellow beanie, red coat, yellow mittens, round child proportions, and smug self-satisfied expression.
+<Subject 4> is Stan Marsh, preserving the familiar blue-and-red beanie, brown coat, red mittens, compact child proportions, and dry deadpan expression.
+<Audio 1> is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+<Audio 2> is the clear high voice-timbre, urgent skeptical rhythm, and crisp delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+<Audio 3> is the high nasal voice-timbre, smug rhythm, and punchy comic delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] A fan-made South Park political satire at the snowy school-bus stop shows <Subject 1> boasting from a shelter television while <Subject 2>, <Subject 3>, and <Subject 4> react to the missile-stockpile claim. Newly generated English dialogue follows only the voice characteristics of <Audio 1>, <Audio 2>, and <Audio 3>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, compact cut-paper proportions, and emphatic hand behavior remain consistent.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - green ushanka, orange coat, green mittens, child proportions, and skeptical expression remain consistent.
+<Subject 3> (appears in [Shot 2], [Shot 3]): fully_preserved - cyan-and-yellow beanie, red coat, yellow mittens, round proportions, and smug expression remain consistent.
+<Subject 4> (appears in [Shot 2], [Shot 3]): fully_preserved - blue-and-red beanie, brown coat, red mittens, and deadpan expression remain consistent.
+<Audio 1>: reference - its low-mid nasal timbre, emphatic cadence, and clipped delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 2>: reference - its clear high timbre, urgent skeptical rhythm, and crisp delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 3>: reference - its high nasal timbre, smug rhythm, and punchy comic delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video is a polished fan-made South Park parody using flat 2D construction-paper cutout animation, thick black outlines, simple geometric bodies, flat winter colors, limited mouth flaps, tiny abrupt arm motions, and broadcast-clean timing. The 16:9 framing keeps the bus shelter television and all three children readable. Every spoken line is fast but intelligible, delivered near a brisk television-comedy pace with immediate handoffs, no long dramatic pauses, and each mouth closing cleanly before the next speaker begins. Comedy reactions stay compact: every laugh or snort lasts about 0.35–0.65 seconds, begins only after the preceding mouth closes, and never covers dialogue.
+[Shot 1] A medium close-up fills the frame with a small television bolted inside the snowy bus shelter. <Subject 1>, Donald Trump, stands at a cartoon podium against an abstract icon-only military map. Wind-driven snow crosses the glass behind the television. Using only the voice characteristics referenced from <Audio 1>, <Subject 1> (S1) leans toward the microphone and says rapidly: <d>[English] The Iran war ends pretty soon. We have tremendous missiles.</d> Donald Trump's mouth closes immediately, and Donald Trump gives two compact accordion-like hand gestures.
+[Shot 2] At 00:03.200, the camera cuts to a balanced medium-wide reaction shot. <Subject 2>, Kyle Broflovski, stands center-left; <Subject 3>, Eric Cartman, stands center-right holding a toy rocket; and <Subject 4>, Stan Marsh, stands at frame left with his mouth closed. Using only the voice characteristics referenced from <Audio 2>, <Subject 2> (S2) points one mitten toward the television and says briskly: <d>[English] The precision ones are almost gone.</d> Kyle Broflovski's mouth closes as Eric Cartman immediately raises the toy rocket.
+[Shot 3] At 00:05.450, the camera cuts slightly closer on Eric Cartman while Kyle Broflovski and Stan Marsh remain visible. Using only the voice characteristics referenced from <Audio 3>, <Subject 3> (S3) aims the toy rocket at the television and replies without a pause: <d>[English] Then launch the inaccurate peace ones.</d> Eric Cartman's mouth closes; Eric Cartman presses the toy button, producing a weak party-horn squeak as a tiny white flag droops from the rocket nose. Guided by <Audio 3>, Eric Cartman (S3) releases one short nasal self-satisfied snort-laugh lasting about half a second. Kyle Broflovski and Stan Marsh do not laugh; they turn toward Eric Cartman in synchronized deadpan disbelief and hold the reaction through the final frame; Stan Marsh keeps his mouth closed throughout.
+
+overall_soundscape:
+Dry winter wind, faint distant road noise, boots shifting in snow, low television-speaker hiss, and clean close dialogue remain clearly separated. The toy rocket ends with one pathetic party-horn squeak and a light paper flap, followed immediately by Eric Cartman's brief nasal snort-laugh; Kyle Broflovski and Stan Marsh remain silent for the final stare.
+
+non_diegetic_music:
+An original theatrical cartoon-satire score at roughly 112 BPM uses pizzicato strings, clarinet, bassoon, tuba, marching snare, and a cheap toy-keyboard accent. A recurring four-note mock-heroic motif runs quietly under the opening, ducks well beneath every spoken line and the laugh, then answers the party-horn with a brief woodwind-and-tuba punchline sting; do not reproduce any recognizable existing television or film melody.

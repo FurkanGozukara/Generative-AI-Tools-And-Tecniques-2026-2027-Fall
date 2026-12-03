@@ -1,0 +1,300 @@
+{
+  "lecture": 11,
+  "files": [
+    {
+      "path": "Lecture11_prompts.txt",
+      "bytes": 1086,
+      "sha256": "7256c77938f8431ebf7ac89171d6e83199ee7a548cb4a99b35fc3f0c21b05a3a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3717,
+      "sha256": "c80a84920316448db25775b3e8aa268ca64b70427cc18c2cedf38aa3fa168579"
+    },
+    {
+      "path": "chapters.txt",
+      "bytes": 577,
+      "sha256": "35457ca2a5e325f24bca57d58a228d95842bfb6d4f5b62a67b18a8e36fb9b10d"
+    },
+    {
+      "path": "story_kit/README.txt",
+      "bytes": 1823,
+      "sha256": "8dbd4456f42e2742f317d6c8d726c1893caf1a01376b7b87bbdf67a432f75ebb"
+    },
+    {
+      "path": "story_kit/REFERENCE_MAP.txt",
+      "bytes": 6174,
+      "sha256": "3de0e2b6f761725d7fdd39e179a29bd59c722dfd3628e5f2b9600f3b25c451d7"
+    },
+    {
+      "path": "story_kit/images/1_Donald_Trump.jpg",
+      "bytes": 420421,
+      "sha256": "c9c10bd85f45b2349be26cdc6502d89a2ae32c600953a22231df98172cb792fb"
+    },
+    {
+      "path": "story_kit/images/2_Eric_Cartman_square.png",
+      "bytes": 783628,
+      "sha256": "78346c9b2c0482404ece94f3968ef87f25e0824c9c2199fec75b8238b09b758d"
+    },
+    {
+      "path": "story_kit/images/3_Kyle_Broflovski_square.png",
+      "bytes": 674294,
+      "sha256": "c1d61d183e57a38bbaeb0b9aeccdd27b6b09d03c7b3a36cca83ce1a316393bcf"
+    },
+    {
+      "path": "story_kit/images/4_Randy_Marsh_square.png",
+      "bytes": 435150,
+      "sha256": "4d637c948d85f932003ae8e11dc27ac4ae1fbebb4f7dea1ee9979ad0d4806674"
+    },
+    {
+      "path": "story_kit/images/5_Stan_Marsh_square.png",
+      "bytes": 661256,
+      "sha256": "65e42a897c44aea4420254a95bb91abd6874bd6b7f67d79acfb2f1f57462509f"
+    },
+    {
+      "path": "story_kit/prompts_comparisons/clip_1_ltx.txt",
+      "bytes": 2382,
+      "sha256": "05e78a80a601e3c762d7af6dde9610a344498897b5780786141c458500a13139"
+    },
+    {
+      "path": "story_kit/prompts_comparisons/clip_1_plain.txt",
+      "bytes": 1018,
+      "sha256": "7860209f170caeb449ed4b87ecd21446117266772f804f26263f5bbb7bd2b71d"
+    },
+    {
+      "path": "story_kit/prompts_comparisons/clip_1_text_only.txt",
+      "bytes": 6253,
+      "sha256": "5af7da491393744595dbce348cd90d60fa28229d440e77bb271a6672c3eb39e7"
+    },
+    {
+      "path": "story_kit/prompts_h3/clip_1.txt",
+      "bytes": 6428,
+      "sha256": "6ba7502fd37ce7b1ba3ad53326acb2c087a15b2987641244759862dfd3c73106"
+    },
+    {
+      "path": "story_kit/prompts_h3/clip_2.txt",
+      "bytes": 5905,
+      "sha256": "7cf123420099d93c1a4664fe86b2f44f8f73068c2836657a82dd7c805e894c6d"
+    },
+    {
+      "path": "story_kit/prompts_h3/clip_3.txt",
+      "bytes": 5583,
+      "sha256": "93ca923210daca1fafc5a893fe03a8916b2929ed304e796b954aa449067bdfb9"
+    },
+    {
+      "path": "story_kit/prompts_h3/clip_4.txt",
+      "bytes": 5979,
+      "sha256": "c817130c6b6f17f15825660c1643112688cc88e4d30bb0811eccce44acd0089b"
+    },
+    {
+      "path": "story_kit/prompts_h3/clip_5.txt",
+      "bytes": 5481,
+      "sha256": "3b39cfdd41f2ec37d97a899b6f67696fcc76e1cc647ceb7de0f4617d01ba4237"
+    },
+    {
+      "path": "story_kit/prompts_h3/clip_6.txt",
+      "bytes": 6460,
+      "sha256": "987921727683a6e315785b59b54f5eb9b79ec10d3436c5e55d7836dff2a4b1c2"
+    },
+    {
+      "path": "story_kit/prompts_original/16x9/1.txt",
+      "bytes": 6117,
+      "sha256": "4ed6fbb20c6d18a9c1a01378270d7c463c4c772fa48dc0ab5faba407fa172274"
+    },
+    {
+      "path": "story_kit/prompts_original/16x9/2.txt",
+      "bytes": 5712,
+      "sha256": "e63ed722e2da7d10c6dc2b8ea896cfb76d292c162b0a82c43cf249a982d406b0"
+    },
+    {
+      "path": "story_kit/prompts_original/16x9/3.txt",
+      "bytes": 5395,
+      "sha256": "b05af28333841378323f0b65525db40cfd8abd41f4eca1e4b66e12ab97f9afa1"
+    },
+    {
+      "path": "story_kit/prompts_original/16x9/4.txt",
+      "bytes": 5482,
+      "sha256": "a4783c66b7612210ea328f2d87ac345d5674eac70c73ac1a7d4fff33c8b185f4"
+    },
+    {
+      "path": "story_kit/prompts_original/16x9/5.txt",
+      "bytes": 5288,
+      "sha256": "1ff30f72bafe0cfa8bed1a10a552ea568f2b04cbcb10f5064f46609979e16b47"
+    },
+    {
+      "path": "story_kit/prompts_original/16x9/6.txt",
+      "bytes": 6117,
+      "sha256": "47f84cd755779a3dd1c9cd61c2a7587b61264a379b00cbb58dd3466105ce206a"
+    },
+    {
+      "path": "story_kit/prompts_original/9x16/1.txt",
+      "bytes": 2703,
+      "sha256": "076a405e145162272e2cc0aa3a570ca56393b124dddb5569858d436085a1b532"
+    },
+    {
+      "path": "story_kit/prompts_original/9x16/2.txt",
+      "bytes": 2505,
+      "sha256": "bb947bab320e20a7a9fb60dd3ca2f86f7e005906b71a58e0358f1760920ee9a8"
+    },
+    {
+      "path": "story_kit/prompts_original/9x16/3.txt",
+      "bytes": 2461,
+      "sha256": "cf2ac113ed72d3e43fe51b455d354ca6293b4a21375b6944c82e359904096991"
+    },
+    {
+      "path": "story_kit/prompts_original/9x16/4.txt",
+      "bytes": 2521,
+      "sha256": "2dda0b88c9ea73fa0ed75da694a4823804e60f120f63b170654aa682c390d360"
+    },
+    {
+      "path": "story_kit/prompts_original/9x16/5.txt",
+      "bytes": 2445,
+      "sha256": "7cf4ad6f0de68caf2666699967dc5d045eb8b1aa2a5b1c8147e5ed7e9fbd003a"
+    },
+    {
+      "path": "story_kit/prompts_original/9x16/6.txt",
+      "bytes": 2775,
+      "sha256": "d8464acd39f32f543c7c582b2e96fa6444eee61e5a2811283b09aec2ddb11b08"
+    },
+    {
+      "path": "story_kit/sources.json",
+      "bytes": 5487,
+      "sha256": "8b2a75cf7d9db7346303860f2fa8c2fd0437929ff6a6734c4581ad184d28354c"
+    },
+    {
+      "path": "story_kit/voice_samples/1_Donald_Trump.wav",
+      "bytes": 1129998,
+      "sha256": "01f5bd9fb320af2ae143fff2c80faf17c4852ab77291c704e29430fcd84ac23a"
+    },
+    {
+      "path": "story_kit/voice_samples/2_Eric_Cartman.wav",
+      "bytes": 892878,
+      "sha256": "55429897912c4bf4feb04524f1eed57788c32757a4439c194ce2483497bbd329"
+    },
+    {
+      "path": "story_kit/voice_samples/3_Kyle_Broflovski.wav",
+      "bytes": 1057998,
+      "sha256": "1cd01daa92b0b845df8a4362d01b0b49400a63cb482a2bb9a7742b6a7459bfb5"
+    },
+    {
+      "path": "story_kit/voice_samples/4_Randy_Marsh.wav",
+      "bytes": 1023438,
+      "sha256": "fc5484520497e836281a4222102a740c7f8bc287e18a13b1a60e799aee15292d"
+    },
+    {
+      "path": "story_kit/voice_samples/5_Stan_Marsh.wav",
+      "bytes": 681678,
+      "sha256": "9c957e9223d551f15dd692052d172849cf0b1c2c824da5413411cd127395cab1"
+    },
+    {
+      "path": "story_kit/voice_samples_trimmed/1_Donald_Trump_trimmed.wav",
+      "bytes": 498284,
+      "sha256": "dc967e24129b4bf713c84f5a2cf13e8f6e97a03fde282623070c618cca356a23"
+    },
+    {
+      "path": "story_kit/voice_samples_trimmed/2_Eric_Cartman_trimmed.wav",
+      "bytes": 457004,
+      "sha256": "5567c7957a68856808f309a65af7b283b5417a61b00bd418a49f2ed93cebae9a"
+    },
+    {
+      "path": "story_kit/voice_samples_trimmed/3_Kyle_Broflovski_trimmed.wav",
+      "bytes": 480044,
+      "sha256": "52b2b0d1583f85df0fbf2800d052dabb50f6d280dd92fea68ed3f90dad0238ca"
+    },
+    {
+      "path": "story_kit/voice_samples_trimmed/4_Randy_Marsh_trimmed.wav",
+      "bytes": 455084,
+      "sha256": "b2ec633314db9058bc6effd13995a48251c4aba64f1df9907130495d82c2c5c1"
+    },
+    {
+      "path": "story_kit/voice_samples_trimmed/5_Stan_Marsh_trimmed.wav",
+      "bytes": 481964,
+      "sha256": "fc0c7cd6962bf52342cf2275870f549cf58f82392c9d2ef3f121c09ceb905458"
+    },
+    {
+      "path": "tools/benchmark_log.csv",
+      "bytes": 2395,
+      "sha256": "7e4f421adf7957deef20855cbcc7d478f6a17239d8f3fce5765f0b5b531aea03"
+    },
+    {
+      "path": "tools/vram_monitor.bat",
+      "bytes": 347,
+      "sha256": "bfda205b0143d60442af3841d738b5926761b064a73d57942481f5d635283aaa"
+    },
+    {
+      "path": "tools/vram_monitor.py",
+      "bytes": 11489,
+      "sha256": "c1210c6612acf426b141cba04f5863b622af8ca03fde81f3f34fc8c04544d0a7"
+    },
+    {
+      "path": "workflows/WORKFLOWS.txt",
+      "bytes": 3478,
+      "sha256": "f05e59e15480362cc42c0a62c564826ae12b0f4257776e76c77863dccbcf79e5"
+    },
+    {
+      "path": "workflows/lecture11_compare.json",
+      "bytes": 7596,
+      "sha256": "9be2d97666560c11f5e8127129f4a58375efb28a0cd05a95340374c1dcdc9f14"
+    },
+    {
+      "path": "workflows/lecture11_start.json",
+      "bytes": 332,
+      "sha256": "c022531159a669e32a7cdc1afb86eaab2a31d8db807760c78758fce703191a02"
+    },
+    {
+      "path": "workflows/lecture11_story.json",
+      "bytes": 3132,
+      "sha256": "6f44cb3be7e842c5a5d29e10ea79c4a03d11a1d09009da077070257aa7833ac5"
+    },
+    {
+      "path": "workflows/lecture11_story_48fps.json",
+      "bytes": 7733,
+      "sha256": "485c7a0324a4f85a09b85afe6d15da50d0c5b2bc833bdd70812afe23c4f3dca7"
+    },
+    {
+      "path": "workflows/story_clip_1.json",
+      "bytes": 64015,
+      "sha256": "ecfd1bab92c312f2e3e51600ee9e03a1272584803ee669796935cfc83cf6fd81"
+    },
+    {
+      "path": "workflows/story_clip_2.json",
+      "bytes": 61913,
+      "sha256": "887b81b9c3b7ead45d6d06e0f37c033b4286e4862ecd56cedc37af7c2a72214b"
+    },
+    {
+      "path": "workflows/story_clip_3.json",
+      "bytes": 61253,
+      "sha256": "5a399e495be7d49fc92999d564bca21ecc9325fe1ace8ae9437df85d7c733e20"
+    },
+    {
+      "path": "workflows/story_clip_4.json",
+      "bytes": 62043,
+      "sha256": "6bfebf3209e44a609b4309cbe5a3b0692b328a96be2f89c936782a5c5a41a776"
+    },
+    {
+      "path": "workflows/story_clip_5.json",
+      "bytes": 61065,
+      "sha256": "bbc349e721e19e506718771bfeb210ce61c607be465f9d78c2e91f18553e653d"
+    },
+    {
+      "path": "workflows/story_clip_6.json",
+      "bytes": 64079,
+      "sha256": "6482da84ef6743212da973abad6ecd456cf4fa076ceafd8505633c2a20f4d45d"
+    },
+    {
+      "path": "workflows/utility_video_frame_interpolation.json",
+      "bytes": 25238,
+      "sha256": "2aa086872c6651e1c7528af818f1f51cbfa6ebb686b32a885854d91e4993532c"
+    },
+    {
+      "path": "workflows/video_ltx2_5_t2v.json",
+      "bytes": 116505,
+      "sha256": "eb1a415a467a2ef1ea63cdb4e79a35315e29c971b1e4f7646ed149a2971fdbd7"
+    },
+    {
+      "path": "workflows/video_minimax_h3_r2v.json",
+      "bytes": 46411,
+      "sha256": "e083efe44268699f1b5f014f3efa1398161cd32e80781fc358b256e564a9af26"
+    }
+  ]
+}

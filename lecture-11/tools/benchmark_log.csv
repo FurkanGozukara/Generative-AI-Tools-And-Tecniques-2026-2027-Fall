@@ -1,0 +1,27 @@
+time,run,models,seed,seconds,peak_vram_mb,before_vram_mb,peak_ram_gb,before_ram_gb,outcome
+2026-11-30T05:41:35,1,minimax_h3_ref2va_pruned_int8_convrot,1102,1721.49,32165,432,76.74,37.29,success
+2026-11-30T06:22:12,2,minimax_h3_ref2va_pruned_int8_convrot,1102,1038.62,31182,7256,50.73,50.21,success
+2026-11-30T06:38:39,3,minimax_h3_ref2va_pruned_int8_convrot,1102,986.29,31054,23918,47.55,46.97,success
+2026-11-30T06:57:33,4,minimax_h3_ref2va_pruned_int8_convrot,1102,1134.11,32160,24142,62.45,47.3,success
+2026-11-30T07:14:01,5,minimax_h3_ref2va_pruned_int8_convrot,1102,987.98,31119,18459,58.21,58.21,success
+2026-11-30T07:30:12,6,minimax_h3_ref2va_pruned_int8_convrot,1102,969.97,31278,24142,46.92,43.84,success
+2026-11-30T07:31:21,7,ltx-2.5-22b-distilled-transformer-comfy-int8-convrot,42,68.59,30538,24238,45.81,45.81,success
+2026-11-30T07:32:13,8,ltx-2.5-22b-distilled-transformer-comfy-int8-convrot,42,52.14,30770,24818,46.03,42.46,success
+2026-11-30T07:34:14,9,(no diffusion model),,19.37,23858,23858,52.06,41.31,success
+2026-11-30T07:36:57,10,(no diffusion model),,14.53,658,658,50.94,48.03,success
+2026-11-30T07:40:41,11,(no diffusion model),,15.38,658,658,50.73,48.0,success
+2026-11-30T07:46:20,12,(no diffusion model),,16.81,658,658,50.86,36.16,success
+2026-11-30T07:49:15,13,(no diffusion model),,18.31,658,658,50.64,46.29,success
+2026-11-30T07:52:02,14,(no diffusion model),,14.79,658,658,49.74,45.85,success
+2026-11-30T08:00:22,15,(no diffusion model),,2.16,658,658,47.31,47.31,success
+2026-11-30T08:12:16,16,(no diffusion model),,26.86,658,658,70.99,35.0,success
+2026-11-30T08:19:35,17,(no diffusion model),,17.65,658,658,55.89,53.18,success
+2026-11-30T08:32:34,18,(no diffusion model),,23.94,658,658,71.21,45.42,success
+2026-11-30T08:38:12,19,(no diffusion model),,18.46,1172,658,57.22,54.36,success
+2026-11-30T08:38:54,20,(no diffusion model),,9.84,756,756,45.03,44.95,success
+2026-11-30T08:42:39,21,(no diffusion model),,23.82,2004,756,50.78,38.71,success
+2026-11-30T08:45:08,22,(no diffusion model),,0.2,756,756,50.93,50.93,success
+2026-11-30T08:45:49,23,(no diffusion model),,14.14,1172,756,45.07,38.7,success
+2026-11-30T08:48:37,24,(no diffusion model),,1.58,724,724,36.11,35.99,success
+2026-11-30T08:54:17,25,(no diffusion model),,27.35,2004,660,50.99,35.56,success
+2026-11-30T08:57:04,26,(no diffusion model),,14.11,1204,756,45.51,39.25,success

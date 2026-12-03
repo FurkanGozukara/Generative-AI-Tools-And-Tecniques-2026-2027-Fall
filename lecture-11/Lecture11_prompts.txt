@@ -1,0 +1,14 @@
+Lecture 11 prompts (paths inside this folder)
+Clip 1, MiniMax H3 reference prompt: story_kit/prompts_h3/clip_1.txt
+Clip 2, MiniMax H3 reference prompt: story_kit/prompts_h3/clip_2.txt
+Clip 3, MiniMax H3 reference prompt: story_kit/prompts_h3/clip_3.txt
+Clip 4, MiniMax H3 reference prompt: story_kit/prompts_h3/clip_4.txt
+Clip 5, MiniMax H3 reference prompt: story_kit/prompts_h3/clip_5.txt
+Clip 6, MiniMax H3 reference prompt: story_kit/prompts_h3/clip_6.txt
+Which images and voices each clip connects, in order: story_kit/REFERENCE_MAP.txt
+Clip 1 without reference images (characters described in words): story_kit/prompts_comparisons/clip_1_text_only.txt
+Clip 1 without voice samples: story_kit/prompts_h3/clip_1.txt, unchanged
+Clip 1 with ref_image_size max: story_kit/prompts_h3/clip_1.txt, unchanged
+Clip 1 as one plain paragraph (same images and voices): story_kit/prompts_comparisons/clip_1_plain.txt
+Clip 1 for LTX-2.5 text to video: story_kit/prompts_comparisons/clip_1_ltx.txt
+The kit's original prompts: story_kit/prompts_original/16x9/ and story_kit/prompts_original/9x16/

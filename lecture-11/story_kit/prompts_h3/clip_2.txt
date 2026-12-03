@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is Eric Cartman in <Picture 1>, preserving the familiar cyan-and-yellow beanie, red coat, yellow mittens, round child proportions, smug expression, and bossy pretend-expert mannerisms.
+<Subject 2> is Donald Trump in <Picture 2>, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, and confident accordion-like hand gestures; only the character himself is taken from <Picture 2>, and the clip's own set is described in detailed_description.
+<Subject 3> is Kyle Broflovski in <Picture 3>, preserving the familiar green ushanka, orange coat, green mittens, compact child proportions, and irritated skeptical expression.
+<Audio 1> is the high nasal voice-timbre, smug rhythm, and punchy comic delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+<Audio 2> is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+<Audio 3> is the clear high voice-timbre, irritated skeptical rhythm, and crisp delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] A fan-made South Park political satire places <Subject 1>, <Subject 2>, and <Subject 3> around a carnival strategy wheel in a cartoon White House Situation Room. Newly generated English dialogue uses the voice characteristics of <Audio 1>, <Audio 2>, and <Audio 3> while the wheel reduces policy to talks, threats, strikes, and louder war.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - cyan-and-yellow beanie, red coat, yellow mittens, round proportions, smug expression, and bossy gestures remain consistent.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, and confident hand behavior remain consistent.
+<Subject 3> (appears in [Shot 1], [Shot 3]): fully_preserved - green ushanka, orange coat, green mittens, child proportions, and irritated skeptical expression remain consistent.
+<Audio 1>: reference - its high nasal timbre, smug rhythm, and punchy comic delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 2>: reference - its low-mid nasal timbre, emphatic cadence, and clipped boastful delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 3>: reference - its clear high timbre, irritated skeptical rhythm, and crisp delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video continues the polished fan-made South Park parody with flat construction-paper animation, thick outlines, limited mouth flaps, tiny abrupt gestures, and fast broadcast-comedy timing. The 16:9 frame establishes a comically simplified White House Situation Room and keeps the large carnival wheel, the conference table, and all three characters readable. Dialogue is delivered rapidly and clearly, with only tiny reaction beats and no slow pauses. Any laugh is a tightly timed 0.35–0.65-second burst placed after a completed line, never over speech.
+[Shot 1] A medium-wide eye-level shot shows <Subject 1>, Eric Cartman, standing on a swivel chair beside a large cardboard strategy wheel. <Subject 2>, Donald Trump, stands behind the conference table, while <Subject 3>, Kyle Broflovski, folds both arms at frame right. The wheel contains four icon-only wedges: a speech bubble, a clenched fist, a missile silhouette, and a megaphone. Using only the voice characteristics referenced from <Audio 1>, <Subject 1> (S1) slaps the rim and says quickly: <d>[English] Donald Trump, your strategy wheel is ready.</d> Eric Cartman's mouth closes and the wheel spins with rapid cardboard clicks.
+[Shot 2] At 00:02.450, the camera cuts to a medium two-shot of Donald Trump and the spinning wheel. Using only the voice characteristics referenced from <Audio 2>, <Subject 2> (S2) watches the icons blur and says with brisk certainty: <d>[English] Talks, threats, strikes. Every option wins.</d> Donald Trump's mouth closes as Donald Trump discreetly taps the rim, forcing the pointer to skip the speech-bubble wedge and land on the megaphone.
+[Shot 3] At 00:05.350, the camera cuts to Kyle Broflovski in the foreground with Donald Trump and Eric Cartman behind. Using only the voice characteristics referenced from <Audio 3>, <Subject 3> (S3) points to the megaphone and says immediately: <d>[English] It only says same war, louder.</d> Kyle Broflovski's mouth closes. Donald Trump (S2) leans into frame and, using the same <Audio 2>-guided voice, answers in one clipped beat: <d>[English] That is peace.</d> Donald Trump's mouth closes. Guided by <Audio 1>, Eric Cartman (S1) releases a sharp two-beat approving laugh lasting under 0.6 seconds, then gives Donald Trump a solemn thumbs-up while Kyle Broflovski lowers both eyelids. The wheel emits one final loose click and the frame holds on Kyle Broflovski's stare.
+
+overall_soundscape:
+Quiet underground room tone, soft fluorescent hum, swivel-chair vinyl creak, rapid cardboard wheel clicks, and clean dry dialogue occupy distinct stereo positions. Eric Cartman's short approving laugh follows Donald Trump's final line, then one loose wheel click lands in the brief final silence.
+
+non_diegetic_music:
+The same original 112 BPM satirical score continues with low tuba, bassoon, pizzicato strings, marching snare, and short mock-military brass phrases. It builds with the wheel clicks, ducks clearly beneath dialogue, punctuates Donald Trump's final claim with a clipped brass chord, leaves space for Eric Cartman's laugh, and falls into one flat tuba note on Kyle Broflovski's stare; no recognizable existing melody.

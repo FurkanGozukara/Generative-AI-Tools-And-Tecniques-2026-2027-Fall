@@ -1,0 +1,82 @@
+REFERENCE MAP - MiniMax H3 Reference to Video (16:9, 1344x768, 243 frames)
+
+Connect the images to ref_images and the voices to ref_audios in exactly this order.
+The n-th image is <Picture n> in the prompt, the n-th voice is <Audio n>, and <Audio n> is speaker Sn.
+Voices: use the file from voice_samples_trimmed/, or the full sample from voice_samples/ through a
+TrimAudioDuration node with the start and duration given here (the same cut).
+
+Clip 1 - Pretty Soon (snowy school-bus stop): prompts_h3/clip_1.txt
+  Images (ref_images, in order):
+    Clip 1, image 1: 1_Donald_Trump.jpg  = <Picture 1> = <Subject 1> Donald Trump
+    Clip 1, image 2: 3_Kyle_Broflovski_square.png  = <Picture 2> = <Subject 2> Kyle Broflovski
+    Clip 1, image 3: 2_Eric_Cartman_square.png  = <Picture 3> = <Subject 3> Eric Cartman
+    Clip 1, image 4: 5_Stan_Marsh_square.png  = <Picture 4> = <Subject 4> Stan Marsh
+  Voices (ref_audios, in order):
+    Clip 1, voice 1: 1_Donald_Trump_trimmed.wav  = <Audio 1> = S1 Donald Trump  (from 1_Donald_Trump.wav, start 2.01 s, duration 5.19 s)
+    Clip 1, voice 2: 3_Kyle_Broflovski_trimmed.wav  = <Audio 2> = S2 Kyle Broflovski  (from 3_Kyle_Broflovski.wav, start 5.91 s, duration 5.00 s)
+    Clip 1, voice 3: 2_Eric_Cartman_trimmed.wav  = <Audio 3> = S3 Eric Cartman  (from 2_Eric_Cartman.wav, start 3.18 s, duration 4.76 s)
+  Clip 1 speakers: S1 Donald Trump, S2 Kyle Broflovski, S3 Eric Cartman
+  Clip 1 silent, mouth closed: Stan Marsh
+
+Clip 2 - The Strategy Wheel (cartoon White House Situation Room): prompts_h3/clip_2.txt
+  Images (ref_images, in order):
+    Clip 2, image 1: 2_Eric_Cartman_square.png  = <Picture 1> = <Subject 1> Eric Cartman
+    Clip 2, image 2: 1_Donald_Trump.jpg  = <Picture 2> = <Subject 2> Donald Trump
+    Clip 2, image 3: 3_Kyle_Broflovski_square.png  = <Picture 3> = <Subject 3> Kyle Broflovski
+  Voices (ref_audios, in order):
+    Clip 2, voice 1: 2_Eric_Cartman_trimmed.wav  = <Audio 1> = S1 Eric Cartman  (from 2_Eric_Cartman.wav, start 3.18 s, duration 4.76 s)
+    Clip 2, voice 2: 1_Donald_Trump_trimmed.wav  = <Audio 2> = S2 Donald Trump  (from 1_Donald_Trump.wav, start 2.01 s, duration 5.19 s)
+    Clip 2, voice 3: 3_Kyle_Broflovski_trimmed.wav  = <Audio 3> = S3 Kyle Broflovski  (from 3_Kyle_Broflovski.wav, start 5.91 s, duration 5.00 s)
+  Clip 2 speakers: S1 Eric Cartman, S2 Donald Trump, S3 Kyle Broflovski
+  Clip 2 silent, mouth closed: none
+
+Clip 3 - Premium Empty (empty missile warehouse): prompts_h3/clip_3.txt
+  Images (ref_images, in order):
+    Clip 3, image 1: 1_Donald_Trump.jpg  = <Picture 1> = <Subject 1> Donald Trump
+    Clip 3, image 2: 5_Stan_Marsh_square.png  = <Picture 2> = <Subject 2> Stan Marsh
+    Clip 3, image 3: 2_Eric_Cartman_square.png  = <Picture 3> = <Subject 3> Eric Cartman
+  Voices (ref_audios, in order):
+    Clip 3, voice 1: 1_Donald_Trump_trimmed.wav  = <Audio 1> = S1 Donald Trump  (from 1_Donald_Trump.wav, start 2.01 s, duration 5.19 s)
+    Clip 3, voice 2: 5_Stan_Marsh_trimmed.wav  = <Audio 2> = S2 Stan Marsh  (from 5_Stan_Marsh.wav, start 1.80 s, duration 5.02 s)
+    Clip 3, voice 3: 2_Eric_Cartman_trimmed.wav  = <Audio 3> = S3 Eric Cartman  (from 2_Eric_Cartman.wav, start 3.18 s, duration 4.76 s)
+  Clip 3 speakers: S1 Donald Trump, S2 Stan Marsh, S3 Eric Cartman
+  Clip 3 silent, mouth closed: none
+
+Clip 4 - Hormuz Fuel Panic (gas station): prompts_h3/clip_4.txt
+  Images (ref_images, in order):
+    Clip 4, image 1: 5_Stan_Marsh_square.png  = <Picture 1> = <Subject 1> Stan Marsh
+    Clip 4, image 2: 4_Randy_Marsh_square.png  = <Picture 2> = <Subject 2> Randy Marsh
+    Clip 4, image 3: 1_Donald_Trump.jpg  = <Picture 3> = <Subject 3> Donald Trump
+  Voices (ref_audios, in order):
+    Clip 4, voice 1: 5_Stan_Marsh_trimmed.wav  = <Audio 1> = S1 Stan Marsh  (from 5_Stan_Marsh.wav, start 1.80 s, duration 5.02 s)
+    Clip 4, voice 2: 4_Randy_Marsh_trimmed.wav  = <Audio 2> = S2 Randy Marsh  (from 4_Randy_Marsh.wav, start 5.89 s, duration 4.74 s)
+    Clip 4, voice 3: 1_Donald_Trump_trimmed.wav  = <Audio 3> = S3 Donald Trump  (from 1_Donald_Trump.wav, start 2.01 s, duration 5.19 s)
+  Clip 4 speakers: S1 Stan Marsh, S2 Randy Marsh, S3 Donald Trump
+  Clip 4 silent, mouth closed: none
+
+Clip 5 - The Off-Ramp (town-hall stage): prompts_h3/clip_5.txt
+  Images (ref_images, in order):
+    Clip 5, image 1: 2_Eric_Cartman_square.png  = <Picture 1> = <Subject 1> Eric Cartman
+    Clip 5, image 2: 1_Donald_Trump.jpg  = <Picture 2> = <Subject 2> Donald Trump
+    Clip 5, image 3: 3_Kyle_Broflovski_square.png  = <Picture 3> = <Subject 3> Kyle Broflovski
+  Voices (ref_audios, in order):
+    Clip 5, voice 1: 2_Eric_Cartman_trimmed.wav  = <Audio 1> = S1 Eric Cartman  (from 2_Eric_Cartman.wav, start 3.18 s, duration 4.76 s)
+    Clip 5, voice 2: 1_Donald_Trump_trimmed.wav  = <Audio 2> = S2 Donald Trump  (from 1_Donald_Trump.wav, start 2.01 s, duration 5.19 s)
+    Clip 5, voice 3: 3_Kyle_Broflovski_trimmed.wav  = <Audio 3> = S3 Kyle Broflovski  (from 3_Kyle_Broflovski.wav, start 5.91 s, duration 5.00 s)
+  Clip 5 speakers: S1 Eric Cartman, S2 Donald Trump, S3 Kyle Broflovski
+  Clip 5 silent, mouth closed: none
+
+Clip 6 - Peace Is Here (town-hall stage): prompts_h3/clip_6.txt
+  Images (ref_images, in order):
+    Clip 6, image 1: 1_Donald_Trump.jpg  = <Picture 1> = <Subject 1> Donald Trump
+    Clip 6, image 2: 3_Kyle_Broflovski_square.png  = <Picture 2> = <Subject 2> Kyle Broflovski
+    Clip 6, image 3: 2_Eric_Cartman_square.png  = <Picture 3> = <Subject 3> Eric Cartman
+    Clip 6, image 4: 5_Stan_Marsh_square.png  = <Picture 4> = <Subject 4> Stan Marsh
+  Voices (ref_audios, in order):
+    Clip 6, voice 1: 1_Donald_Trump_trimmed.wav  = <Audio 1> = S1 Donald Trump  (from 1_Donald_Trump.wav, start 2.01 s, duration 5.19 s)
+    Clip 6, voice 2: 3_Kyle_Broflovski_trimmed.wav  = <Audio 2> = S2 Kyle Broflovski  (from 3_Kyle_Broflovski.wav, start 5.91 s, duration 5.00 s)
+    Clip 6, voice 3: 2_Eric_Cartman_trimmed.wav  = <Audio 3> = S3 Eric Cartman  (from 2_Eric_Cartman.wav, start 3.18 s, duration 4.76 s)
+  Clip 6 speakers: S1 Donald Trump, S2 Kyle Broflovski, S3 Eric Cartman
+  Clip 6 silent, mouth closed: Stan Marsh
+
+Story order: clip 1 to clip 6.

@@ -1,0 +1,33 @@
+subject_definitions:
+<Subject 1> is Donald Trump, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, and confident celebratory gestures.
+<Subject 2> is Kyle Broflovski, preserving the familiar green ushanka, orange coat, green mittens, compact child proportions, and blunt skeptical expression.
+<Subject 3> is Eric Cartman, preserving the familiar cyan-and-yellow beanie, red coat, yellow mittens, round child proportions, and unexpectedly serious expression.
+<Subject 4> is Stan Marsh, preserving the familiar blue-and-red beanie, brown coat, red mittens, compact child proportions, and silent surprised expression.
+@audio1 is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+@audio2 is the high nasal voice-timbre, smug rhythm, and punchy comic delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+@audio3 is the clear high voice-timbre, blunt skeptical rhythm, and crisp delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] The final fan-made South Park political-satire segment shows <Subject 1> celebrating as a toy limousine follows the off-ramp toward the cliff, while <Subject 2>, <Subject 3>, and <Subject 4> deliver the closing reaction. Newly generated dialogue follows @audio1, @audio2, and @audio3 before an exact five-second SECourses ending card.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, and confident celebratory gestures remain consistent.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - green ushanka, orange coat, green mittens, child proportions, and blunt skeptical expression remain consistent.
+<Subject 3> (appears in [Shot 2], [Shot 3]): fully_preserved - cyan-and-yellow beanie, red coat, yellow mittens, round proportions, and unexpectedly serious expression remain consistent.
+<Subject 4> (appears in [Shot 2], [Shot 3]): fully_preserved - blue-and-red beanie, brown coat, red mittens, child proportions, and silent surprised expression remain consistent.
+@audio1: reference - its low-mid nasal timbre, emphatic cadence, and clipped boastful delivery guide newly generated dialogue without copying its waveform or source words.
+@audio2: reference - its high nasal timbre, smug rhythm, and punchy comic delivery guide newly generated dialogue without copying its waveform or source words.
+@audio3: reference - its clear high timbre, blunt skeptical rhythm, and crisp delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video concludes the polished fan-made South Park parody with flat construction-paper animation, thick outlines, simple mouth flaps, tiny abrupt gestures, and extremely efficient television-comedy timing. The 16:9 frame begins on the same town-hall stage and foam-board cliff diagram from the preceding segment. Dialogue is rapid and intelligible, completing the full joke and one very short reaction laugh before the exact ending card begins at five seconds. All spoken audio and laughter finish by 00:04.700.
+[Shot 1] A close-medium shot shows <Subject 1>, Donald Trump, pushing a tiny gold toy limousine onto the green road drawn across the foam board. The toy limousine rolls toward the cliff edge. Using only the voice characteristics referenced from @audio1, <Subject 1> (S1) throws both hands upward and says in one fast celebratory beat: <d>[English] Peace is here!</d> Donald Trump's mouth closes.
+[Shot 2] At 00:01.100, the camera cuts to <Subject 2>, Kyle Broflovski, <Subject 3>, Eric Cartman, and <Subject 4>, Stan Marsh, watching the toy limousine. Using only the voice characteristics referenced from @audio3, <Subject 2> (S2) points to the cliff and says quickly: <d>[English] That is the cliff.</d> Kyle Broflovski's mouth closes.
+[Shot 3] At 00:02.150, the camera cuts closer on Eric Cartman while Kyle Broflovski and Stan Marsh remain at both sides. Using only the voice characteristics referenced from @audio2, <Subject 3> (S3) says with rare seriousness: <d>[English] Even I know that is not peace.</d> Eric Cartman's mouth closes. Guided by @audio3, Kyle Broflovski (S2) unexpectedly lets out one short startled laugh lasting about 0.4 seconds, then Kyle Broflovski clamps his mouth shut. Stan Marsh silently turns toward Kyle Broflovski in disbelief as the toy limousine rolls off the foam-board cliff with a tiny falling whistle and a small off-screen cardboard thud.
+[Shot 4] At 00:05.000, the scene hard-cuts to a pure black ending card and all character audio stops. Centered bold white sans-serif text appears at very high contrast with generous safe margins. The first text block reads exactly "Made with MiniMax H3 Locally with SECourses ComfyUI Batch Processing Node - 0 Shot". Beneath it, with clear spacing, the second text block reads exactly "Link for ComfyUI App : https://www.patreon.com/SECourses/posts/105023709". Both exact strings remain completely stable, unobstructed, and readable together for the full final five seconds, with no extra logos, subtitles, captions, or text.
+
+overall_soundscape:
+Dry town-hall room tone, tiny plastic wheels, clean rapid dialogue, Kyle Broflovski's brief startled laugh, one falling whistle, and a small cardboard thud accompany the first five seconds. At the hard cut, all character audio and music stop, leaving only a faint clean broadcast noise floor beneath the ending card.
+
+non_diegetic_music:
+The same original score delivers a compact finale with mock-victory brass, full pizzicato strings, tuba, marching snare, bassoon, and one brief wordless choir chord. It ducks beneath all dialogue, hits a comic accent under Kyle Broflovski's laugh, dives with the falling whistle, and stops completely at 00:05.000 so the ending card remains music-free; no recognizable existing melody.

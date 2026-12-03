@@ -1,0 +1,10 @@
+0:00 A five-character story from pictures and voices, made locally
+1:00 The story kit: pictures, voice samples and the reference map
+3:53 MiniMax H3 Reference to Video: bind every face and voice
+17:04 Why references decide the result: three comparisons
+23:51 H3 prompting is directing: six sections vs a plain paragraph
+28:03 The same scene on LTX-2.5, and H3 vs LTX-2.5 measured
+38:57 The whole story: clips 2 to 6
+41:20 Join the clips, inspect every cut, repair one clip
+48:37 RIFE frame interpolation: 2x for 48 fps, 4x for slow motion
+56:27 What to take with you

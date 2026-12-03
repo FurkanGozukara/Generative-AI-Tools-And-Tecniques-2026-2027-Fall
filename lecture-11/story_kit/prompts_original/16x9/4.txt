@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is Stan Marsh, preserving the familiar blue-and-red beanie, brown coat, red mittens, compact child proportions, and dry concerned expression.
+<Subject 2> is Randy Marsh, preserving black hair, small black moustache, blue collared shirt, gray trousers, adult proportions, wide eyes, and frantic suburban body language.
+<Subject 3> is Donald Trump, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, and upbeat podium gestures on a gas-pump television.
+@audio1 is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+@audio4 is the urgent adult voice-timbre, slightly cracking pitch, and frantic comic delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+@audio5 is the dry young voice-timbre, understated rhythm, and concise delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] A fan-made South Park political satire at a gas station shows <Subject 2> building a kiddie-pool strategic fuel reserve while <Subject 1> watches oil prices climb and <Subject 3> praises negotiations from a pump-mounted television. Newly generated dialogue follows @audio1, @audio4, and @audio5.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - blue-and-red beanie, brown coat, red mittens, child proportions, and dry concerned expression remain consistent.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - black hair, small moustache, blue shirt, gray trousers, wide eyes, and frantic body language remain consistent.
+<Subject 3> (appears in [Shot 3]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, and upbeat podium gestures remain consistent.
+@audio1: reference - its low-mid nasal timbre, emphatic cadence, and clipped boastful delivery guide newly generated dialogue without copying its waveform or source words.
+@audio4: reference - its urgent adult timbre, slightly cracking pitch, and frantic comic delivery guide newly generated dialogue without copying its waveform or source words.
+@audio5: reference - its dry young timbre, understated rhythm, and concise delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video continues the polished fan-made South Park parody with flat construction-paper animation, thick outlines, simple mouth flaps, bright winter colors, and sharp broadcast timing. The 16:9 landscape composition shows a South Park gas station, a pickup truck, a plastic kiddie pool packed with sealed red fuel cans, a pump-mounted television, and a tall digital price sign. Every line is delivered rapidly and clearly, with minimal gaps and no slow reaction pauses until the final joke. Randy Marsh's laugh is a short 0.5-second nervous burst after Stan Marsh finishes speaking, never over dialogue.
+[Shot 1] A medium-wide shot frames <Subject 1>, Stan Marsh, at frame left and <Subject 2>, Randy Marsh, center-right beside the pickup. The digital price sign rolls upward through unreadable changing digits. Using only the voice characteristics referenced from @audio5, <Subject 1> (S1) looks from the sign to Randy Marsh and says briskly: <d>[English] Dad, Hormuz is choking oil traffic.</d> Stan Marsh's mouth closes as Randy Marsh hugs two sealed fuel cans tighter.
+[Shot 2] At 00:02.250, the camera cuts to Randy Marsh in front of the kiddie pool. Using only the voice characteristics referenced from @audio4, <Subject 2> (S2) shakes Randy Marsh's head too quickly and says in one urgent burst: <d>[English] I am calm. This kiddie pool is our strategic reserve!</d> Randy Marsh's mouth closes. Randy Marsh drops one can into the pool, causing the stack to wobble and settle without spilling.
+[Shot 3] At 00:05.550, the camera cuts to the pump-mounted television in the foreground. <Subject 3>, Donald Trump, appears at a podium. Using only the voice characteristics referenced from @audio1, <Subject 3> (S3) gives a thumbs-up and says quickly: <d>[English] The deal is moving beautifully.</d> Donald Trump's mouth closes. The price sign accelerates. Stan Marsh, using the same @audio5-guided voice, instantly replies: <d>[English] So is the price.</d> Stan Marsh's mouth closes. Guided by @audio4, Randy Marsh (S2) forces one short high-pitched nervous laugh lasting about half a second, then swallows it into an audible gulp while freezing with both arms around the fuel cans; one cap makes a tiny rubber squeak.
+
+overall_soundscape:
+Light roadside wind, distant cars, gas-pump beeps, plastic cans knocking together, the rolling electronic chatter of the price sign, and clean dialogue are mixed for clarity. Randy Marsh's brief nervous laugh breaks into a gulp after Stan Marsh's final line, followed by a tiny fuel-cap squeak.
+
+non_diegetic_music:
+The same original motif becomes a fast mock-disaster theatrical cue at roughly 116 BPM with anxious pizzicato strings, bass clarinet, tuba, marching snare, and brief brass swells. It follows the climbing price sign, ducks well below every line, rises for Stan Marsh's reply, then stops on a dry rimshot and a tiny falling woodwind figure beneath Randy Marsh's nervous laugh and gulp; no recognizable existing melody.

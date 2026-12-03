@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is Donald Trump, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, and boastful presentation gestures.
+<Subject 2> is Stan Marsh, preserving the familiar blue-and-red beanie, brown coat, red mittens, compact child proportions, and dry matter-of-fact expression.
+<Subject 3> is Eric Cartman, preserving the familiar cyan-and-yellow beanie, red coat, yellow mittens, round child proportions, and delighted opportunistic expression.
+@audio1 is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+@audio2 is the high nasal voice-timbre, smug rhythm, and punchy comic delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+@audio5 is the dry young voice-timbre, understated rhythm, and concise delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] A fan-made South Park political satire places <Subject 1>, <Subject 2>, and <Subject 3> inside an absurd missile warehouse where an empty shelf is marketed as being pre-filled with future missiles. Newly generated dialogue follows the voice characteristics of @audio1, @audio2, and @audio5.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, and boastful presentation behavior remain consistent.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - blue-and-red beanie, brown coat, red mittens, child proportions, and dry expression remain consistent.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - cyan-and-yellow beanie, red coat, yellow mittens, round proportions, and opportunistic expression remain consistent.
+@audio1: reference - its low-mid nasal timbre, emphatic cadence, and clipped boastful delivery guide newly generated dialogue without copying its waveform or source words.
+@audio2: reference - its high nasal timbre, smug rhythm, and punchy comic delivery guide newly generated dialogue without copying its waveform or source words.
+@audio5: reference - its dry young timbre, understated rhythm, and concise delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video uses polished fan-made South Park cut-paper animation with thick outlines, simple geometric bodies, limited mouth flaps, tiny jerky gestures, and fast television-comedy pacing. The 16:9 frame shows a comically large military warehouse with long metal racks that are visibly empty except for one velvet rope and a tiny gold pedestal. Dialogue is rapid, intelligible, and passed from speaker to speaker without extended pauses. The shared laugh after the final punchline is a single compact burst lasting about 0.6 seconds and does not overlap speech.
+[Shot 1] A medium-wide shot frames <Subject 1>, Donald Trump, standing proudly beside the empty missile rack. <Subject 2>, Stan Marsh, and <Subject 3>, Eric Cartman, stand in the foreground looking up at the bare shelves. Donald Trump sweeps one hand across the empty space as if unveiling a luxury product. Using only the voice characteristics referenced from @audio1, <Subject 1> (S1) says quickly: <d>[English] The missile shelf is not empty. It is pre-filled with future missiles.</d> Donald Trump's mouth closes while Donald Trump maintains a proud grin.
+[Shot 2] At 00:04.050, the camera cuts to a close two-shot of Stan Marsh and the empty shelf. Using only the voice characteristics referenced from @audio5, <Subject 2> (S2) looks straight at the bare metal and replies in one dry beat: <d>[English] That means empty.</d> Stan Marsh's mouth closes and Stan Marsh keeps the same flat expression.
+[Shot 3] At 00:05.650, the camera cuts to Eric Cartman stepping in front of Stan Marsh. Using only the voice characteristics referenced from @audio2, <Subject 3> (S3) raises one finger and says with sales-pitch confidence: <d>[English] No. It means premium empty.</d> Eric Cartman's mouth closes. Using the already-established voice colors from @audio1 and @audio2, Donald Trump and Eric Cartman (S1,S3) release one brief smug synchronized laugh lasting about 0.6 seconds. Donald Trump then nods enthusiastically and shakes Eric Cartman's mitten. Stan Marsh does not laugh; Stan Marsh slowly turns toward the audience while a cash-register bell rings and the empty shelf catches one absurd sparkle through the final frame.
+
+overall_soundscape:
+Large hollow warehouse ambience, faint ventilation rumble, distant metallic settling, clean dialogue, one brief two-character smug laugh, one mitten handshake flap, and an exaggerated cash-register bell remain crisp. The final sparkle is accompanied by a tiny glassy ping while Stan Marsh stays silent.
+
+non_diegetic_music:
+The same original score shifts into a glossy mock-corporate theatrical jingle with marimba, pizzicato strings, bassoon, muted tuba, brushed snare, and one brief wordless choir accent. It ducks under every line, pauses for Stan Marsh's dry reply, then returns with an absurd major-chord flourish beneath the shared laugh, cash-register bell, and sparkle, without copying any existing melody.

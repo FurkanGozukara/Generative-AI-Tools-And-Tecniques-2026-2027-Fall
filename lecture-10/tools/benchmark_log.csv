@@ -1,0 +1,41 @@
+time,run,models,seed,seconds,peak_vram_mb,before_vram_mb,peak_ram_gb,before_ram_gb,outcome
+2026-11-20T09:31:25,1,wan2.2_ti2v_5B_fp16,1010,152.12,29451,1039,46.21,39.92,success
+2026-11-20T09:40:28,2,minimax_h3_fl2va_pruned_int8_convrot,2026,111.14,31109,14571,47.79,43.33,success
+2026-11-20T09:43:09,3,(no diffusion model),,2.34,29295,29295,46.59,46.32,success
+2026-11-20T09:46:58,4,minimax_h3_fl2va_pruned_int8_convrot,2026,118.42,31159,1327,46.97,41.37,success
+2026-11-20T09:54:48,5,minimax_h3_fl2va_pruned_int8_convrot,2026,123.3,31119,28847,49.3,45.81,success
+2026-11-20T09:58:22,6,minimax_h3_fl2va_pruned_int8_convrot,2026,112.59,31087,26511,48.69,48.15,success
+2026-11-20T10:04:59,7,minimax_h3_fl2va_pruned_int8_convrot,2026,242.51,30679,26735,50.29,49.25,success
+2026-11-20T10:19:09,8,(no diffusion model),,11.54,29455,29455,53.17,48.35,success
+2026-11-20T10:39:38,9,wan2.2_t2v_low_noise_14B_fp8_scaled + wan2.2_t2v_high_noise_14B_fp8_scaled,923510416338945,37.94,29585,1327,45.83,45.83,success
+2026-11-20T10:49:22,10,minimax_h3_fl2va_pruned_int8_convrot,3000,35.46,31978,1329,48.54,42.54,success
+2026-11-20T10:51:51,11,minimax_h3_fl2va_pruned_int8_convrot,3000,32.12,31161,1329,51.64,43.01,success
+2026-11-20T10:52:18,12,minimax_h3_fl2va_pruned_int8_convrot,3001,26.55,30729,30097,51.99,50.81,success
+2026-11-20T10:52:44,13,minimax_h3_fl2va_pruned_int8_convrot,3002,26.21,31514,29826,51.17,51.14,success
+2026-11-20T10:53:10,14,minimax_h3_fl2va_pruned_int8_convrot,3003,25.49,30697,29009,50.92,50.89,success
+2026-11-20T10:53:36,15,minimax_h3_fl2va_pruned_int8_convrot,3004,25.48,30697,29009,50.84,50.2,success
+2026-11-20T10:54:59,16,minimax_h3_fl2va_pruned_fp8_scaled,3000,39.64,31161,1329,50.7,43.14,success
+2026-11-20T10:55:32,17,minimax_h3_fl2va_pruned_fp8_scaled,3001,33.06,31546,30097,50.5,50.5,success
+2026-11-20T10:56:05,18,minimax_h3_fl2va_pruned_fp8_scaled,3002,32.2,30697,28689,50.82,49.72,success
+2026-11-20T10:56:37,19,minimax_h3_fl2va_pruned_fp8_scaled,3003,32.05,30697,28689,50.33,50.07,success
+2026-11-20T10:57:09,20,minimax_h3_fl2va_pruned_fp8_scaled,3004,32.03,30697,28689,50.35,49.65,success
+2026-11-20T10:58:47,21,minimax_h3_fl2va_pruned_bf16,3000,55.99,31137,1329,63.26,43.19,success
+2026-11-20T10:59:30,22,minimax_h3_fl2va_pruned_bf16,3001,43.1,31954,30914,63.09,62.61,success
+2026-11-20T11:00:13,23,minimax_h3_fl2va_pruned_bf16,3002,42.22,30945,30097,62.66,62.33,success
+2026-11-20T11:00:56,24,minimax_h3_fl2va_pruned_bf16,3003,42.4,31137,30097,60.15,60.05,success
+2026-11-20T11:01:38,25,minimax_h3_fl2va_pruned_bf16,3004,42.16,30913,30097,58.23,57.48,success
+2026-11-20T11:04:11,26,(no diffusion model),,10.33,30097,30097,57.62,57.62,success
+2026-11-20T11:12:01,27,(no diffusion model),,16.23,14129,1329,45.3,44.23,success
+2026-11-20T11:18:02,28,(no diffusion model),,15.68,15729,1329,41.7,39.92,success
+2026-11-20T11:47:21,29,(no diffusion model),,16.09,14314,1546,42.05,40.76,success
+2026-11-20T12:10:59,30,(no diffusion model),,20.91,32102,23718,61.63,54.32,success
+2026-11-20T12:18:13,31,(no diffusion model),,17.53,32102,23718,57.96,51.23,success
+2026-11-20T12:36:33,32,(no diffusion model),,15.44,13490,722,40.79,40.26,success
+2026-11-20T12:45:45,33,(no diffusion model),,19.89,5202,1874,42.19,41.85,success
+2026-11-20T12:51:03,34,wan2.2_ti2v_5B_fp16,1010,31.46,22930,1874,39.4,38.06,success
+2026-11-20T12:52:21,35,wan2.2_ti2v_5B_fp16,1010,48.24,9915,432,45.29,38.39,success
+2026-11-20T15:52:07,36,wan2.2_ti2v_5B_fp16,1010,62.66,11114,432,58.5,33.25,success
+2026-11-20T15:54:22,37,wan2.2_ti2v_5B_fp16,1010,100.25,8780,812,56.12,53.15,success
+2026-11-20T16:09:47,38,(no diffusion model),,3.36,780,780,51.7,51.7,success
+2026-11-20T16:20:55,39,(no diffusion model),,15.44,13484,716,34.76,34.05,success
+2026-11-20T16:23:01,40,(no diffusion model),,19.7,5452,1868,36.78,36.62,success

@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is Donald Trump in <Picture 1>, shown as an exaggerated fictional flat 2D construction-paper caricature with swept blond hair, orange-tan face, navy suit, long red tie, and confident celebratory gestures; only the character himself is taken from <Picture 1>, and the clip's own set is described in detailed_description.
+<Subject 2> is Kyle Broflovski in <Picture 2>, preserving the familiar green ushanka, orange coat, green mittens, compact child proportions, and blunt skeptical expression.
+<Subject 3> is Eric Cartman in <Picture 3>, preserving the familiar cyan-and-yellow beanie, red coat, yellow mittens, round child proportions, and unexpectedly serious expression.
+<Subject 4> is Stan Marsh in <Picture 4>, preserving the familiar blue-and-red beanie, brown coat, red mittens, compact child proportions, and silent surprised expression.
+<Audio 1> is the low-mid nasal voice-timbre, emphatic cadence, and clipped boastful delivery reference for <Subject 1> (S1); its original signal and words are not copied.
+<Audio 2> is the clear high voice-timbre, blunt skeptical rhythm, and crisp delivery reference for <Subject 2> (S2); its original signal and words are not copied.
+<Audio 3> is the high nasal voice-timbre, smug rhythm, and punchy comic delivery reference for <Subject 3> (S3); its original signal and words are not copied.
+
+summary:
+[reference generation + audio reference] The final fan-made South Park political-satire segment shows <Subject 1> celebrating as a toy limousine follows the off-ramp toward the cliff, while <Subject 2>, <Subject 3>, and <Subject 4> deliver the closing reaction and the limousine drops off the edge. Newly generated dialogue follows <Audio 1>, <Audio 2>, and <Audio 3>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - swept blond hair, orange-tan face, navy suit, long red tie, and confident celebratory gestures remain consistent.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - green ushanka, orange coat, green mittens, child proportions, and blunt skeptical expression remain consistent.
+<Subject 3> (appears in [Shot 2], [Shot 3]): fully_preserved - cyan-and-yellow beanie, red coat, yellow mittens, round proportions, and unexpectedly serious expression remain consistent.
+<Subject 4> (appears in [Shot 2], [Shot 3]): fully_preserved - blue-and-red beanie, brown coat, red mittens, child proportions, and silent surprised expression remain consistent.
+<Audio 1>: reference - its low-mid nasal timbre, emphatic cadence, and clipped boastful delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 2>: reference - its clear high timbre, blunt skeptical rhythm, and crisp delivery guide newly generated dialogue without copying its waveform or source words.
+<Audio 3>: reference - its high nasal timbre, smug rhythm, and punchy comic delivery guide newly generated dialogue without copying its waveform or source words.
+
+detailed_description:
+The target video concludes the polished fan-made South Park parody with flat construction-paper animation, thick outlines, simple mouth flaps, tiny abrupt gestures, and efficient television-comedy timing. The 16:9 frame stays on the same town-hall stage and foam-board cliff diagram from the preceding segment: the stage backdrop is a plain flat blue-gray wall with a plain wooden floor, and the foam board shows only a gray road, a bright green curved arrow, and a cartoon cliff edge. No sign, lettering, logo, caption, subtitle, or readable text appears anywhere in any shot. Dialogue is quick and intelligible with short clean handoffs, each mouth closing before the next speaker begins; the full ten seconds leave room for every line, one short laugh, the limousine's fall, and a held silent reaction at the end.
+[Shot 1] A close-medium shot shows <Subject 1>, Donald Trump, beside the foam board, pushing a tiny gold toy limousine onto the green road drawn across it. The toy limousine starts rolling slowly toward the cliff edge. Using only the voice characteristics referenced from <Audio 1>, <Subject 1> (S1) throws both hands upward and says in one fast celebratory beat: <d>[English] Peace is here!</d> Donald Trump's mouth closes, and Donald Trump keeps beaming with both hands raised as the limousine rolls on.
+[Shot 2] At 00:03.200, the camera cuts to a medium-wide shot below the stage of <Subject 2>, Kyle Broflovski, center-left, <Subject 3>, Eric Cartman, center-right, and <Subject 4>, Stan Marsh, at frame left, all three watching the toy limousine; Stan Marsh keeps his mouth closed. Using only the voice characteristics referenced from <Audio 2>, <Subject 2> (S2) points one mitten at the cliff and says flatly: <d>[English] That is the cliff.</d> Kyle Broflovski's mouth closes and Kyle Broflovski lowers his mitten.
+[Shot 3] At 00:06.000, the camera cuts closer on Eric Cartman with Kyle Broflovski and Stan Marsh at both sides, the foam board visible behind them and Donald Trump still beaming beside it with his mouth closed. Using only the voice characteristics referenced from <Audio 3>, <Subject 3> (S3) folds both arms and says with rare seriousness: <d>[English] Even I know that is not peace.</d> Eric Cartman's mouth closes. Guided by <Audio 2>, Kyle Broflovski (S2) lets out one short startled laugh lasting about 0.4 seconds, then Kyle Broflovski clamps his mouth shut. Behind them the toy limousine rolls off the foam-board cliff and drops out of sight with a tiny falling whistle and a small cardboard thud. Stan Marsh, his mouth closed, slowly turns toward Kyle Broflovski in disbelief, and all three boys hold a silent deadpan stare with closed mouths through the final frame.
+
+overall_soundscape:
+Dry town-hall room tone, tiny plastic wheels rolling across the foam board, and clean close dialogue run under the whole clip. Kyle Broflovski's brief startled laugh is followed by a falling whistle and a small cardboard thud as the toy limousine drops off the cliff, then quiet room tone carries the held stare to the end.
+
+non_diegetic_music:
+The same original score plays a compact finale for the full clip with mock-victory brass, pizzicato strings, tuba, marching snare, and bassoon, ducking well beneath every line. It hits a comic accent under Kyle Broflovski's laugh, dives with the falling whistle, and ends on one short brass-and-tuba sting as the final stare holds; no recognizable existing melody.

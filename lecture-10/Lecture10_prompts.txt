@@ -1,0 +1,25 @@
+Lecture 10 - Video Generation I: prompts and formulas
+
+1. Baseline brief (the five billion model)
+A bearded man in a navy jacket and a copper scarf stands in a dim wooden workshop and slowly lifts a glowing copper lantern to shoulder height. The camera stays still. Warm lantern light flickers on the shelves behind him.
+
+2. Frames from seconds (MiniMax H3, 24 fps, 17k+5 grid)
+max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17
+
+3. Latent frames from frames (MiniMax H3)
+((a - 5) // 17) * 5 + 2
+
+4. Text to video with sound (MiniMax H3)
+Realistic live-action cinematic look, warm natural light. A bearded explorer in a navy jacket, a copper scarf and a brown leather satchel stands on a grassy hilltop at sunset beside a stone cairn, the wind moving his scarf. [0s-2.5s] Shot 1: medium shot, he turns from the valley toward the camera and smiles. [2.5s-5s] Shot 2: close-up of his face, he says in English: "Every journey starts with one small step." Camera: steady, a slow push in during shot 1, a clean cut to the close-up for shot 2. Audio: strong wind over the hill, distant birds, his calm deep voice speaking the line clearly, soft orchestral music underneath. No text, subtitles, logos or watermarks.
+
+5. First and last frame (MiniMax H3)
+The explorer walks along the railway platform at sunset as a train passes behind him; the scene flows into the same explorer standing on a grassy hilltop beside a stone cairn at sunset. Audio: a passing train, footsteps on stone, then wind over the hill.
+
+6. Directed shot (MiniMax H3, image to video)
+The explorer lifts the lantern once, pauses, then turns toward the door. The camera slowly tracks left. Audio: a quiet workshop hum continues, the lantern handle creaks once.
+
+7. Two experts (the fourteen billion model)
+A red fox trots through fresh snow in a pine forest at dawn, its breath steaming, snow puffing up under its paws. The camera tracks beside it at ground level. Soft golden light falls between the trees.
+
+8. Duration from frames and frame rate
+a / b
