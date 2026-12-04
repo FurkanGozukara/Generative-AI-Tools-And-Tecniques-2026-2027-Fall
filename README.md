@@ -1,5 +1,7 @@
 # Generative AI Tools and Techniques — Full Course
 
+**Full course page with every lecture, chapter notes and transcripts:** [Generative AI Full Course: ComfyUI Tutorial for Image, Video, Audio & 3D (14 Lectures)](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)
+
 A 14-lecture tutorial series from **SECourses**, covering image, video, speech, music and 3D generation. ComfyUI is the main environment for building workflows you can understand, customize and reuse.
 
 Start with Windows setup and your first local image. Then progress through image editing, composition control, automation, LoRA training and multimodal production. No previous Python or command-line experience is needed for Lecture 1.
