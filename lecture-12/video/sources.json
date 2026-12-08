@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "file": "axe_split_10s.mp4",
+      "sha256": "cbd6b6dd1e935cb0424be201930ca8ee8bfd2e72c9a90746e25c8eae880212bd",
+      "source_page": "https://www.pexels.com/video/man-chopping-wood-in-rustic-outdoor-setting-39532315/",
+      "creator": "Özgür Sürmeli",
+      "retrieved_on": "2026-12-06",
+      "original_file": "pexels_39532315_16843853_1920_1080_25fps.mp4",
+      "original_sha256": "918a94d7eb702f667bf3e0bbc99141c5502058635644303fae7cc36b29145bd0",
+      "trim_start_s": 7.66,
+      "trim_end_s": 17.66
+    }
+  ]
+}

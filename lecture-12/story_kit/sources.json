@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "file": "images/1_Donald_Trump.jpg",
+      "source_page": "https://us.idyllic.app/gen/trump-south-park-92223",
+      "creator": "Reuben on Idyllic",
+      "retrieved_on": "2026-11-29",
+      "sha256": "c9c10bd85f45b2349be26cdc6502d89a2ae32c600953a22231df98172cb792fb"
+    },
+    {
+      "file": "voice_samples/1_Donald_Trump.wav",
+      "sha256": "01f5bd9fb320af2ae143fff2c80faf17c4852ab77291c704e29430fcd84ac23a",
+      "from": "Lecture 11 story kit voice_samples/1_Donald_Trump.wav"
+    },
+    {
+      "file": "voice_samples_trimmed/1_Donald_Trump.wav",
+      "sha256": "dc967e24129b4bf713c84f5a2cf13e8f6e97a03fde282623070c618cca356a23",
+      "from": "voice_samples/1_Donald_Trump.wav, start 2.01 s, duration 5.19 s"
+    }
+  ]
+}

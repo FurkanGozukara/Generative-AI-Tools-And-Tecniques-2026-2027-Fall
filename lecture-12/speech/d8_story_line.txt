@@ -1,0 +1,1 @@
+Folks, I made this voice in ComfyUI. No LoRA, no training, just one short sample. Tremendous, believe me.

@@ -1,0 +1,14 @@
+D14 voice-over line
+Ironclad axes. Forged for the toughest wood, and built to last.
+
+D7 test paragraph (as written)
+I read the manual yesterday, and today I will read it again. Dr. Lee says NASA needs more VRAM. The order shipped on 12/05/2026 and cost $1,500.75.
+
+D7 approved reading
+I red the manual yesterday, and today I will reed it again. Doctor Lee says NASA (one word, nassa) needs more vee-ram. The order shipped on December fifth, twenty twenty-six, and cost one thousand five hundred dollars and seventy-five cents.
+
+D7 spoken form
+I red the manual yesterday, and today I will reed it again. Doctor Lee says Nasa needs more vee ram. The order shipped on December fifth, twenty twenty-six, and cost one thousand five hundred dollars and seventy-five cents.
+
+D8 story line
+Folks, I made this voice in ComfyUI. No LoRA, no training, just one short sample. Tremendous, believe me.

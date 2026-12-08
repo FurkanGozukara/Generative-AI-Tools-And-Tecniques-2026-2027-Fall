@@ -1,0 +1,6 @@
+Text only:
+a single heavy axe strike splitting a dry oak log, sharp woody crack, short wood debris, quiet outdoor farmyard, no music, no speech
+For the video:
+a man places a log on a chopping block and splits it with one heavy axe strike, sharp woody crack, quiet outdoor farmyard, no music, no speech
+Negative: noisy, harsh
+Settings: cfg 4.5, 50 steps, euler, seed 33; for the video also frame rate 25 and duration 9.96

@@ -1,0 +1,17 @@
+Song
+Tags: song_tags.txt
+Lyrics: lyrics_built_to_last.txt
+Language: en
+BPM: 112
+Key and scale: E minor
+Time signature: 4 (4/4)
+Duration: 80 seconds
+
+Instrumental
+Tags: instrumental_tags.txt
+Lyrics: [Instrumental]
+Language: en
+BPM: 112
+Key and scale: E minor
+Time signature: 4 (4/4)
+Duration: 30 seconds

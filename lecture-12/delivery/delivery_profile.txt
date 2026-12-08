@@ -1,0 +1,8 @@
+Delivery profile: Lecture 12 ad (decided before mixing)
+Destination: web video (YouTube and social media players)
+Integrated loudness: -14 LUFS
+True peak: -1 dBTP maximum
+Sample rate: 48000 Hz, stereo
+Audio codec: AAC, 320 kbps
+Video: copied unchanged from the mix
+Keep: dialogue, instrumental and effects as separate files

@@ -29,9 +29,10 @@ Start with Windows setup and your first local image. Then progress through image
 - **[Lecture 9 guide and companion files](lecture-09/README.md)** · [Download ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_09_Companion_Files.zip)
 - **[Lecture 10 guide and companion files](lecture-10/README.md)** · [Download ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_10_Companion_Files.zip)
 - **[Lecture 11 guide and companion files](lecture-11/README.md)** · [Download ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_11_Companion_Files.zip)
+- **[Lecture 12 guide and companion files](lecture-12/README.md)** · [Download ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_12_Companion_Files.zip)
 - [Download checksums and extraction instructions](downloads/README.md)
 
-Lectures 1–7 have published videos and companion materials. Lecture 6 includes the latest Colab notebook; Lecture 7 includes the recorded upscaling and restoration workflows and original results. Lecture 8 materials are available for workflow engineering, API clients and isolation; its video link will follow. Lectures 9–11 materials cover LoRA training, local video generation and multi-character story assembly. Lectures 12–14 are planned. Each ZIP contains learner resources; videos, installers and model weights are separate.
+Lectures 1–7 have published videos and companion materials. Lecture 6 includes the latest Colab notebook; Lecture 7 includes the recorded upscaling and restoration workflows and original results. Lecture 8 materials are available for workflow engineering, API clients and isolation; its video link will follow. Lectures 9–12 materials cover LoRA training, local video generation, multi-character story assembly, and audio, speech and music generation. Lectures 13–14 are planned. Each ZIP contains learner resources; videos, installers and model weights are separate.
 
 ## Course roadmap — 14 lectures
 
@@ -48,7 +49,7 @@ Lectures 1–7 have published videos and companion materials. Lecture 6 includes
 | 9 | LoRA Training, Datasets, Captioning & Personalization | [Companion files](lecture-09/README.md) · Video to follow |
 | 10 | AI Video Generation: Foundations & GPU Performance | [Companion files](lecture-10/README.md) · Video to follow |
 | 11 | Video Control, Character Animation & Longer Videos | [Companion files](lecture-11/README.md) · Video to follow |
-| 12 | Audio, Speech, Voice & Music Generation | Planned |
+| 12 | Audio, Speech, Voice & Music Generation | [Companion files](lecture-12/README.md) · Video to follow |
 | 13 | Image-to-3D & Textured Asset Generation | Planned |
 | 14 | Quality Evaluation, Provenance & Production Delivery | Planned |
 

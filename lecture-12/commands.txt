@@ -1,0 +1,20 @@
+Lecture 12 commands, in lecture order.
+Open a Command Prompt in the folder named in brackets, then paste the command line under the description.
+
+Phrase captions from the aligned words and the corrected text (folder: G:\educational_videos\ComfyUI_Week01\output\video)
+"G:\educational_videos\Lecture12_Files\tools\words_to_srt.bat" a2v_words_00001.json a2v_text_00001.txt lecture12_ltx_a2v_00001_.srt
+
+Burn the captions into the clip; the SRT stays beside it as the sidecar (folder: G:\educational_videos\ComfyUI_Week01\output\video)
+ffmpeg -i lecture12_ltx_a2v_00001_.mp4 -vf subtitles=lecture12_ltx_a2v_00001_.srt -c:a copy lecture12_ltx_a2v_00001_captioned.mp4
+
+Measure the loudness of the mixed ad (folder: G:\educational_videos\ComfyUI_Week01\output\video)
+ffmpeg -hide_banner -i ironclad_ad_00001_.mp4 -af loudnorm=I=-14:TP=-1:LRA=11:print_format=summary -f null -
+
+Normalize the ad to -14 LUFS and -1 dBTP in two passes with the course helper (folder: G:\educational_videos\ComfyUI_Week01\output\video)
+"G:\educational_videos\Lecture12_Files\tools\loudnorm_2pass.bat" ironclad_ad_00001_.mp4 ironclad_ad_delivered.mp4
+
+Measure the delivered ad again (folder: G:\educational_videos\ComfyUI_Week01\output\video)
+ffmpeg -hide_banner -i ironclad_ad_delivered.mp4 -af loudnorm=I=-14:TP=-1:LRA=11:print_format=summary -f null -
+
+Check the sample rate, channels and codec of the delivered ad (folder: G:\educational_videos\ComfyUI_Week01\output\video)
+ffprobe -v error -select_streams a:0 -show_entries stream=sample_rate,channels,codec_name -of default=nw=1 ironclad_ad_delivered.mp4

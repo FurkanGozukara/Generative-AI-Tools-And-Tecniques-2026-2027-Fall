@@ -84,6 +84,12 @@ Extract the ZIP and open [`lecture-10/README.md`](../lecture-10/README.md). Wan 
 
 Extract the ZIP and open [`lecture-11/README.md`](../lecture-11/README.md). Six character-reference workflows, story kit with images and voice samples, comparison and interpolation workflows, and the VRAM monitor.
 
+## Lecture 12
+
+**[Download Lecture_12_Companion_Files.zip](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_12_Companion_Files.zip)**
+
+Extract the ZIP and open [`lecture-12/README.md`](../lecture-12/README.md). ACE-Step 1.5, MiniMax H3, LTX-2.5 audio-to-video and compare workflows, the two-microphone interview, song and speech texts, story kit, silent clip, sound-effect prompts, delivery profile, commands, and the caption, loudness and VRAM helpers.
+
 ## Check a download
 
 The [SHA256SUMS.txt](SHA256SUMS.txt) file gives each ZIP's SHA-256 hash. In **PowerShell**, run this command from the folder containing your download:

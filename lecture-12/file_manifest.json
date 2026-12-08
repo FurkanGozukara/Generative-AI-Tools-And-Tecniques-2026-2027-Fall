@@ -1,0 +1,170 @@
+{
+  "lecture": 12,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5146,
+      "sha256": "ebf930771b5d01aa47172641c4e0024c7875e351530fcbaa07deef9898052f0c"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 1284,
+      "sha256": "d079292496c9386550da75c701f10369400e58515fd8e43031a17b4193c0778c"
+    },
+    {
+      "path": "audio/two_mic_interview.wav",
+      "bytes": 2590124,
+      "sha256": "c85c4e81bb76be0fe099f3abea31099009fbec083865d2559f263855b0d8b0e7"
+    },
+    {
+      "path": "chapters.txt",
+      "bytes": 653,
+      "sha256": "02975e9b6b085b57f5fd509b7ee0c726e3cba5b0f8fe30ed738dae7d9e8d2ac8"
+    },
+    {
+      "path": "commands.txt",
+      "bytes": 1603,
+      "sha256": "b41bf1db07030c44181fd6bf7d386f6ec99398c94b4d63f645e21ac99cfeeeda"
+    },
+    {
+      "path": "delivery/delivery_profile.txt",
+      "bytes": 324,
+      "sha256": "d47a8c420b37a80ce08609e9f23fd39b1ee1dbcf12fad50b2f35be42c3de3bc3"
+    },
+    {
+      "path": "sfx/foley_prompts.txt",
+      "bytes": 421,
+      "sha256": "61a3eb8dbf886129813d1dab8271bc5b796105cf08bb24b148e2bf3f8341ae4e"
+    },
+    {
+      "path": "song/instrumental_tags.txt",
+      "bytes": 256,
+      "sha256": "f49b8bf6d2fee420665b30fb33163a504dd2d1b9f488434abe59bc98dfa35495"
+    },
+    {
+      "path": "song/lyrics_built_to_last.txt",
+      "bytes": 658,
+      "sha256": "c57e7eb0edf4418b38f7cf4592394d6e66f2ce04699249323740bf7e9693a322"
+    },
+    {
+      "path": "song/song_settings.txt",
+      "bytes": 303,
+      "sha256": "3df8eb5a649802738b838ba9b7afe0b757ed3e3a4acaee204efb07c36b9bce11"
+    },
+    {
+      "path": "song/song_tags.txt",
+      "bytes": 308,
+      "sha256": "f339b16913ed6a6b1dcc0bc05033abe3ee0eb9fde84c43dfb814ca854c3eb88f"
+    },
+    {
+      "path": "speech/d7_paragraph.txt",
+      "bytes": 147,
+      "sha256": "caaa06a6b005cb7f16f541eff76df67cfccddf48100aa5beb798984f7c0c8940"
+    },
+    {
+      "path": "speech/d7_spoken_form.txt",
+      "bytes": 223,
+      "sha256": "015881500e328033127b86a649e01d15162109877e1668a5c8279549adc37b4e"
+    },
+    {
+      "path": "speech/d8_story_line.txt",
+      "bytes": 105,
+      "sha256": "458d86f91115acf4e5c730b0130cfacc417fc1cf5fa4f8522a5e5c0b54c3a94c"
+    },
+    {
+      "path": "speech/tts_lines.txt",
+      "bytes": 888,
+      "sha256": "1021a7eed607deb67f017ad2b13bad49026aadd13732012095b61e1580fab0b0"
+    },
+    {
+      "path": "story_kit/images/1_Donald_Trump.jpg",
+      "bytes": 420421,
+      "sha256": "c9c10bd85f45b2349be26cdc6502d89a2ae32c600953a22231df98172cb792fb"
+    },
+    {
+      "path": "story_kit/sources.json",
+      "bytes": 759,
+      "sha256": "a57d28aff79b5c9399d0ea298d647c51106dba56be77a79cd241501f46ee353c"
+    },
+    {
+      "path": "story_kit/voice_samples/1_Donald_Trump.wav",
+      "bytes": 1129998,
+      "sha256": "01f5bd9fb320af2ae143fff2c80faf17c4852ab77291c704e29430fcd84ac23a"
+    },
+    {
+      "path": "story_kit/voice_samples_trimmed/1_Donald_Trump.wav",
+      "bytes": 498284,
+      "sha256": "dc967e24129b4bf713c84f5a2cf13e8f6e97a03fde282623070c618cca356a23"
+    },
+    {
+      "path": "tools/benchmark_log.csv",
+      "bytes": 1744,
+      "sha256": "a714d476de5e70b4d120d076513f783b08f3be6b10c8e9be5f02a4dd0f6abcce"
+    },
+    {
+      "path": "tools/loudnorm_2pass.bat",
+      "bytes": 353,
+      "sha256": "3dbf50e5738e8f2dec819ebed29939e4e8c3ad7b2bd25caa9744b17285ed6f16"
+    },
+    {
+      "path": "tools/loudnorm_2pass.py",
+      "bytes": 3195,
+      "sha256": "e05c262e3bd0cd6d4e3e1beda8941c10230f5b1dff7cbaac0b08723956e92e90"
+    },
+    {
+      "path": "tools/vram_monitor.bat",
+      "bytes": 347,
+      "sha256": "bfda205b0143d60442af3841d738b5926761b064a73d57942481f5d635283aaa"
+    },
+    {
+      "path": "tools/vram_monitor.py",
+      "bytes": 11489,
+      "sha256": "c1210c6612acf426b141cba04f5863b622af8ca03fde81f3f34fc8c04544d0a7"
+    },
+    {
+      "path": "tools/words_to_srt.bat",
+      "bytes": 324,
+      "sha256": "307748826604de22c9f125e5b6130f49010dfcf2036fe9d109aad6c41c8761bd"
+    },
+    {
+      "path": "tools/words_to_srt.py",
+      "bytes": 3892,
+      "sha256": "1b802e8e8fb66cbb02b769d50a0098fd916329854143849c81eb85e08de0c86b"
+    },
+    {
+      "path": "video/axe_split_10s.mp4",
+      "bytes": 5792086,
+      "sha256": "cbd6b6dd1e935cb0424be201930ca8ee8bfd2e72c9a90746e25c8eae880212bd"
+    },
+    {
+      "path": "video/sources.json",
+      "bytes": 550,
+      "sha256": "979e4214af3f4a2a27d66bf10252587364f6c10a8a54c07111c27d3c9983e333"
+    },
+    {
+      "path": "workflows/WORKFLOWS.txt",
+      "bytes": 978,
+      "sha256": "074f1a1483a41402fa725470be211f0374a77af6e343cebe76e2e75ab6a228b2"
+    },
+    {
+      "path": "workflows/audio_ace_step_1_5_split.json",
+      "bytes": 21928,
+      "sha256": "0086f2b9c55fc844aabcb146959a2f70907a8911f904855c08275cc66d56279f"
+    },
+    {
+      "path": "workflows/lecture12_compare.json",
+      "bytes": 7596,
+      "sha256": "e628d356e7e4a3d91399c8bb71aa007fcbb885bcea3469719e324eddbd55bcbb"
+    },
+    {
+      "path": "workflows/lecture12_h3_line.json",
+      "bytes": 50140,
+      "sha256": "af966f385ed3625c50a157adb1829062dc128743ae2cdbe7d8ec00b7f93267e4"
+    },
+    {
+      "path": "workflows/lecture12_ltx_a2v.json",
+      "bytes": 163773,
+      "sha256": "168b8cfce5af9cf4969d6628f6ee7849e0e7ec0258134bb119e37216d7f035d9"
+    }
+  ]
+}

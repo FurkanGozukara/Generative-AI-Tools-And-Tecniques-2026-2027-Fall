@@ -1,0 +1,6 @@
+Lecture 12 workflows. Open a file in ComfyUI with Workflow > Open (Ctrl+O) or drag it onto the canvas.
+
+audio_ace_step_1_5_split.json - the official "ACE-Step 1.5 Music Generation Workflow" template, unchanged (also in the template browser).
+lecture12_h3_line.json - the MiniMax H3 reference template for one talking line: the caricature picture, its voice sample trimmed to 5.19 s from 2.01 s, the line prompt, 1344 x 768, 7 seconds, 20 steps, the optional LoRA loader bypassed; put 1_Donald_Trump.jpg and 1_Donald_Trump.wav from story_kit into ComfyUI's input folder first.
+lecture12_ltx_a2v.json - LTX-2.5 audio to video (two-stage distilled, int8 models): the caricature picture and the D8 speech line drive a talking clip whose length follows the audio; load the picture and the D8 line first.
+lecture12_compare.json - plays two clips side by side in sync: choose "Clip A (left)" and "Clip B (right)" in the two Load Video nodes; the sound and frame rate come from Clip A.

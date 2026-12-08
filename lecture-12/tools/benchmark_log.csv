@@ -1,0 +1,20 @@
+time,run,models,seed,seconds,peak_vram_mb,before_vram_mb,peak_ram_gb,before_ram_gb,outcome
+2026-12-06T13:30:19,1,acestep_v1.5_turbo,31,18.94,13454,432,37.91,34.44,success
+2026-12-06T13:32:11,2,acestep_v1.5_turbo,31,2.27,10294,10222,37.58,37.57,success
+2026-12-06T14:29:41,3,(no diffusion model),11,59.69,3892,432,38.42,33.63,success
+2026-12-06T14:34:14,4,(no diffusion model),22,9.66,3958,660,38.87,34.64,success
+2026-12-06T14:51:37,5,(no diffusion model),11,11.51,4246,662,39.98,36.19,success
+2026-12-06T16:09:12,6,(no diffusion model),11,258.55,23900,432,50.89,31.31,success
+2026-12-06T16:19:52,7,(no diffusion model),11,11.88,27292,23612,38.2,34.14,success
+2026-12-06T16:21:57,8,(no diffusion model),22,9.35,26940,23612,38.37,34.41,success
+2026-12-06T16:42:29,9,minimax_h3_ref2va_pruned_int8_convrot,31337,503.52,31209,23612,72.42,35.43,success
+2026-12-06T17:02:25,10,ltx-2.5-22b-distilled-transformer-comfy-int8-convrot,31337,130.71,32036,26528,67.82,67.82,success
+2026-12-06T17:34:57,11,minimax_h3_ref2va_pruned_int8_convrot,31337,120.08,31743,24870,72.65,44.73,success
+2026-12-06T17:44:18,12,(no diffusion model),,16.5,26502,26502,70.46,70.46,success
+2026-12-06T19:14:50,13,(no diffusion model),,64.51,7692,432,47.03,33.92,success
+2026-12-06T19:32:49,14,(no diffusion model),,2.01,9452,7596,44.73,41.53,success
+2026-12-06T20:03:52,15,(no diffusion model),,32.04,9164,432,44.02,32.76,success
+2026-12-06T20:07:08,16,(no diffusion model),,1.95,9356,7660,45.31,41.71,success
+2026-12-06T20:25:18,17,(no diffusion model),33,92.98,10894,9356,55.22,39.92,success
+2026-12-06T20:31:46,18,(no diffusion model),33,31.07,10862,3790,54.98,42.8,success
+2026-12-06T20:45:35,19,(no diffusion model),,7.73,3790,3790,47.66,47.66,success

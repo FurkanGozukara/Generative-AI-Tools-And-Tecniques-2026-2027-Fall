@@ -1,0 +1,11 @@
+0:00 An ad with a generated voice, music and effects, made locally
+1:19 ComfyUI updated, and the lecture files
+2:49 The AUDIO type: load, split, merge, save and record
+6:50 ACE-Step 1.5: a song from our own lyrics, then the instrumental
+13:51 Chatterbox and MOSS-TTS: voice cloning and a pronunciation test
+25:05 Talking clips: H3 at 20 vs 4 steps, and LTX-2.5 audio to video
+31:29 Speech recognition: Whisper vs Qwen3-ASR
+36:26 Forced alignment, SRT captions and burn-in
+40:23 Sound effects: HunyuanVideo-Foley from text and from video
+49:13 Mix, measure and deliver the ad for a -14 LUFS web profile
+56:37 What to keep, and what comes next
