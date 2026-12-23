@@ -1,8 +1,12 @@
 # Lecture 8 — Workflow Engineering, Automation, APIs and Custom Nodes
 
+**Generative AI Full Course - Lecture 8: Publish a ComfyUI Subgraph as a Blueprint and Reuse It** (25:54)
+
+▶️ **[Watch Lecture 8](https://www.youtube.com/watch?v=RTVazGmuLJs)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-8-how-comfyui-custom-nodes-work/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
+
 [Download the complete companion ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_08_Companion_Files.zip) · [Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI) · [Course overview](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall)
 
-Turn a crowded graph into a reusable delivery workflow, expose its controls as an app, and submit jobs from Python. Then inspect custom-node behavior and recover through an isolated installation. These are the files used in the recorded lecture, including the original images, API clients and environment records. The Lecture 8 video link will be added when it is public.
+Turn a crowded graph into a reusable delivery workflow, expose its controls as an app, and submit jobs from Python. Then inspect custom-node behavior and recover through an isolated installation. These are the files used in the recorded lecture, including the original images, API clients and environment records.
 
 Extract the ZIP and open `lecture-08/README.md`. Keep this companion folder separate from your ComfyUI installation. The command examples use Windows Command Prompt. The API client scripts use Python's standard library and can inspect the export without a running server.
 

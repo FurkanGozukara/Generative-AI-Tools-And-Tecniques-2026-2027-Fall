@@ -1,0 +1,201 @@
+{
+  "mug": {
+    "dataset": "Yale-CMU-Berkeley Object and Model Set, Berkeley capture, 025_mug",
+    "authors": [
+      "Berk C. Calli",
+      "Arjun Singh",
+      "Aaron Walsman",
+      "Siddhartha Srinivasa",
+      "Pieter Abbeel",
+      "Aaron M. Dollar"
+    ],
+    "index": "https://ycb-benchmarks.s3.amazonaws.com/index.html",
+    "capture_method": "https://www.ycbbenchmarks.com/object-models/",
+    "retrieved": "2026-12-12",
+    "camera": "N1 Canon EOS REBEL T3. The source filenames encode turntable degrees. Each selected position is 30 steps of 3 degrees apart.",
+    "mapping": "The red speckled mug hides its loop in the front shot. The left socket shows the loop on screen right. The back socket shows it centered. The right socket shows it on screen left. Each quarter-turn adds 90 degrees modulo 360. The socket naming follows the object side convention in ComfyUI comfy_extras/nodes_trellis2.py.",
+    "calibration": {
+      "file": "025_mug/calibration.h5",
+      "sha256": "05d8f9cfb14f2337fa6ceecc8d174fd19ee32717660c732067b75d11c6b8d2c4",
+      "bytes": 63448,
+      "N1_rgb_K": [
+        [
+          3808.5556393412453,
+          0.0,
+          2139.0290579557504
+        ],
+        [
+          0.0,
+          3808.5577714269157,
+          1407.4035151115265
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "N1_rgb_d": [
+        0.16396178798634245,
+        -0.1006806992796067,
+        0.005435104384124242,
+        0.0012544783408010905,
+        -0.1284747872321689
+      ]
+    },
+    "nominal_fov_deg": 10.561,
+    "views": {
+      "front": {
+        "camera_original": {
+          "file": "025_mug/N1_87.jpg",
+          "sha256": "5697b30430b09dfe0522bd7757cd78febd5ee0d3597556d4abf4f82473f0cbeb",
+          "bytes": 2657830
+        },
+        "turntable_degrees": 87,
+        "crop_xy": [
+          2014,
+          1393
+        ],
+        "square_png": {
+          "file": "L13_mug_front.png",
+          "sha256": "9bc6f423d673caaf1df28e551bc1e99d33ffb14626ad66ed553e3369a2f59327",
+          "bytes": 385096
+        },
+        "horizontal_fov_deg": 10.524,
+        "optional_source_mask": {
+          "file": "025_mug/masks/N1_87_mask.pbm",
+          "sha256": "a983e9687d317eb4dbe85aeb5844a2f1b6abdf623fc4e5d2876306b585e54233",
+          "bytes": 1520845
+        }
+      },
+      "left": {
+        "camera_original": {
+          "file": "025_mug/N1_177.jpg",
+          "sha256": "be36a28ddefb067928e862756599845679fe1b3ee56288bf3ed3cfe11d676388",
+          "bytes": 2704441
+        },
+        "turntable_degrees": 177,
+        "crop_xy": [
+          2044,
+          1432
+        ],
+        "square_png": {
+          "file": "L13_mug_left.png",
+          "sha256": "d1c74cde26e43bf8876165a55116890cf22e8516098c69a8d8b5679ed2331e29",
+          "bytes": 401928
+        },
+        "horizontal_fov_deg": 10.514,
+        "optional_source_mask": {
+          "file": "025_mug/masks/N1_177_mask.pbm",
+          "sha256": "0b0b343a2f3fb46cd598bd56787a801024e8b67244bbcc0b8e57aa54e5b48878",
+          "bytes": 1520845
+        }
+      },
+      "back": {
+        "camera_original": {
+          "file": "025_mug/N1_267.jpg",
+          "sha256": "97c55f6dc1b19829aef9843f35a0141bd7bcb2c053b778ca2084b49fdff87545",
+          "bytes": 2678214
+        },
+        "turntable_degrees": 267,
+        "crop_xy": [
+          1804,
+          1423
+        ],
+        "square_png": {
+          "file": "L13_mug_back.png",
+          "sha256": "620a623c8be8dec2d69fd87a9a06f60f8f4195116f0d4b175fe300f21d3e0ea7",
+          "bytes": 393003
+        },
+        "horizontal_fov_deg": 10.561,
+        "optional_source_mask": {
+          "file": "025_mug/masks/N1_267_mask.pbm",
+          "sha256": "dc4330b81a39eb586e1f60c5997ad23f47997115c6d22fc1c1004183dd5c753c",
+          "bytes": 1520845
+        }
+      },
+      "right": {
+        "camera_original": {
+          "file": "025_mug/N1_357.jpg",
+          "sha256": "0619ac41e085454762543f5d6f4c7a2d6a6b6c9f22cb8c9080a11fe7524107ac",
+          "bytes": 2735753
+        },
+        "turntable_degrees": 357,
+        "crop_xy": [
+          1792,
+          1382
+        ],
+        "square_png": {
+          "file": "L13_mug_right.png",
+          "sha256": "3a64d3c93d3c0ca0c95ce6ccf0463c57680016da29877940949f9ee1c1ae7188",
+          "bytes": 429805
+        },
+        "horizontal_fov_deg": 10.561,
+        "optional_source_mask": {
+          "file": "025_mug/masks/N1_357_mask.pbm",
+          "sha256": "7629b423c4278da320b4b8713873cebb5597b51711828e017f7c0cbf9a7c9de0",
+          "bytes": 1520845
+        }
+      }
+    }
+  },
+  "geometry": {
+    "scan": "YCB 025_mug",
+    "surface": "tsdf",
+    "cloud": {
+      "original": 535544,
+      "visible": 45000,
+      "method": "Uniform sample of original colored XYZ records with seed 1301. No triangulation."
+    },
+    "gaussians": {
+      "count": 140000,
+      "method": "Area-weighted surface samples with seed 1302, UV color, degree-zero spherical harmonics, normal-aligned anisotropic covariance. Constructed directly from the scan mesh. No optimization or view-dependent radiance.",
+      "sigma_m": [
+        0.00047787328896211,
+        0.00047787328896211,
+        0.0001003533906820431
+      ],
+      "alpha": 0.91,
+      "viewer_correction": "180 degrees around X for non-SPZ splats in ComfyUI."
+    },
+    "files": {
+      "L13_mesh.glb": {
+        "bytes": 4266156,
+        "sha256": "b7af232699919d652cdcdb8a423db9656000efec32fb9426761e2c4d3be4566a"
+      },
+      "L13_points.ply": {
+        "bytes": 675179,
+        "sha256": "4b3db5336b62c6736bfb18ea39e48de13fe6f40ce1505caed0e3cd38539ebaf1"
+      },
+      "L13_splat.ply": {
+        "bytes": 9520416,
+        "sha256": "731961d3ede0ada43cf7faefc9d4140fc1fd66536125a903d16f5406be56e596"
+      }
+    }
+  },
+  "motion": {
+    "creator": "Antoni Shkraba",
+    "source": "https://www.pexels.com/video/man-wearing-hoodie-dancing-7571378/",
+    "retrieved": "2026-12-12",
+    "files": {
+      "7571378.mp4": {
+        "bytes": 4809747,
+        "sha256": "99a4fed7117d11f99848b637f3bf17f95bdb072f23e991493f8247be789d5a49"
+      },
+      "lecture13_motion.mp4": {
+        "bytes": 995562,
+        "sha256": "14a98793dda1da6e9af02b5f1bd9a7e8f1f95c3cad23c6e6adb774abd290180c"
+      }
+    },
+    "filter": "trim=start_frame=66,setpts=PTS-STARTPTS,fps=24,crop=810:1080:618:0,scale=768:1024:flags=lanczos,setsar=1",
+    "video": {
+      "codec_type": "video",
+      "width": 768,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "duration": "5.166667",
+      "nb_frames": "124"
+    }
+  },
+  "character": "Original fictional character created for Lecture 13."
+}

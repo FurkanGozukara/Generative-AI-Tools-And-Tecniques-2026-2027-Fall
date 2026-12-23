@@ -1,0 +1,541 @@
+{
+ "11": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "Load Diffusion Model · H3"
+  }
+ },
+ "12": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "11",
+    0
+   ],
+   "lora_name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+   "strength_model": 1.0
+  },
+  "_meta": {
+   "title": "Load LoRA · H3 turbo"
+  }
+ },
+ "13": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "type": "minimax",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "Load CLIP · H3 text encoder"
+  }
+ },
+ "14": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  },
+  "_meta": {
+   "title": "Load VAE · Video"
+  }
+ },
+ "15": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  },
+  "_meta": {
+   "title": "Load VAE · Audio"
+  }
+ },
+ "16": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "res_multistep"
+  },
+  "_meta": {
+   "title": "Select Sampler"
+  }
+ },
+ "17": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 8,
+   "denoise": 1.0
+  },
+  "_meta": {
+   "title": "Basic Scheduler"
+  }
+ },
+ "101": {
+  "class_type": "LoadImageOutput",
+  "inputs": {
+   "image": "scene_1_00001_.png [output]"
+  },
+  "_meta": {
+   "title": "Load Image (from Outputs) · scene 1"
+  }
+ },
+ "102": {
+  "class_type": "MiniMaxH3ImageToVideo",
+  "inputs": {
+   "clip": [
+    "13",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ],
+   "prompt": "Elias walks forward along the path while the camera slowly pushes in to follow his movement.\n\nAudio: natural ambience only, steady sea wind, distant waves below the cliff and his boots on the gravel path.",
+   "width": 1344,
+   "height": 768,
+   "length": 124,
+   "first_frame": [
+    "101",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "MiniMax H3 Image to Video · shot 1"
+  }
+ },
+ "103": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 1441
+  },
+  "_meta": {
+   "title": "Random Noise · shot 1"
+  }
+ },
+ "104": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "conditioning": [
+    "102",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Basic Guider · shot 1"
+  }
+ },
+ "105": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "103",
+    0
+   ],
+   "guider": [
+    "104",
+    0
+   ],
+   "sampler": [
+    "16",
+    0
+   ],
+   "sigmas": [
+    "17",
+    0
+   ],
+   "latent_image": [
+    "102",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "Sampler · shot 1"
+  }
+ },
+ "106": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "105",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · shot 1"
+  }
+ },
+ "107": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "105",
+    0
+   ],
+   "vae": [
+    "15",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode Audio · shot 1"
+  }
+ },
+ "108": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "106",
+    0
+   ],
+   "audio": [
+    "107",
+    0
+   ],
+   "fps": 24.0,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "chroma_subsampling": "auto",
+   "codec": "none"
+  },
+  "_meta": {
+   "title": "Create Video · shot 1"
+  }
+ },
+ "109": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "108",
+    0
+   ],
+   "filename_prefix": "lecture14/shot_1",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "Save Video · shot 1"
+  }
+ },
+ "201": {
+  "class_type": "LoadImageOutput",
+  "inputs": {
+   "image": "scene_2_00001_.png [output]"
+  },
+  "_meta": {
+   "title": "Load Image (from Outputs) · scene 2"
+  }
+ },
+ "202": {
+  "class_type": "MiniMaxH3ImageToVideo",
+  "inputs": {
+   "clip": [
+    "13",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ],
+   "prompt": "Elias slowly raises the telescope to his eye while the camera remains static, capturing the stillness of the moment.\n\nAudio: natural ambience only, sea wind across the gallery railing and distant gulls.",
+   "width": 1344,
+   "height": 768,
+   "length": 124,
+   "first_frame": [
+    "201",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "MiniMax H3 Image to Video · shot 2"
+  }
+ },
+ "203": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 1441
+  },
+  "_meta": {
+   "title": "Random Noise · shot 2"
+  }
+ },
+ "204": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "conditioning": [
+    "202",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Basic Guider · shot 2"
+  }
+ },
+ "205": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "203",
+    0
+   ],
+   "guider": [
+    "204",
+    0
+   ],
+   "sampler": [
+    "16",
+    0
+   ],
+   "sigmas": [
+    "17",
+    0
+   ],
+   "latent_image": [
+    "202",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "Sampler · shot 2"
+  }
+ },
+ "206": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "205",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · shot 2"
+  }
+ },
+ "207": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "205",
+    0
+   ],
+   "vae": [
+    "15",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode Audio · shot 2"
+  }
+ },
+ "208": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "206",
+    0
+   ],
+   "audio": [
+    "207",
+    0
+   ],
+   "fps": 24.0,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "chroma_subsampling": "auto",
+   "codec": "none"
+  },
+  "_meta": {
+   "title": "Create Video · shot 2"
+  }
+ },
+ "209": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "208",
+    0
+   ],
+   "filename_prefix": "lecture14/shot_2",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "Save Video · shot 2"
+  }
+ },
+ "301": {
+  "class_type": "LoadImageOutput",
+  "inputs": {
+   "image": "scene_3_00001_.png [output]"
+  },
+  "_meta": {
+   "title": "Load Image (from Outputs) · scene 3"
+  }
+ },
+ "302": {
+  "class_type": "MiniMaxH3ImageToVideo",
+  "inputs": {
+   "clip": [
+    "13",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ],
+   "prompt": "The fishing boat glides across the water while Elias waves, and the camera holds steady on the scene.\n\nAudio: natural ambience only, gentle harbour water, the distant engine of the fishing boat and gulls.",
+   "width": 1344,
+   "height": 768,
+   "length": 124,
+   "first_frame": [
+    "301",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "MiniMax H3 Image to Video · shot 3"
+  }
+ },
+ "303": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 1442
+  },
+  "_meta": {
+   "title": "Random Noise · shot 3"
+  }
+ },
+ "304": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "conditioning": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Basic Guider · shot 3"
+  }
+ },
+ "305": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "303",
+    0
+   ],
+   "guider": [
+    "304",
+    0
+   ],
+   "sampler": [
+    "16",
+    0
+   ],
+   "sigmas": [
+    "17",
+    0
+   ],
+   "latent_image": [
+    "302",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "Sampler · shot 3"
+  }
+ },
+ "306": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "305",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · shot 3"
+  }
+ },
+ "307": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "305",
+    0
+   ],
+   "vae": [
+    "15",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode Audio · shot 3"
+  }
+ },
+ "308": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "306",
+    0
+   ],
+   "audio": [
+    "307",
+    0
+   ],
+   "fps": 24.0,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "chroma_subsampling": "auto",
+   "codec": "none"
+  },
+  "_meta": {
+   "title": "Create Video · shot 3"
+  }
+ },
+ "309": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "308",
+    0
+   ],
+   "filename_prefix": "lecture14/shot_3",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "Save Video · shot 3"
+  }
+ }
+}

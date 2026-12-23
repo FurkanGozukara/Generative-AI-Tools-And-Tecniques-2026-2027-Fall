@@ -1,0 +1,247 @@
+{
+  "id": "150e0424-3900-505b-b879-dcf4fb3ed0a5",
+  "revision": 0,
+  "last_node_id": 4,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "CLIPLoader",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        420,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3.5_9b_w4a8_gptq.safetensors",
+        "stable_diffusion",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3.5_9b_w4a8_gptq.safetensors",
+        "type": "stable_diffusion",
+        "device": "default"
+      },
+      "title": "Load CLIP · Qwen3.5 9B",
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 2,
+      "type": "TextGenerateV2",
+      "pos": [
+        480,
+        0
+      ],
+      "size": [
+        620,
+        520
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        },
+        {
+          "name": "images.image1",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": null
+        },
+        {
+          "name": "system_prompt",
+          "type": "STRING",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "model_state",
+          "type": "MODEL_STATE",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "generated_text",
+          "type": "STRING",
+          "links": [
+            2,
+            3
+          ]
+        },
+        {
+          "name": "thinking",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "model_state",
+          "type": "MODEL_STATE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextGenerateV2"
+      },
+      "widgets_values": [
+        "Write the shot script for this brief.\n\nDawn at the lighthouse. A 16:9 web clip of about fifteen seconds, three shots of five seconds each, about one original fictional man: Elias, a lighthouse keeper in his sixties with a mustard-yellow knit cap, a navy peacoat with brass buttons and a short grey beard. Wide and medium-wide views only.\nShot 1, wide, at dawn: Elias walks up the cliff path toward a white lighthouse, carrying a brass oil lantern.\nShot 2, medium-wide: on the iron gallery of the lighthouse, Elias raises a brass telescope toward the sea.\nShot 3, wide, in the morning: a red-hulled fishing boat crosses the calm bay toward the harbour while Elias waves from the lighthouse gallery in the foreground.\n\nFor each shot, write three labelled lines:\nIMAGE: one paragraph for a still image model that describes what the frame shows, the way a photographer would describe the picture.\nMOTION: one or two sentences that describe only what moves during the five seconds and how the camera moves.\nNARRATION: one sentence for a calm narrator, at most ten words.\nStart each shot with SHOT 1, SHOT 2 or SHOT 3 on its own line. Write plain text only.",
+        1200,
+        "off",
+        false,
+        true,
+        "auto"
+      ],
+      "widgets_values_named": {
+        "prompt": "Write the shot script for this brief.\n\nDawn at the lighthouse. A 16:9 web clip of about fifteen seconds, three shots of five seconds each, about one original fictional man: Elias, a lighthouse keeper in his sixties with a mustard-yellow knit cap, a navy peacoat with brass buttons and a short grey beard. Wide and medium-wide views only.\nShot 1, wide, at dawn: Elias walks up the cliff path toward a white lighthouse, carrying a brass oil lantern.\nShot 2, medium-wide: on the iron gallery of the lighthouse, Elias raises a brass telescope toward the sea.\nShot 3, wide, in the morning: a red-hulled fishing boat crosses the calm bay toward the harbour while Elias waves from the lighthouse gallery in the foreground.\n\nFor each shot, write three labelled lines:\nIMAGE: one paragraph for a still image model that describes what the frame shows, the way a photographer would describe the picture.\nMOTION: one or two sentences that describe only what moves during the five seconds and how the camera moves.\nNARRATION: one sentence for a calm narrator, at most ten words.\nStart each shot with SHOT 1, SHOT 2 or SHOT 3 on its own line. Write plain text only.",
+        "max_length": 1200,
+        "sampling_mode": "off",
+        "thinking": false,
+        "use_default_template": true,
+        "mtp": "auto"
+      },
+      "title": "Generate Text · Shot script",
+      "color": "#503b2c",
+      "bgcolor": "#332922"
+    },
+    {
+      "id": 3,
+      "type": "PreviewAny",
+      "pos": [
+        1160,
+        0
+      ],
+      "size": [
+        560,
+        520
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "STRING",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "title": "Preview · Script"
+    },
+    {
+      "id": 4,
+      "type": "SaveText",
+      "pos": [
+        1160,
+        570
+      ],
+      "size": [
+        400,
+        110
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveText"
+      },
+      "widgets_values": [
+        "lecture14/script",
+        "txt"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture14/script",
+        "format": "txt"
+      },
+      "title": "Save Text · script",
+      "color": "#233a2b",
+      "bgcolor": "#1b2e22"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "STRING"
+    ],
+    [
+      3,
+      2,
+      0,
+      4,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8,
+      "offset": [
+        60,
+        120
+      ]
+    }
+  },
+  "version": 0.4
+}

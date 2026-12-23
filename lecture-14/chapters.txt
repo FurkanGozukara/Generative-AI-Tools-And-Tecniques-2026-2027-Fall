@@ -1,0 +1,39 @@
+0:00 From a written brief to a clip others can trust
+0:58 Check the ComfyUI, frontend and template versions
+1:17 Tour the lecture workflows and course helpers
+2:01 Write the brief and its acceptance rule first
+2:39 Set the recipe decision rule and the stage table
+3:07 Install the Qwen 3.5 9B script model
+4:02 Generate the shot script with sampling turned off
+4:29 Catch an image and motion mismatch in shot two
+4:45 Fix the line in a reviewed copy only
+6:21 Generate the anchor image of the lighthouse keeper
+6:55 Generate three scenes with recipe A at 25 steps
+7:24 Log the wrong walking direction in the stage table
+7:51 Run recipe B at 12 steps and compare times
+8:35 Animate the three scenes into shots with H3
+9:36 Play each shot and check it against the brief
+10:02 Clone the voice and generate the music bed
+10:33 Generate a calm music bed with ACE-Step
+10:53 Assemble shots, voice and music to the loudness target
+12:09 Read the companion folder the way a learner would
+12:47 See what a workflow file holds and leaves out
+13:28 Start a separate ComfyUI with its own base directory
+14:04 Rerun the script graph and match the reference text
+14:29 Point the assembly helper at a relative stage folder
+15:50 Trace the wrong walking direction to one stage
+16:23 Read job IDs and saved outputs before rerunning
+16:44 Fix scene one's prompt and rerun only that scene
+17:40 Rerun only shot one and assemble the clip again
+20:25 Swap the boat with SAM 3.1 region repair
+22:59 Pin a composition at frame 72 with a timed guide
+24:48 Check every cut with saved frames and SSIM scores
+25:21 Why a different boat still scores a high SSIM
+25:45 Blind test both image recipes on one written rule
+27:17 Count the cost per accepted image, not per image
+28:32 Check the final file against the brief's destination
+29:42 Crop, pad or generate natively for 9:16 feeds
+30:30 Compare them with a clip generated natively in 9:16
+32:11 Write the reproducibility record with a Manager snapshot
+33:34 Hand over the files and protect a shared ComfyUI
+33:57 Fourteen lectures end in one clip others can repeat

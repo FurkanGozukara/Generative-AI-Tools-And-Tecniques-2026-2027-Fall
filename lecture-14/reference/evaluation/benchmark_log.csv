@@ -1,0 +1,19 @@
+time,run,models,seed,seconds,peak_vram_mb,before_vram_mb,peak_ram_gb,before_ram_gb,outcome
+2026-12-19T10:46:10,1,qwen_image_2.1_int8_convrot,1419,7.59,21138,5554,40.38,38.06,success
+2026-12-19T10:50:10,2,qwen_image_2.1_int8_convrot,1432,112.39,32113,20339,41.1,39.27,success
+2026-12-19T10:54:30,3,qwen_image_2.1_int8_convrot,1432,50.75,32052,21161,40.69,39.74,success
+2026-12-19T11:03:57,4,minimax_h3_fl2va_pruned_int8_convrot,1441,431.05,31701,5446,49.31,36.1,success
+2026-12-19T11:17:28,5,(no diffusion model),22,6.09,5743,5647,36.98,36.79,success
+2026-12-19T11:17:55,6,acestep_v1.5_turbo,1461,4.9,16371,5647,37.92,37.6,success
+2026-12-19T12:39:08,7,qwen_image_2.1_int8_convrot,1432,31.3,31876,5724,39.96,38.48,success
+2026-12-19T12:45:56,8,minimax_h3_fl2va_pruned_int8_convrot,1441,150.84,31681,20449,46.94,39.4,success
+2026-12-19T12:50:29,9,sam3.1_multiplex_fp16 + minimax_h3_fl2va_pruned_int8_convrot,1492,15.78,31726,30312,46.86,42.97,success
+2026-12-19T12:54:14,10,sam3.1_multiplex_fp16 + minimax_h3_fl2va_pruned_int8_convrot,631815917901811,187.29,31701,29789,64.52,46.46,success
+2026-12-19T12:58:04,11,minimax_h3_ref2va_pruned_int8_convrot,1501,164.19,31726,24205,62.15,62.15,success
+2026-12-19T13:16:40,12,sam3.1_multiplex_fp16 + minimax_h3_fl2va_pruned_int8_convrot,1492,13.35,9155,5987,40.88,39.04,success
+2026-12-19T13:20:25,13,sam3.1_multiplex_fp16 + minimax_h3_fl2va_pruned_int8_convrot,999048881635241,187.44,31675,7843,65.76,41.01,success
+2026-12-19T13:24:19,14,minimax_h3_ref2va_pruned_int8_convrot,1501,159.47,31657,24233,55.63,55.63,success
+2026-12-19T13:34:26,15,sam3.1_multiplex_fp16 + minimax_h3_fl2va_pruned_int8_convrot,1492,12.6,9092,5956,35.65,33.75,success
+2026-12-19T13:38:07,16,sam3.1_multiplex_fp16 + minimax_h3_fl2va_pruned_int8_convrot,237723827488054,184.12,31676,7812,60.27,35.53,success
+2026-12-19T13:42:44,17,minimax_h3_ref2va_pruned_int8_convrot,1501,158.53,31720,24199,55.03,55.03,success
+2026-12-19T14:47:22,18,minimax_h3_ref2va_pruned_int8_convrot,1102,1275.58,31687,6015,50.07,36.63,success

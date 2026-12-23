@@ -1,0 +1,57 @@
+{
+ "1": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3.5_9b_w4a8_gptq.safetensors",
+   "type": "stable_diffusion",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "Load CLIP · Qwen3.5 9B"
+  }
+ },
+ "2": {
+  "class_type": "TextGenerateV2",
+  "inputs": {
+   "clip": [
+    "1",
+    0
+   ],
+   "prompt": "Write the shot script for this brief.\n\nDawn at the lighthouse. A 16:9 web clip of about fifteen seconds, three shots of five seconds each, about one original fictional man: Elias, a lighthouse keeper in his sixties with a mustard-yellow knit cap, a navy peacoat with brass buttons and a short grey beard. Wide and medium-wide views only.\nShot 1, wide, at dawn: Elias walks up the cliff path toward a white lighthouse, carrying a brass oil lantern.\nShot 2, medium-wide: on the iron gallery of the lighthouse, Elias raises a brass telescope toward the sea.\nShot 3, wide, in the morning: a red-hulled fishing boat crosses the calm bay toward the harbour while Elias waves from the lighthouse gallery in the foreground.\n\nFor each shot, write three labelled lines:\nIMAGE: one paragraph for a still image model that describes what the frame shows, the way a photographer would describe the picture.\nMOTION: one or two sentences that describe only what moves during the five seconds and how the camera moves.\nNARRATION: one sentence for a calm narrator, at most ten words.\nStart each shot with SHOT 1, SHOT 2 or SHOT 3 on its own line. Write plain text only.",
+   "max_length": 1200,
+   "sampling_mode": "off",
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "Generate Text · Shot script"
+  }
+ },
+ "3": {
+  "class_type": "PreviewAny",
+  "inputs": {
+   "source": [
+    "2",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Preview · Script"
+  }
+ },
+ "4": {
+  "class_type": "SaveText",
+  "inputs": {
+   "text": [
+    "2",
+    0
+   ],
+   "filename_prefix": "lecture14/script",
+   "format": "txt"
+  },
+  "_meta": {
+   "title": "Save Text · script"
+  }
+ }
+}

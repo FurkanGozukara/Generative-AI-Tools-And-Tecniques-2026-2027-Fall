@@ -1,0 +1,18 @@
+# Lecture 14: model folders for a second ComfyUI started with its own --base-directory (port 8190).
+# Each root lists the model subfolders the lecture's workflows load; nothing else is shared.
+lecture14_comfyui:
+    base_path: ../../ComfyUI_Week01/models/
+    text_encoders: text_encoders/
+    diffusion_models: diffusion_models/
+    vae: vae/
+    loras: loras/
+    checkpoints: checkpoints/
+    model_patches: model_patches/
+lecture14_shared:
+    base_path: ../../Shared_Models_Week01/models/
+    text_encoders: text_encoders/
+    diffusion_models: diffusion_models/
+    vae: vae/
+    loras: loras/
+    checkpoints: checkpoints/
+    model_patches: model_patches/

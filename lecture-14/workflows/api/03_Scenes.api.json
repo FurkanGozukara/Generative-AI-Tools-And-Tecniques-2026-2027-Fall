@@ -1,0 +1,298 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "Load Diffusion Model · Qwen Image 2.1"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_8b.safetensors",
+   "type": "qwen_image",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "Load CLIP · Qwen3-VL 8B"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+  },
+  "_meta": {
+   "title": "Load VAE · Qwen Image 2.1"
+  }
+ },
+ "9": {
+  "class_type": "LoadImageOutput",
+  "inputs": {
+   "image": "anchor_00001_.png [output]"
+  },
+  "_meta": {
+   "title": "Load Image (from Outputs) · anchor"
+  }
+ },
+ "10": {
+  "class_type": "EmptyLatentImage",
+  "inputs": {
+   "width": 1344,
+   "height": 768,
+   "batch_size": 4
+  },
+  "_meta": {
+   "title": "Empty Latent · 1344 x 768 x 4"
+  }
+ },
+ "101": {
+  "class_type": "TextEncodeQwenImage21",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "prompt": "A wide shot captures a rugged cliff path at dawn, where Elias, a man in his sixties with a short grey beard, wears a mustard-yellow knit cap and a navy peacoat with brass buttons. He walks steadily toward a tall white lighthouse in the distance, carrying a brass oil lantern in his hand, while soft morning light illuminates the misty sea below.",
+   "negative_prompt": "",
+   "resolution": 1024,
+   "vae": [
+    "3",
+    0
+   ],
+   "images.image_1": [
+    "9",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Text Encode · Scene 1"
+  }
+ },
+ "102": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "positive": [
+    "101",
+    0
+   ],
+   "negative": [
+    "101",
+    1
+   ],
+   "latent_image": [
+    "10",
+    0
+   ],
+   "seed": 1432,
+   "steps": 25,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0
+  },
+  "_meta": {
+   "title": "KSampler · Scene 1 · 25 steps"
+  }
+ },
+ "103": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "102",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · Scene 1"
+  }
+ },
+ "104": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "103",
+    0
+   ],
+   "filename_prefix": "scene_1"
+  },
+  "_meta": {
+   "title": "Save Image · scene 1"
+  }
+ },
+ "201": {
+  "class_type": "TextEncodeQwenImage21",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "prompt": "A medium-wide view shows Elias standing on the iron gallery of the white lighthouse, his mustard-yellow knit cap and navy coat contrasting against the pale morning sky. He holds a brass telescope lowered at his chest with both hands, looking toward the horizon where the sea meets the sky.",
+   "negative_prompt": "",
+   "resolution": 1024,
+   "vae": [
+    "3",
+    0
+   ],
+   "images.image_1": [
+    "9",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Text Encode · Scene 2"
+  }
+ },
+ "202": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "positive": [
+    "201",
+    0
+   ],
+   "negative": [
+    "201",
+    1
+   ],
+   "latent_image": [
+    "10",
+    0
+   ],
+   "seed": 1436,
+   "steps": 25,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0
+  },
+  "_meta": {
+   "title": "KSampler · Scene 2 · 25 steps"
+  }
+ },
+ "203": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "202",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · Scene 2"
+  }
+ },
+ "204": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "203",
+    0
+   ],
+   "filename_prefix": "scene_2"
+  },
+  "_meta": {
+   "title": "Save Image · scene 2"
+  }
+ },
+ "301": {
+  "class_type": "TextEncodeQwenImage21",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "prompt": "A wide shot frames the calm bay in the morning light, with a red-hulled fishing boat crossing the water toward the harbour in the background. In the foreground, Elias stands on the lighthouse gallery waving his hand, his grey beard and yellow cap visible against the white tower.",
+   "negative_prompt": "",
+   "resolution": 1024,
+   "vae": [
+    "3",
+    0
+   ],
+   "images.image_1": [
+    "9",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Text Encode · Scene 3"
+  }
+ },
+ "302": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "positive": [
+    "301",
+    0
+   ],
+   "negative": [
+    "301",
+    1
+   ],
+   "latent_image": [
+    "10",
+    0
+   ],
+   "seed": 1436,
+   "steps": 25,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0
+  },
+  "_meta": {
+   "title": "KSampler · Scene 3 · 25 steps"
+  }
+ },
+ "303": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "302",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · Scene 3"
+  }
+ },
+ "304": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "303",
+    0
+   ],
+   "filename_prefix": "scene_3"
+  },
+  "_meta": {
+   "title": "Save Image · scene 3"
+  }
+ }
+}

@@ -1,5 +1,9 @@
 # Lecture 11 — Video Generation II: Character References, Story Assembly and Interpolation
 
+**Generative AI Full Course - Lecture 11: MiniMax H3 Talking AI Story With 4 Characters in ComfyUI** (57:49)
+
+▶️ **[Watch Lecture 11](https://www.youtube.com/watch?v=wZFrQNxbqF0)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-11-four-characters-three-voices-one/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
+
 [Download the companion ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_11_Companion_Files.zip) · [Chapters](chapters.txt) · [Course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)
 
 Make a six-clip story with recurring characters in ComfyUI. MiniMax H3 uses reference images for appearance, short voice samples for timbre, and the prompt for the action and dialogue. The supplied story is a fictional AI-generated parody.

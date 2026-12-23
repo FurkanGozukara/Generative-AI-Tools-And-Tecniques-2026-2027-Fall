@@ -1,0 +1,437 @@
+{
+ "11": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "Load Diffusion Model · H3"
+  }
+ },
+ "12": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "11",
+    0
+   ],
+   "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "strength_model": 1.0
+  },
+  "_meta": {
+   "title": "Load LoRA · H3 turbo"
+  }
+ },
+ "13": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "type": "minimax",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "Load CLIP · H3 text encoder"
+  }
+ },
+ "14": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  },
+  "_meta": {
+   "title": "Load VAE · Video"
+  }
+ },
+ "15": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  },
+  "_meta": {
+   "title": "Load VAE · Audio"
+  }
+ },
+ "16": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "res_multistep"
+  },
+  "_meta": {
+   "title": "Select Sampler"
+  }
+ },
+ "17": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 4,
+   "denoise": 1.0
+  },
+  "_meta": {
+   "title": "Basic Scheduler"
+  }
+ },
+ "1": {
+  "class_type": "LoadImageOutput",
+  "inputs": {
+   "image": "anchor_00001_.png [output]"
+  },
+  "_meta": {
+   "title": "Load Image (from Outputs) · identity reference"
+  }
+ },
+ "2": {
+  "class_type": "LoadImageOutput",
+  "inputs": {
+   "image": "scene_2_00001_.png [output]"
+  },
+  "_meta": {
+   "title": "Load Image (from Outputs) · composition to pin"
+  }
+ },
+ "3": {
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "inputs": {
+   "clip": [
+    "13",
+    0
+   ],
+   "prompt": "subject_definitions:\n<Subject 1> is the lighthouse keeper in <Picture 1>, a man in his sixties with a short grey beard, a mustard-yellow knit cap, a navy double-breasted peacoat with brass buttons, dark grey trousers and brown leather boots.\n\nsummary:\n[reference generation] A single shot of <Subject 1> on the iron gallery of a white lighthouse in the morning.\n\ndetailed_description:\n[Shot 1] A fixed camera frames the iron gallery railing with the pale sea and sky beyond. <Subject 1> steps out from behind the white tower, walks along the gallery to the railing and stops there, holding a brass telescope lowered at his chest with both hands and looking toward the horizon. Soft, even morning light.\n\noverall_soundscape:\nSea wind across the gallery railing, his boots on the iron floor and distant gulls.",
+   "width": 1344,
+   "height": 768,
+   "length": 124,
+   "ref_image_size": "match",
+   "vae": [
+    "14",
+    0
+   ],
+   "audio_vae": [
+    "15",
+    0
+   ],
+   "ref_images.ref_image_0": [
+    "1",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "MiniMax H3 Reference to Video"
+  }
+ },
+ "4": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "3",
+    0
+   ],
+   "latent": [
+    "3",
+    1
+   ],
+   "frame_idx": 72,
+   "vae": [
+    "14",
+    0
+   ],
+   "image": [
+    "2",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "MiniMax H3 Add Guide · frame"
+  }
+ },
+ "103": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 1501
+  },
+  "_meta": {
+   "title": "Random Noise · guided"
+  }
+ },
+ "104": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "conditioning": [
+    "4",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Basic Guider · guided"
+  }
+ },
+ "105": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "103",
+    0
+   ],
+   "guider": [
+    "104",
+    0
+   ],
+   "sampler": [
+    "16",
+    0
+   ],
+   "sigmas": [
+    "17",
+    0
+   ],
+   "latent_image": [
+    "3",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "Sampler · guided"
+  }
+ },
+ "106": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "105",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · guided"
+  }
+ },
+ "107": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "105",
+    0
+   ],
+   "vae": [
+    "15",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode Audio · guided"
+  }
+ },
+ "108": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "106",
+    0
+   ],
+   "audio": [
+    "107",
+    0
+   ],
+   "fps": 24.0,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "chroma_subsampling": "auto",
+   "codec": "none"
+  },
+  "_meta": {
+   "title": "Create Video · guided"
+  }
+ },
+ "109": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "108",
+    0
+   ],
+   "filename_prefix": "lecture14/guided",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "Save Video · guided"
+  }
+ },
+ "203": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 1501
+  },
+  "_meta": {
+   "title": "Random Noise · unguided"
+  }
+ },
+ "204": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "12",
+    0
+   ],
+   "conditioning": [
+    "3",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Basic Guider · unguided"
+  }
+ },
+ "205": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "203",
+    0
+   ],
+   "guider": [
+    "204",
+    0
+   ],
+   "sampler": [
+    "16",
+    0
+   ],
+   "sigmas": [
+    "17",
+    0
+   ],
+   "latent_image": [
+    "3",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "Sampler · unguided"
+  }
+ },
+ "206": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "205",
+    0
+   ],
+   "vae": [
+    "14",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode · unguided"
+  }
+ },
+ "207": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "205",
+    0
+   ],
+   "vae": [
+    "15",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "VAE Decode Audio · unguided"
+  }
+ },
+ "208": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "206",
+    0
+   ],
+   "audio": [
+    "207",
+    0
+   ],
+   "fps": 24.0,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "chroma_subsampling": "auto",
+   "codec": "none"
+  },
+  "_meta": {
+   "title": "Create Video · unguided"
+  }
+ },
+ "209": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "208",
+    0
+   ],
+   "filename_prefix": "lecture14/unguided",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "Save Video · unguided"
+  }
+ },
+ "41": {
+  "class_type": "ImageFromBatch",
+  "inputs": {
+   "image": [
+    "106",
+    0
+   ],
+   "batch_index": 72,
+   "length": 1
+  },
+  "_meta": {
+   "title": "Frame 72 · guided"
+  }
+ },
+ "42": {
+  "class_type": "ImageFromBatch",
+  "inputs": {
+   "image": [
+    "206",
+    0
+   ],
+   "batch_index": 72,
+   "length": 1
+  },
+  "_meta": {
+   "title": "Frame 72 · unguided"
+  }
+ },
+ "43": {
+  "class_type": "ImageCompare",
+  "inputs": {
+   "image_a": [
+    "41",
+    0
+   ],
+   "image_b": [
+    "42",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "Compare · frame 72, guided and unguided"
+  }
+ }
+}

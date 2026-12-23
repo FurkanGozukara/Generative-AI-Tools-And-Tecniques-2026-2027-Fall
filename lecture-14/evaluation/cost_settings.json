@@ -1,0 +1,31 @@
+{
+  "benchmark_csv": "../tools/benchmark_log.csv",
+  "accepted_csv": "blind/accepted.csv",
+  "output_csv": "cost.csv",
+  "startup": {
+    "run": 1,
+    "what": "the anchor image, the first run that loaded Qwen Image 2.1"
+  },
+  "recipes": {
+    "Recipe A (Qwen Image 2.1, 25 steps)": {
+      "model": "qwen_image_2.1_int8_convrot, anchor reference, 25 steps",
+      "runs": [
+        "2:12"
+      ]
+    },
+    "Recipe B (Qwen Image 2.1, 12 steps)": {
+      "model": "qwen_image_2.1_int8_convrot, anchor reference, 12 steps",
+      "runs": [
+        "3:12"
+      ]
+    }
+  },
+  "assumptions": {
+    "system_power_watts": 800,
+    "price_per_kwh": 3.5,
+    "currency": "TRY",
+    "hardware_price": 150000,
+    "amortisation_years": 3,
+    "use_hours_per_day": 8
+  }
+}

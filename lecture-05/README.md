@@ -1,8 +1,8 @@
 # Lecture 5 — Masks, Inpainting, Outpainting, Segmentation & Compositing
 
-**Generative AI Full Course - Lecture 5: Select Objects with Words Using SAM3**
+**Generative AI Full Course - Lecture 5: SAM3 vs Hand-Painted Masks: Select Objects with Words** (51:51)
 
-▶️ **[Watch Lecture 5](https://youtu.be/DJcgVASlg38)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 5](https://www.youtube.com/watch?v=DJcgVASlg38)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-5-hard-vs-soft-masks-differential/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 Choose exactly where an image changes. In this 51:51 lecture you paint hard and soft masks, repair an invented signature with Differential Diffusion, extend a scene, select objects with words using SAM3, edit a face inside a 4096-pixel photograph with Crop-and-Stitch, create a transparent asset and move an object between Qwen-Image-Layered layers.
 

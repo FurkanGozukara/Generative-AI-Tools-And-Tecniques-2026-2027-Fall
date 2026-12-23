@@ -1,0 +1,43 @@
+{
+  "criterion": "Is this usable as its scene in the brief: the same man as the reference (face, yellow knit cap, navy double-breasted peacoat with brass buttons, short grey beard), doing the scene's action in the scene's setting?",
+  "image_folder": "../../ComfyUI_Week01/output",
+  "reference": "../../ComfyUI_Week01/output/anchor_00001_.png",
+  "output_folder": "blind",
+  "shuffle_seed": 14,
+  "columns": 6,
+  "recipes": {
+    "Recipe A (Qwen Image 2.1, 25 steps)": [
+      "scene_1_00001_.png",
+      "scene_1_00002_.png",
+      "scene_1_00003_.png",
+      "scene_1_00004_.png",
+      "scene_2_00001_.png",
+      "scene_2_00002_.png",
+      "scene_2_00003_.png",
+      "scene_2_00004_.png",
+      "scene_3_00001_.png",
+      "scene_3_00002_.png",
+      "scene_3_00003_.png",
+      "scene_3_00004_.png"
+    ],
+    "Recipe B (Qwen Image 2.1, 12 steps)": [
+      "recipe_b_scene_1_00001_.png",
+      "recipe_b_scene_1_00002_.png",
+      "recipe_b_scene_1_00003_.png",
+      "recipe_b_scene_1_00004_.png",
+      "recipe_b_scene_2_00001_.png",
+      "recipe_b_scene_2_00002_.png",
+      "recipe_b_scene_2_00003_.png",
+      "recipe_b_scene_2_00004_.png",
+      "recipe_b_scene_3_00001_.png",
+      "recipe_b_scene_3_00002_.png",
+      "recipe_b_scene_3_00003_.png",
+      "recipe_b_scene_3_00004_.png"
+    ]
+  },
+  "scenes": {
+    "1": "wide, at dawn: Elias walks up the cliff path toward a white lighthouse, carrying a brass oil lantern.",
+    "2": "medium-wide: on the iron gallery of the lighthouse, Elias holds a brass telescope, ready to raise it toward the sea.",
+    "3": "wide, in the morning: a red-hulled fishing boat crosses the calm bay toward the harbour while Elias waves from the lighthouse gallery in the foreground."
+  }
+}

@@ -1,8 +1,8 @@
 # Lecture 4 — Image Editing and Instruction Models
 
-**Generative AI Full Course - Lecture 4: Consistent Characters & Storyboards with AI Image Editing**
+**Generative AI Full Course - Lecture 4: Edit Any Photo by Instruction: Characters, Signs, Relighting** (30:48)
 
-▶️ **[Watch Lecture 4](https://youtu.be/abWxRSQFQz8)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 4](https://www.youtube.com/watch?v=abWxRSQFQz8)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-4-consistent-characters-storyboards/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 Companion files for the completed 30:48 lecture: image-to-image denoise, instruction edits, preservation, difference maps, text replacement, two references, character consistency, sequential edits and relighting.
 

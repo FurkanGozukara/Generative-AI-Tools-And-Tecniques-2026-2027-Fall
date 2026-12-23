@@ -1,8 +1,8 @@
 # Lecture 6 — Structure, composition and ComfyUI in Colab
 
-**Generative AI Full Course - Lecture 6: Stack Depth + Pose for Structural Control**
+**Generative AI Full Course - Lecture 6: No Powerful GPU? Run ComfyUI in Google Colab** (1:09:13)
 
-▶️ **[Watch Lecture 6](https://www.youtube.com/watch?v=h4-F5Jx-HQo)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 6](https://www.youtube.com/watch?v=h4-F5Jx-HQo)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-6-stack-depth-pose-for-structural/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 [Download the complete companion ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_06_Companion_Files.zip) · [Open the latest notebook in Colab](https://colab.research.google.com/github/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/blob/main/lecture-06/colab/Qwen-Image-2.1_ComfyUI_Colab.ipynb) · [Download notebook](colab/Qwen-Image-2.1_ComfyUI_Colab.ipynb)
 

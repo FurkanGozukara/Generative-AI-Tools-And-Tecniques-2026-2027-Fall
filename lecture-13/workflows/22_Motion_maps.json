@@ -1,0 +1,716 @@
+{
+  "id": "201faeb6-ed3f-5282-9de3-cdf11275088b",
+  "revision": 0,
+  "last_node_id": 804,
+  "last_link_id": 12,
+  "nodes": [
+    {
+      "id": 174,
+      "type": "LoadVideo",
+      "pos": [
+        0,
+        245
+      ],
+      "size": [
+        322,
+        565
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "widgets_values": [
+        "lecture13_motion.mp4",
+        "image"
+      ],
+      "widgets_values_named": {
+        "file": "lecture13_motion.mp4",
+        "upload": "image"
+      },
+      "title": "Load Video · Original motion"
+    },
+    {
+      "id": 692,
+      "type": "GetVideoComponents",
+      "pos": [
+        395,
+        424
+      ],
+      "size": [
+        256,
+        143
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            4,
+            7
+          ]
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": []
+        },
+        {
+          "name": "fps",
+          "type": "FLOAT",
+          "links": []
+        },
+        {
+          "name": "bit_depth",
+          "type": "COMBO",
+          "links": []
+        },
+        {
+          "name": "color_space",
+          "type": "COMBO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GetVideoComponents"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "title": "Get Video Components"
+    },
+    {
+      "id": 673,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        705,
+        85
+      ],
+      "size": [
+        382,
+        110
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": []
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "sdpose_wholebody_fp16.safetensors"
+      ],
+      "widgets_values_named": {
+        "ckpt_name": "sdpose_wholebody_fp16.safetensors"
+      },
+      "title": "Load Checkpoint · SDPose",
+      "color": "#203952",
+      "bgcolor": "#192e40"
+    },
+    {
+      "id": 671,
+      "type": "SDPoseKeypointExtractor",
+      "pos": [
+        1150,
+        95
+      ],
+      "size": [
+        323,
+        171
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 3
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 4
+        },
+        {
+          "name": "bboxes",
+          "type": "BOUNDING_BOX",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "keypoints",
+          "type": "POSE_KEYPOINT",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SDPoseKeypointExtractor"
+      },
+      "widgets_values": [
+        4
+      ],
+      "widgets_values_named": {
+        "batch_size": 4
+      },
+      "title": "SDPose Keypoint Extractor",
+      "color": "#203952",
+      "bgcolor": "#192e40"
+    },
+    {
+      "id": 672,
+      "type": "SDPoseDrawKeypoints",
+      "pos": [
+        1540,
+        95
+      ],
+      "size": [
+        320,
+        282
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "keypoints",
+          "type": "POSE_KEYPOINT",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SDPoseDrawKeypoints"
+      },
+      "widgets_values": [
+        true,
+        true,
+        true,
+        true,
+        4,
+        2,
+        0.5,
+        true
+      ],
+      "widgets_values_named": {
+        "draw_body": true,
+        "draw_hands": true,
+        "draw_face": true,
+        "draw_feet": true,
+        "stick_width": 4,
+        "face_point_size": 2,
+        "score_threshold": 0.5,
+        "draw_head": true
+      },
+      "title": "SDPose Draw Keypoints",
+      "color": "#203952",
+      "bgcolor": "#192e40"
+    },
+    {
+      "id": 82,
+      "type": "LoadDA3Model",
+      "pos": [
+        705,
+        725
+      ],
+      "size": [
+        382,
+        105
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "DA3_MODEL",
+          "type": "DA3_MODEL",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadDA3Model"
+      },
+      "widgets_values": [
+        "depth_anything_3_mono_large.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "model_name": "depth_anything_3_mono_large.safetensors",
+        "weight_dtype": "default"
+      },
+      "title": "Load Depth Anything 3",
+      "color": "#19433e",
+      "bgcolor": "#14332f"
+    },
+    {
+      "id": 5,
+      "type": "DA3Inference",
+      "pos": [
+        1150,
+        720
+      ],
+      "size": [
+        323,
+        172
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "da3_model",
+          "type": "DA3_MODEL",
+          "link": 6
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "da3_geometry",
+          "type": "DA3_GEOMETRY",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DA3Inference"
+      },
+      "widgets_values": [
+        504,
+        "lower_bound_resize",
+        "mono"
+      ],
+      "widgets_values_named": {
+        "resolution": 504,
+        "resize_method": "lower_bound_resize",
+        "mode": "mono"
+      },
+      "title": "Run Depth Anything 3",
+      "color": "#19433e",
+      "bgcolor": "#14332f"
+    },
+    {
+      "id": 7,
+      "type": "DA3Render",
+      "pos": [
+        1540,
+        720
+      ],
+      "size": [
+        320,
+        170
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "da3_geometry",
+          "type": "DA3_GEOMETRY",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DA3Render"
+      },
+      "widgets_values": [
+        "depth",
+        "v2_style",
+        false
+      ],
+      "widgets_values_named": {
+        "output": "depth",
+        "output.normalization": "v2_style",
+        "output.apply_sky_clip": false
+      },
+      "title": "Render Depth Anything 3",
+      "color": "#19433e",
+      "bgcolor": "#14332f"
+    },
+    {
+      "id": 801,
+      "type": "CreateVideo",
+      "pos": [
+        1960,
+        0
+      ],
+      "size": [
+        315,
+        225
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 9
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24.0,
+        8,
+        "sRGB",
+        "auto",
+        "none"
+      ],
+      "widgets_values_named": {
+        "fps": 24.0,
+        "bit_depth": 8,
+        "color_space": "sRGB",
+        "chroma_subsampling": "auto",
+        "codec": "none"
+      },
+      "title": "Create Video · Pose"
+    },
+    {
+      "id": 802,
+      "type": "SaveVideo",
+      "pos": [
+        2350,
+        -95
+      ],
+      "size": [
+        362,
+        680
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "lecture13/L13_pose_map",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture13/L13_pose_map",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      },
+      "title": "Save Video · Pose"
+    },
+    {
+      "id": 803,
+      "type": "CreateVideo",
+      "pos": [
+        1960,
+        805
+      ],
+      "size": [
+        315,
+        225
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24.0,
+        8,
+        "sRGB",
+        "auto",
+        "none"
+      ],
+      "widgets_values_named": {
+        "fps": 24.0,
+        "bit_depth": 8,
+        "color_space": "sRGB",
+        "chroma_subsampling": "auto",
+        "codec": "none"
+      },
+      "title": "Create Video · Depth"
+    },
+    {
+      "id": 804,
+      "type": "SaveVideo",
+      "pos": [
+        2350,
+        710
+      ],
+      "size": [
+        362,
+        680
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 12
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "lecture13/L13_depth_map",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture13/L13_depth_map",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      },
+      "title": "Save Video · Depth"
+    }
+  ],
+  "links": [
+    [
+      1,
+      174,
+      0,
+      692,
+      0,
+      "VIDEO"
+    ],
+    [
+      2,
+      673,
+      0,
+      671,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      673,
+      2,
+      671,
+      1,
+      "VAE"
+    ],
+    [
+      4,
+      692,
+      0,
+      671,
+      2,
+      "IMAGE"
+    ],
+    [
+      5,
+      671,
+      0,
+      672,
+      0,
+      "POSE_KEYPOINT"
+    ],
+    [
+      6,
+      82,
+      0,
+      5,
+      0,
+      "DA3_MODEL"
+    ],
+    [
+      7,
+      692,
+      0,
+      5,
+      1,
+      "IMAGE"
+    ],
+    [
+      8,
+      5,
+      0,
+      7,
+      0,
+      "DA3_GEOMETRY"
+    ],
+    [
+      9,
+      672,
+      0,
+      801,
+      0,
+      "IMAGE"
+    ],
+    [
+      10,
+      801,
+      0,
+      802,
+      0,
+      "VIDEO"
+    ],
+    [
+      11,
+      7,
+      0,
+      803,
+      0,
+      "IMAGE"
+    ],
+    [
+      12,
+      803,
+      0,
+      804,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8,
+      "offset": [
+        520,
+        -90
+      ]
+    }
+  },
+  "version": 0.4
+}

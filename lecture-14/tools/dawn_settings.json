@@ -1,0 +1,37 @@
+{
+  "name": "dawn_final",
+  "stage_folder": "../../ComfyUI_Week01/output/lecture14",
+  "output_folder": "../delivery",
+  "shots": [
+    "shot_1_00002_.mp4",
+    "shot_2_00001_.mp4",
+    "shot_3_00001_.mp4"
+  ],
+  "voice": [
+    "voice_1_00001.flac",
+    "voice_2_00001.flac",
+    "voice_3_00001.flac"
+  ],
+  "lines": [
+    "The keeper begins his watch at dawn.",
+    "He scans the horizon for any sign.",
+    "A boat returns safely to the harbour."
+  ],
+  "music": "music_bed_00001.flac",
+  "line_start": 0.6,
+  "caption_tail": 0.3,
+  "dialogue_gain_db": 0,
+  "music_gain_db": -14,
+  "effects_gain_db": -8,
+  "loudness_lufs": -14,
+  "true_peak_db": -1,
+  "caption_style": "FontName=Arial,FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,MarginV=28",
+  "portrait_crop_x": [
+    560,
+    900,
+    1000
+  ],
+  "portrait_margin_crop": 36,
+  "portrait_margin_pad": 70,
+  "portrait_caption_style": "FontName=Arial,FontSize=9,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=0.7,Shadow=0"
+}

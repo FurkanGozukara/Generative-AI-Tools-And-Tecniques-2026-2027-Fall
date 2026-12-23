@@ -1,0 +1,32 @@
+0:00 Turn one photo into a textured 3D model
+0:44 Check the updated ComfyUI version in Settings
+1:02 Copy the lecture inputs into ComfyUI folders
+2:50 Compare a mesh, point cloud and Gaussian splats
+4:18 Download six files for single-view 3D reconstruction
+6:32 Match each model file to its folder
+9:10 Prepare the mask and estimate the camera angle
+10:10 Follow voxels through shape and texture generation
+10:58 Turn the mesh to inspect the hidden side
+11:53 Run again with the original background visible
+12:42 Ask Qwen to imagine four camera views
+13:55 Check the handle across the generated angles
+14:33 Prepare the four views for the image loaders
+15:53 Install the separate Pixal3D model for multiple views
+17:08 Connect generated views in the correct order
+18:18 Reconstruct the mug from four real photos
+19:06 Compare three meshes against the rear photo
+19:31 Describe a lantern and generate its reference picture
+21:01 Turn the lantern image into a mesh
+21:54 Compare remesh resolutions at the handle opening
+22:53 Reduce triangles and check the resulting wireframe
+23:20 Unwrap the surface and inspect UV islands
+23:50 Bake textures and apply them to the mesh
+24:20 Change the lighting to test the material
+25:22 Check GLB scale, dimensions and material channels
+25:50 Reopen the numbered file and compare measurements
+27:51 Install the MiniMax H3 Fun ControlNet Union patch
+28:54 Extract pose and depth from one performance
+30:25 Guide a new character with a pose sequence
+31:34 Switch to depth while keeping the same character
+32:24 Compare wrist movement, shoe contact and identity
+32:54 Save the evidence behind the generated model

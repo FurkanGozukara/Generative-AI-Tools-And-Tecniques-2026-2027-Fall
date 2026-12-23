@@ -1,0 +1,21 @@
+{
+  "comfyui_url": "http://127.0.0.1:8189",
+  "comfyui_root": "../../ComfyUI_Week01",
+  "workflows": "../workflows",
+  "api_workflows": "../workflows/api",
+  "benchmark_csv": "../tools/benchmark_log.csv",
+  "model_folders": [
+    "diffusion_models",
+    "text_encoders",
+    "vae",
+    "loras",
+    "checkpoints",
+    "model_patches"
+  ],
+  "model_roots": [
+    "../../ComfyUI_Week01/models",
+    "../../Shared_Models_Week01/models"
+  ],
+  "hash_models": false,
+  "output": "../REPRODUCIBILITY.md"
+}

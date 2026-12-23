@@ -1,0 +1,42 @@
+Lecture 14 commands, in lecture order.
+Open a Command Prompt in the folder named in brackets, then paste the command line under the description.
+
+Assemble the clip from its saved stages (folder: lecture-14\tools)
+assemble.bat dawn_settings.json
+
+Start a second ComfyUI with its own base directory on port 8190 (the model folders come from the companion copy's learner_model_paths.yaml) (folder: ComfyUI_Week01)
+venv\Scripts\python.exe main.py --port 8190 --base-directory ..\Lecture14_Learner_Home --extra-model-paths-config ..\lecture-14\tools\learner_model_paths.yaml
+
+Assemble from the companion copy after stage_folder is changed to ../reference/stages (folder: lecture-14\tools): paste the line under "Assemble the clip from its saved stages" above again
+
+Assemble again after shot 1 is repaired (folder: lecture-14\tools): paste the line under "Assemble the clip from its saved stages" above again
+
+Frames, SSIM and a contact sheet of the final clip (folder: lecture-14\tools)
+frame_check.bat ..\delivery\dawn_final.mp4 --shots 3
+
+Compare the original shot 3 with the repaired shot 3 (folder: lecture-14\tools)
+frame_check.bat ..\..\ComfyUI_Week01\output\lecture14\shot_3_00001_.mp4 ..\..\ComfyUI_Week01\output\lecture14\shot_3_repaired_00001_.mp4
+
+Shuffle and number the scene attempts of both recipes (the key stays hidden) (folder: lecture-14\tools)
+blind.bat make ..\evaluation\blind_settings.json
+
+Reveal the key after rating every number in evaluation\blind\ratings.txt (folder: lecture-14\tools)
+blind.bat reveal ..\evaluation\blind_settings.json
+
+Cost per accepted image from the monitor rows named in cost_settings.json (folder: lecture-14\tools)
+cost.bat ..\evaluation\cost_settings.json
+
+Streams, frame size, frame rate, duration and size of the final clip (folder: lecture-14\delivery)
+ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels:format=duration,size -of default=nw=1 dawn_final.mp4
+
+Integrated loudness and true peak of the final clip (folder: lecture-14\delivery)
+ffmpeg -hide_banner -i dawn_final.mp4 -af loudnorm=I=-14:TP=-1:LRA=11:print_format=summary -f null -
+
+Portrait 9:16 copies of the final clip, cropped and padded (folder: lecture-14\tools)
+portrait.bat dawn_settings.json
+
+Write the reproducibility record (REPRODUCIBILITY.md beside the lecture folders) (folder: lecture-14\tools)
+record.bat ..\evaluation\record_settings.json
+
+Save a ComfyUI-Manager snapshot of the running ComfyUI (folder: lecture-14\tools)
+curl --fail -X POST -H "Content-Type: application/json" -d "{}" http://127.0.0.1:8189/v2/snapshot/save

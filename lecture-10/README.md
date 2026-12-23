@@ -1,5 +1,9 @@
 # Lecture 10 — Video Generation I: Foundations and GPU Performance
 
+**Generative AI Full Course - Lecture 10: Wan 2.2 5B, Wan 2.2 14B and MiniMax H3 - Three Video Models** (56:24)
+
+▶️ **[Watch Lecture 10](https://www.youtube.com/watch?v=ZbUltqw81Qk)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-10-ai-video-on-your-own-pc-local/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
+
 [Download the companion ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_10_Companion_Files.zip) · [Chapters](chapters.txt) · [Course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)
 
 Generate a first clip with Wan 2.2, then make video with sound in MiniMax H3. The lecture works through video latents, the frame count for a requested duration, and the effects of precision, fewer sampling steps and different memory settings.

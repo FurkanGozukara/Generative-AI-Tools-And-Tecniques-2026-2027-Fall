@@ -1,0 +1,40 @@
+BRIEF - Dawn at the lighthouse
+Written before any generation. Keep it open while you evaluate: every check below points back to it.
+
+THE CLIP
+A 16:9 web clip of about fifteen seconds, three shots of five seconds each, about one original fictional man:
+Elias, a lighthouse keeper in his sixties with a mustard-yellow knit cap, a navy peacoat with brass buttons
+and a short grey beard. Wide and medium-wide views only.
+Shot 1, wide, at dawn: Elias walks up the cliff path toward a white lighthouse, carrying a brass oil lantern.
+Shot 2, medium-wide: on the iron gallery of the lighthouse, Elias raises a brass telescope toward the sea.
+Shot 3, wide, in the morning: a red-hulled fishing boat crosses the calm bay toward the harbour while Elias
+waves from the lighthouse gallery in the foreground.
+
+DESTINATION
+Picture: 1344 x 768, 24 frames per second, H.264 in MP4, three shots of 124 frames (5.17 s) each.
+Sound: AAC, 48 kHz stereo, -14 LUFS integrated, true peak at most -1 dBTP.
+Words: one narration line per shot, starting about 0.6 s after the shot begins; an instrumental music bed
+under the speech; each shot's own generated ambience as the effects track.
+Captions: an English SRT file beside the video and a copy with the captions burned in.
+Portrait copy: 720 x 1280 for vertical feeds.
+
+ACCEPTANCE (decided now, before seeing any output)
+Scene image: accepted only if it is usable as its scene in this brief: the same man as the anchor image (his face,
+the yellow knit cap, the navy double-breasted peacoat with brass buttons, the short grey beard), doing the scene's
+action in the scene's setting.
+Shot: accepted only if the motion is the brief's action and the man stays the same through all five seconds.
+Final file: accepted only if every value under DESTINATION measures as written and the three shot
+boundaries show no stray frame.
+
+DECISION RULE FOR THE TWO IMAGE RECIPES
+Recipe A: Qwen Image 2.1 with the anchor connected as a reference, 25 steps (03_Scenes).
+Recipe B: the same graph, the same anchor, prompts and seed numbers, with 12 steps (04_Scenes_Recipe_B).
+Choose recipe B only if it reaches at least recipe A's accepted count in less time per accepted image.
+Judge both blind (evaluation/blind_settings.json) before looking at their times.
+
+STAGES (one row each in stages.csv)
+script -> anchor -> scenes -> shots -> voice + music -> assembly
+INVALIDATION RULE
+A changed anchor invalidates the scenes, the shots and everything after them.
+A changed scene prompt invalidates that scene, its shot and the assembly.
+A corrected narration line invalidates only its voice file, the mix and the captions.

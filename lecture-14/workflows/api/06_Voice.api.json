@@ -1,0 +1,107 @@
+{
+ "1": {
+  "class_type": "LoadAudio",
+  "inputs": {
+   "audio": "my_voice_00002.flac"
+  },
+  "_meta": {
+   "title": "Load Audio · your voice sample (Lecture 12)"
+  }
+ },
+ "10": {
+  "class_type": "FL_ChatterboxTTS",
+  "inputs": {
+   "text": "The keeper begins his watch at dawn.",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "seed": 22,
+   "audio_prompt": [
+    "1",
+    0
+   ],
+   "use_cpu": false,
+   "keep_model_loaded": true
+  },
+  "_meta": {
+   "title": "Chatterbox · line 1"
+  }
+ },
+ "11": {
+  "class_type": "SaveAudio",
+  "inputs": {
+   "audio": [
+    "10",
+    0
+   ],
+   "filename_prefix": "lecture14/voice_1"
+  },
+  "_meta": {
+   "title": "Save Audio · voice 1"
+  }
+ },
+ "20": {
+  "class_type": "FL_ChatterboxTTS",
+  "inputs": {
+   "text": "He scans the horizon for any sign.",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "seed": 22,
+   "audio_prompt": [
+    "1",
+    0
+   ],
+   "use_cpu": false,
+   "keep_model_loaded": true
+  },
+  "_meta": {
+   "title": "Chatterbox · line 2"
+  }
+ },
+ "21": {
+  "class_type": "SaveAudio",
+  "inputs": {
+   "audio": [
+    "20",
+    0
+   ],
+   "filename_prefix": "lecture14/voice_2"
+  },
+  "_meta": {
+   "title": "Save Audio · voice 2"
+  }
+ },
+ "30": {
+  "class_type": "FL_ChatterboxTTS",
+  "inputs": {
+   "text": "A boat returns safely to the harbour.",
+   "exaggeration": 0.5,
+   "cfg_weight": 0.5,
+   "temperature": 0.8,
+   "seed": 22,
+   "audio_prompt": [
+    "1",
+    0
+   ],
+   "use_cpu": false,
+   "keep_model_loaded": true
+  },
+  "_meta": {
+   "title": "Chatterbox · line 3"
+  }
+ },
+ "31": {
+  "class_type": "SaveAudio",
+  "inputs": {
+   "audio": [
+    "30",
+    0
+   ],
+   "filename_prefix": "lecture14/voice_3"
+  },
+  "_meta": {
+   "title": "Save Audio · voice 3"
+  }
+ }
+}

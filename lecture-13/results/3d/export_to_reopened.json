@@ -1,0 +1,378 @@
+{
+  "reference": "YCB 025 mug",
+  "target_height_m": 0.074717596,
+  "original": {
+    "file": "L13_08_Remesh_and_bake_00002_.glb",
+    "sha256": "8aec7f6d67d822cf58d06e88f439961d7dd1580d704c228939a77cc1f4589172",
+    "axes": "Y up",
+    "unit": "metre",
+    "bounds": [
+      [
+        -0.36865341663360596,
+        -0.3661171495914459,
+        -0.4610755145549774
+      ],
+      [
+        0.3691065311431885,
+        0.34444233775138855,
+        0.4655926823616028
+      ]
+    ],
+    "extent": [
+      0.7377599477767944,
+      0.7105594873428345,
+      0.9266681969165802
+    ],
+    "vertices": 125782,
+    "triangles": 199996,
+    "attributes": [
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "position_sha256": "a96651966462e2859d91f8dcc3a3491bec7bf4e81438b75a34d4c1e0eb67e206",
+    "index_sha256": "dd95b164b128191b63bafe5a1d0d4d0ffd58786bdd10447a8efbf1e08f971e4c",
+    "uv_sha256": "d3f8117c2d1875f8c751244a4d05b83f9c2d670442aebd7c794014d07d7cfa06",
+    "attribute_sha256": {
+      "NORMAL": "60c660161210710681f48002a0c9e67a261be958a3b3327aad7e7b559cc8105c",
+      "POSITION": "a96651966462e2859d91f8dcc3a3491bec7bf4e81438b75a34d4c1e0eb67e206",
+      "TANGENT": "13ade112f57ce6d384af1db184f1d9bdd6d072092080d8d8681df95dbf460adf",
+      "TEXCOORD_0": "d3f8117c2d1875f8c751244a4d05b83f9c2d670442aebd7c794014d07d7cfa06"
+    },
+    "uv_sets": [
+      "TEXCOORD_0"
+    ],
+    "images": [
+      {
+        "mime": "image/png",
+        "bytes": 2861340,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "9d8c2c5c4e8a11921c0b7067091d4c981ec08a233d2695fd6131eb8f75cda047"
+      },
+      {
+        "mime": "image/png",
+        "bytes": 2753604,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43"
+      },
+      {
+        "mime": "image/png",
+        "bytes": 3002231,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "972dafb7cebbf0740f4fafa804932410c65f263cd9d8eb7c097f676df2c91194"
+      }
+    ],
+    "channels": {
+      "base_color": {
+        "texture": 0,
+        "image": 0,
+        "channel": "RGB",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "9d8c2c5c4e8a11921c0b7067091d4c981ec08a233d2695fd6131eb8f75cda047",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "occlusion": {
+        "texture": 1,
+        "image": 1,
+        "channel": "R",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "roughness": {
+        "texture": 1,
+        "image": 1,
+        "channel": "G",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "metallic": {
+        "texture": 1,
+        "image": 1,
+        "channel": "B",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "normal": {
+        "texture": 2,
+        "image": 2,
+        "channel": "RGB",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "972dafb7cebbf0740f4fafa804932410c65f263cd9d8eb7c097f676df2c91194",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      }
+    },
+    "factors": {
+      "base_color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "roughness": 1,
+      "metallic": 1,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "normal_scale": 1,
+      "occlusion_strength": 1,
+      "double_sided": true,
+      "alpha_mode": "OPAQUE",
+      "alpha_cutoff": 0.5
+    }
+  },
+  "second": {
+    "file": "QA_Reopened_00002.glb",
+    "sha256": "5c2f1e510d6cde7b4d4c2257a63ef734558502783ae8ba85f0efcfa8b3c1e4dc",
+    "axes": "Y up",
+    "unit": "metre",
+    "bounds": [
+      [
+        -0.36865341663360596,
+        -0.3661171495914459,
+        -0.4610755145549774
+      ],
+      [
+        0.3691065311431885,
+        0.34444233775138855,
+        0.4655926823616028
+      ]
+    ],
+    "extent": [
+      0.7377599477767944,
+      0.7105594873428345,
+      0.9266681969165802
+    ],
+    "vertices": 125782,
+    "triangles": 199996,
+    "attributes": [
+      "NORMAL",
+      "POSITION",
+      "TANGENT",
+      "TEXCOORD_0"
+    ],
+    "position_sha256": "a96651966462e2859d91f8dcc3a3491bec7bf4e81438b75a34d4c1e0eb67e206",
+    "index_sha256": "dd95b164b128191b63bafe5a1d0d4d0ffd58786bdd10447a8efbf1e08f971e4c",
+    "uv_sha256": "d3f8117c2d1875f8c751244a4d05b83f9c2d670442aebd7c794014d07d7cfa06",
+    "attribute_sha256": {
+      "NORMAL": "3d2d26a41d6dcef16e55aefccab9edce1f950fe7c4fb9af3b75af0514cadfdd3",
+      "POSITION": "a96651966462e2859d91f8dcc3a3491bec7bf4e81438b75a34d4c1e0eb67e206",
+      "TANGENT": "90693c6a4b2608cd35d4e06632eab7b5ba74be77942e396a96a84bcff3a49b62",
+      "TEXCOORD_0": "d3f8117c2d1875f8c751244a4d05b83f9c2d670442aebd7c794014d07d7cfa06"
+    },
+    "uv_sets": [
+      "TEXCOORD_0"
+    ],
+    "images": [
+      {
+        "mime": "image/png",
+        "bytes": 2861340,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "9d8c2c5c4e8a11921c0b7067091d4c981ec08a233d2695fd6131eb8f75cda047"
+      },
+      {
+        "mime": "image/png",
+        "bytes": 2753604,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43"
+      },
+      {
+        "mime": "image/png",
+        "bytes": 3002231,
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "972dafb7cebbf0740f4fafa804932410c65f263cd9d8eb7c097f676df2c91194"
+      }
+    ],
+    "channels": {
+      "base_color": {
+        "texture": 0,
+        "image": 0,
+        "channel": "RGB",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "9d8c2c5c4e8a11921c0b7067091d4c981ec08a233d2695fd6131eb8f75cda047",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "occlusion": {
+        "texture": 1,
+        "image": 1,
+        "channel": "R",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "roughness": {
+        "texture": 1,
+        "image": 1,
+        "channel": "G",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "metallic": {
+        "texture": 1,
+        "image": 1,
+        "channel": "B",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "abd1ebc100cc15207c9d45d0b12ffe7e97f2355cd651aa7df0cef25e5487bb43",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      "normal": {
+        "texture": 2,
+        "image": 2,
+        "channel": "RGB",
+        "uv": "TEXCOORD_0",
+        "sampler": {
+          "magFilter": 9729,
+          "minFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        },
+        "sha256": "972dafb7cebbf0740f4fafa804932410c65f263cd9d8eb7c097f676df2c91194",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      }
+    },
+    "factors": {
+      "base_color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "roughness": 1,
+      "metallic": 1,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "normal_scale": 1,
+      "occlusion_strength": 1,
+      "double_sided": true,
+      "alpha_mode": "OPAQUE",
+      "alpha_cutoff": 0.5
+    }
+  },
+  "comparison": {
+    "checks": {
+      "Bounds": true,
+      "Positions": true,
+      "Triangles": true,
+      "UVs": true,
+      "Normals": false,
+      "Bindings": true,
+      "Images": true,
+      "Factors": true
+    },
+    "bounds_max_delta_m": 0,
+    "bounds_tolerance_m": 1e-7,
+    "identical_file": false
+  },
+  "scaled_copy": null
+}

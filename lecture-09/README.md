@@ -1,6 +1,8 @@
 # Lecture 9 — Personalization: LoRA Training, Datasets and Captioning
 
-The video link will be added here when available.
+**Generative AI Full Course - Lecture 9: From a Stranger to a Clear Likeness: LoRA Training in ComfyUI** (21:14)
+
+▶️ **[Watch Lecture 9](https://www.youtube.com/watch?v=QSnsfBXjMJY)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-9-train-your-own-lora-in-comfyui/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 [Download the complete companion ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_09_Companion_Files.zip) · [Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI) · [Course overview](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall)
 

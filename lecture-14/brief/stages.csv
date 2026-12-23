@@ -1,0 +1,9 @@
+stage,inputs,workflow,output,state,runtime_s,error
+script,brief.txt,01_Script.json,output/lecture14/script_00001.txt,,,
+anchor,anchor prompt,02_Anchor.json,output/anchor_00001_.png,,,
+scenes,script_reviewed.txt (IMAGE lines) + anchor,03_Scenes.json,output/scene_1..3_00001-00004_.png + scene_1_00005_.png (scene 1 redone),scene 1 walks toward the camera,,
+scenes recipe B,script_reviewed.txt (IMAGE lines) + anchor,04_Scenes_Recipe_B.json,output/recipe_b_scene_1..3_*.png,,,
+shots,scene attempt 1 + script_reviewed.txt (MOTION lines),05_Shots.json,output/lecture14/shot_1..3_00001_.mp4 + shot_1_00002_.mp4 (shot 1 redone),,,
+voice,script_reviewed.txt (NARRATION lines) + my voice sample,06_Voice.json,output/lecture14/voice_1..3_00001.flac,,,
+music,music description,07_Music.json,output/lecture14/music_bed_00001.flac,,,
+assembly,shots + voice + music + dawn_settings.json,tools/assemble.bat,delivery/dawn_final.mp4 + delivery/captions/dawn_final.srt (reassembled with shot_1_00002_.mp4),,,

@@ -1,8 +1,8 @@
 # Lecture 2 — The ComfyUI Graph and Your First Workflow
 
-**Generative AI Full Course - Lecture 2: Build a ComfyUI Workflow from Scratch with Z-Image Turbo**
+**Generative AI Full Course - Lecture 2: Make Your First AI Image in ComfyUI, Step by Step** (33:34)
 
-▶️ **[Watch Lecture 2](https://youtu.be/T2_z7ZaffyI)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 2](https://www.youtube.com/watch?v=T2_z7ZaffyI)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-2-build-a-comfyui-workflow-from/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 You will update an existing ComfyUI installation, build the image pipeline node by node, and follow the data from a written prompt to saved pixels. You will then test one control at a time — resolution, seed, sampling steps, guidance and the negative branch — and recover a complete workflow from the original PNG.
 

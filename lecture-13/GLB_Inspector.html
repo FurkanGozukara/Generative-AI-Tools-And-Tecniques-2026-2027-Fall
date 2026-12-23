@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>GLB Inspector</title>
+<style>
+:root{color-scheme:dark;--ink:#f7f9ff;--muted:#b4c5d7;--line:#294058;--a:#76e5ce;--b:#ffcb86;--solid:#101e31;--bg:#091321}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top left,#172d45 0,transparent 64%),var(--bg);color:var(--ink);font:16px/1.3 "Segoe UI",system-ui,sans-serif;min-height:100vh}
+main{width:min(82vw,1210px);margin-left:2.25vw;padding-top:clamp(10px,2vh,22px);padding-bottom:90px}
+header,.controls,.bar,.files,.dual,footer,.id,.measure,.scale,.summary,.row,.cols{display:flex;align-items:center}
+header,.bar,footer,.scale{justify-content:space-between}
+header{gap:18px;margin:0 0 12px}
+h1,h2,p{margin:0}
+h1{font-size:27px;letter-spacing:-.6px;line-height:1.15}
+h2{font-size:19px;font-weight:650}
+header p,.muted{color:var(--muted)}
+header p{font-size:15px}
+.id{gap:12px}
+svg{display:block;width:40px;height:40px;color:var(--a)}
+#status{font-size:16px;color:var(--a);font-weight:600;text-align:right;max-width:56%}
+#status.alert{color:#ffb993}
+.files,.dual{gap:14px;align-items:stretch}
+.files{margin-bottom:12px}
+.file{flex:1;min-width:0;display:flex;align-items:center;gap:12px;background:#14263a;padding:8px 10px;border-radius:12px;border:1px solid var(--line)}
+.filename{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;min-width:0}
+button{font-family:inherit;font-weight:650;color:var(--ink);font-size:16px;padding:9px 15px;white-space:nowrap;border:1px solid #56708a;border-radius:7px;background:#243a54;cursor:pointer;transition:background .15s}
+button:hover:enabled{background:#355173}
+button:disabled{opacity:.6;cursor:default}
+button:focus-visible{outline:3px solid white;outline-offset:3px}
+#first,#saveScale{background:var(--a);color:#082d28;border-color:transparent}
+#second{background:var(--b);color:#36230e;border-color:transparent}
+#first:hover,#second:hover:enabled,#saveScale:hover:enabled{background:#fff}
+section{min-width:0;background:var(--solid);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#shape{flex:1.1}
+#material{flex:1}
+.bar{height:44px;padding:0 14px;background:#182d43;border-bottom:1px solid var(--line)}
+.hint{color:#c0d3e4;font-size:15px}
+.row,.cols{display:grid;grid-template-columns:112px repeat(2,minmax(0,1fr));padding:0 12px;border-bottom:1px solid #253950;gap:6px}
+.row:last-child{border-bottom:0}
+.row{min-height:33px}
+.cols{min-height:31px;color:#bdcde0;font-weight:600;font-size:14px}
+.cols span:nth-child(2),.a{color:var(--a)}
+.cols span:nth-child(3),.b{color:var(--b)}
+.cell{font-size:15px;font-variant-numeric:tabular-nums;text-align:left;line-height:1.18;min-width:0;overflow-wrap:anywhere}
+.row .label{font-size:15px;font-weight:600;color:#d6e4f1}
+.axis{min-height:49px}
+.extent{font:650 17px/1.2 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.range{font:14px/1.35 "Cascadia Mono",Consolas,monospace;color:var(--muted);white-space:nowrap}
+#shape .row:nth-child(2){background:#18373d}
+#material .row{min-height:39px}
+#material .row:last-child{min-height:40px}
+.dim{color:#9eb3ca}
+.changed{color:var(--b)}
+.summary{padding:11px 4px;gap:8px;flex-wrap:wrap;font-size:15px}
+.badge{color:#d7e6f3;background:#14263b;border-radius:5px;border:1px solid #324a60;padding:4px 8px}
+.badge.same{color:var(--a);border-color:#266356;background:#13332f}
+.badge.diff{color:var(--b);border-color:#7c5e37;background:#352b23}
+footer{background:#13273a;border:1px solid #324961;padding:11px 14px;border-radius:12px;gap:10px}
+footer strong{font-size:17px}
+footer .muted{font-size:15px}
+.controls{gap:10px}
+#factor{font-size:16px;color:var(--a);font-variant-numeric:tabular-nums}
+@media(min-width:1600px){main{margin-left:calc((100vw - 1400px)/2)}}
+@media(max-width:1320px){main{width:95vw}.cell{font-size:14px}.range{font-size:13px}}
+@media(max-width:1080px){.dual,.files,footer{flex-direction:column;align-items:stretch}.row,.cols{grid-template-columns:19% repeat(2,minmax(0,1fr))}.controls{flex-wrap:wrap}.range{white-space:normal}main{max-width:800px;margin:auto}}
+@media(max-width:640px){.file,header{flex-wrap:wrap}#status{max-width:100%;text-align:left}.row,.cols{grid-template-columns:23% repeat(2,minmax(0,1fr));padding:5px}.hint{font-size:13px}.range{font-size:12px}.extent,.row .label{font-size:14px}.bar{gap:6px}.cell{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="id"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M20 2 36 11V29L20 38 4 29V11Z M4 11 20 20 36 11 M20 20V38"/><path stroke="#ffcb86" d="M20 2V9 M14 6 20 2 26 6"/></svg>
+<div><h1>GLB Inspector</h1><p>Static mesh · glTF 2.0 · Files stay on this device</p></div></div>
+<p id="status" role="status" aria-live="polite">Choose a GLB to measure its vertices</p>
+</header>
+<div class="files">
+<div class="file"><button id="first">Open original GLB</button><span class="filename" id="fileA">A · Original</span></div>
+<div class="file"><button id="second" disabled>Compare second GLB</button><span class="filename" id="fileB">B · Second import</span></div>
+</div>
+<input type="file" id="inputA" hidden accept=".glb"><input type="file" id="inputB" hidden accept=".glb">
+<div class="dual">
+<section id="shape" aria-label="Geometry">
+<div class="bar"><h2>Geometry</h2><span class="hint">Metres · Y up · Minimum → maximum</span></div>
+<div class="cols"><span>Extent</span><span>A · Original</span><span>B · Second</span></div>
+<div id="geomRows"></div>
+</section>
+<section id="material" aria-label="Material">
+<div class="bar"><h2>Material</h2><span class="hint">Texture → embedded image · UV set</span></div>
+<div class="cols"><span>Channel</span><span>A · Original</span><span>B · Second</span></div>
+<div id="matRows"></div>
+</section>
+</div>
+<div class="summary" id="summary" aria-live="polite"></div>
+<footer>
+<div><strong>YCB 025 mug &nbsp;·&nbsp; 0.074717596 m</strong><p class="muted">Match A to the scan height on Y</p></div>
+<div id="factor">Uniform scale</div>
+<div class="controls"><button id="saveScale" disabled>Save scaled GLB</button><button id="saveReport" disabled>Save measurements</button></div>
+</footer>
+</main>
+<script id="glb-core">
+"use strict";
+const GLB = (() => {
+  const TARGET=0.074717596;
+  const JSON_CHUNK=0x4e4f534a, BIN_CHUNK=0x004e4942, MAGIC=0x46546c67;
+  function check(ok,msg){if(!ok) throw new Error(msg)}
+  const positive=n=>Number.isSafeInteger(n)&&n>0;
+  const offset=n=>Number.isSafeInteger(n)&&n>=0;
+  const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  const stable=x=>Array.isArray(x)?x.map(stable):x&&typeof x==="object"?
+    Object.fromEntries(Object.keys(x).sort().map(k=>[k,stable(x[k])])):x;
+  async function hash(data) {
+    const digest=await crypto.subtle.digest("SHA-256",data);
+    return Array.from(new Uint8Array(digest),v=>v.toString(16).padStart(2,"0")).join("");
+  }
+  function parse(bytes){
+    const d=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+    const u=i=>d.getUint32(i,true);
+    check(bytes.length>=28 && u(0)===MAGIC && u(4)===2 && u(8)===bytes.length,"Choose a complete binary glTF 2.0 file.");
+    const end=20+u(12);
+    check(end%4===0 && end+8<=bytes.length && u(16)===JSON_CHUNK && u(end+4)===BIN_CHUNK &&
+      end+8+u(end)===bytes.length && u(end)%4===0,"Expected one JSON chunk and one binary chunk.");
+    const g=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes.subarray(20,end)));
+    const bin=bytes.subarray(end+8);
+    check(g.asset?.version==="2.0" && g.buffers?.length===1 && !("uri" in g.buffers[0]) &&
+      positive(g.buffers[0].byteLength) && bin.length-g.buffers[0].byteLength>=0 &&
+      bin.length-g.buffers[0].byteLength<=3,"Use one embedded binary buffer.");
+    check(g.meshes?.length===1 && g.meshes[0].primitives?.length===1 &&
+      g.nodes?.filter(n=>"mesh" in n).length===1 && g.nodes.some(n=>n.mesh===0),"Choose a single mesh with one primitive and one instance.");
+    check(!g.animations?.length && !g.skins?.length && !g.extensionsRequired?.length,"Use a static, uncompressed GLB with standard materials.");
+    const p=g.meshes[0].primitives[0];
+    check(!p.extensions && !p.targets?.length && (p.mode??4)===4 && offset(p.indices),"Use indexed triangles without compression or morph targets.");
+    for(const n of g.nodes){
+      check(!n.extensions && eq(n.matrix??[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]) &&
+        eq(n.translation??[0,0,0],[0,0,0]) && eq(n.rotation??[0,0,0,1],[0,0,0,1]) &&
+        eq(n.scale??[1,1,1],[1,1,1]),"Bake node transforms before measuring the mesh.");
+    }
+    const scene=g.scenes?.[g.scene??0];
+    const visited=new Set(), queue=[...(scene?.nodes??[])];
+    while(queue.length){
+      const i=queue.pop();
+      check(offset(i)&&g.nodes[i]&&!visited.has(i),"Invalid scene hierarchy.");
+      visited.add(i);queue.push(...(g.nodes[i].children||[]));
+    }
+    check(visited.has(g.nodes.findIndex(n=>n.mesh===0)),"The mesh is outside the active scene.");
+    function view(i){
+      const v=g.bufferViews?.[i], start=v?.byteOffset??0;
+      check(offset(i) && v && !v.extensions && (v.buffer??0)===0 && offset(start) && positive(v.byteLength) &&
+        start+v.byteLength<=g.buffers[0].byteLength,"A buffer view is missing or outside the file.");
+      return {v,start};
+    }
+    function access(i){
+      const a=g.accessors?.[i];
+      check(offset(i)&&a&&positive(a.count)&&!a.sparse,"Missing or unsupported accessor.");
+      const {v,start}=view(a.bufferView);
+      const size=({5120:1,5121:1,5122:2,5123:2,5125:4,5126:4})[a.componentType];
+      const columns=({SCALAR:1,VEC2:2,VEC3:3,VEC4:4})[a.type];
+      const width=size*columns, stride=v.byteStride??width, local=a.byteOffset??0;
+      check(positive(width)&&width<=stride&&positive(stride)&&offset(local)&&
+        local+(a.count-1)*stride+width<=v.byteLength,"An accessor exceeds its buffer view.");
+      const base=start+local;
+      const raw=()=>{
+        if(stride===width)return bin.subarray(base,base+width*a.count);
+        const tight=new Uint8Array(width*a.count);
+        for(let j=0;j<a.count;j++)tight.set(bin.subarray(base+j*stride,base+j*stride+width),j*width);
+        return tight;
+      };
+      return {a,base,stride,raw};
+    }
+    const pos=access(p.attributes?.POSITION), idx=access(p.indices);
+    check(pos.a.type==="VEC3"&&pos.a.componentType===5126&&!pos.a.normalized,"Use float32 XYZ positions.");
+    check(idx.a.type==="SCALAR" && [5121,5123,5125].includes(idx.a.componentType) && idx.a.count%3===0,"Expected unsigned triangle indices.");
+    for(const [name,i] of Object.entries(p.attributes)){
+      const a=access(i).a;
+      check(a.count===pos.a.count,"Vertex attribute count mismatch.");
+      if(name.startsWith("TEXCOORD_"))check(a.type==="VEC2","UV coordinates must be pairs.");
+    }
+    return {g,bin,p,view,access,pos,idx};
+  }
+  function measure(bin,pos,factor=1,write=false){
+    const d=new DataView(bin.buffer,bin.byteOffset,bin.byteLength);
+    const lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+    for(let i=0;i<pos.a.count;i++)for(let j=0;j<3;j++){
+      const at=pos.base+pos.stride*i+4*j;
+      const x=Math.fround(d.getFloat32(at,true)*factor);
+      check(Number.isFinite(x),"Non-finite coordinate found.");
+      if(write)d.setFloat32(at,x,true);
+      if(x<lo[j])lo[j]=x;
+      if(x>hi[j])hi[j]=x;
+    }
+    return {bounds:[lo,hi],extent:hi.map((x,j)=>x-lo[j])};
+  }
+  async function inspect(bytes,file){
+    const source=parse(bytes),{g,bin,p,view,access,pos,idx}=source;
+    const {bounds,extent}=measure(bin,pos);
+    for(const [i,key] of ["min","max"].entries())check(pos.a[key]?.length===3 &&
+      bounds[i].every((v,k)=>Math.abs(pos.a[key][k]-v)<=1e-6+1e-6*Math.abs(v)),"Declared and measured position bounds disagree.");
+    const dv=new DataView(bin.buffer,bin.byteOffset,bin.byteLength);
+    const reader=({5121:"getUint8",5123:"getUint16",5125:"getUint32"})[idx.a.componentType];
+    const indices=new Uint32Array(idx.a.count);
+    for(let i=0;i<idx.a.count;i++){
+      const v=dv[reader](idx.base+i*idx.stride,true);
+      check(v<pos.a.count,"An index points beyond the last vertex.");
+      indices[i]=v;
+    }
+    const images=[];
+    for(const im of g.images||[]){
+      check(offset(im.bufferView) && !im.uri,"Choose embedded images only.");
+      const {v,start}=view(im.bufferView);
+      const raw=bin.subarray(start,start+v.byteLength);
+      const png=raw.length>=24 && dv.getUint32(start)===0x89504e47 && dv.getUint32(start+4)===0x0d0a1a0a;
+      const jpeg=raw.length>=4 && raw[0]===255 && raw[1]===216;
+      check((png&&im.mimeType==="image/png")||(jpeg&&im.mimeType==="image/jpeg"),"Expected an embedded PNG or JPEG.");
+      images.push({mime:im.mimeType,bytes:raw.length,dimensions:png?[dv.getUint32(start+16),dv.getUint32(start+20)]:null,sha256:await hash(raw)});
+    }
+    const material=p.material===undefined?{}:g.materials?.[p.material];
+    check(material&&!material.extensions,"Use a standard metallic-roughness material.");
+    const m=material.pbrMetallicRoughness||{}, channels={};
+    const bindings=[
+      ["base_color",m.baseColorTexture,"RGB"],["occlusion",material.occlusionTexture,"R"],
+      ["roughness",m.metallicRoughnessTexture,"G"],["metallic",m.metallicRoughnessTexture,"B"],
+      ["normal",material.normalTexture,"RGB"],["emissive",material.emissiveTexture,"RGB"]];
+    for(const [role,entry,channel] of bindings){
+      if(entry===undefined)continue;
+      const texture=entry.index, t=g.textures?.[texture], image=t?.source, uv="TEXCOORD_"+(entry.texCoord??0);
+      check(!entry.extensions && !t?.extensions && offset(texture) && offset(image)&&images[image],"Invalid texture or embedded image reference.");
+      check(offset(p.attributes[uv]),"A bound texture has no corresponding UV set.");
+      const sampler=t.sampler===undefined?{}:g.samplers?.[t.sampler];
+      check(sampler,"Missing texture sampler.");
+      channels[role]={texture,image,channel,uv,sampler:stable(sampler),sha256:images[image].sha256,dimensions:images[image].dimensions};
+    }
+    const attributes=Object.keys(p.attributes).sort(), fingerprints={};
+    for(const key of attributes)fingerprints[key]=await hash(access(p.attributes[key]).raw());
+    const report={file,sha256:await hash(bytes),axes:"Y up",unit:"metre",bounds,extent,
+      vertices:pos.a.count,triangles:idx.a.count/3,attributes,
+      position_sha256:fingerprints.POSITION,index_sha256:await hash(indices),
+      uv_sha256:fingerprints.TEXCOORD_0??null,attribute_sha256:fingerprints,
+      uv_sets:attributes.filter(key=>key.startsWith("TEXCOORD_")),images,channels,
+      factors:{base_color:m.baseColorFactor??[1,1,1,1],roughness:m.roughnessFactor??1,
+        metallic:m.metallicFactor??1,emissive:material.emissiveFactor??[0,0,0],
+        normal_scale:material.normalTexture?.scale??1,occlusion_strength:material.occlusionTexture?.strength??1,
+        double_sided:material.doubleSided??false,alpha_mode:material.alphaMode??"OPAQUE",alpha_cutoff:material.alphaCutoff??0.5}};
+    return {source,report};
+  }
+  function compare(a,b){
+    const keys=(r,names)=>names.map(k=>[k,r.attribute_sha256[k]]);
+    const binding=r=>Object.entries(r.channels).map(([k,v])=>[k,v.texture,v.image,v.channel,v.uv,v.sampler]);
+    const delta=Math.max(...a.bounds.flat().map((v,i)=>Math.abs(v-b.bounds.flat()[i])));
+    const checks={Bounds:delta<=1e-7,Positions:a.position_sha256===b.position_sha256,
+      Triangles:a.triangles===b.triangles&&a.index_sha256===b.index_sha256,
+      UVs:eq(keys(a,a.uv_sets),keys(b,b.uv_sets)),
+      Normals:eq(keys(a,["NORMAL","TANGENT"]),keys(b,["NORMAL","TANGENT"])),
+      Bindings:eq(binding(a),binding(b)),Images:eq(a.images,b.images),Factors:eq(a.factors,b.factors)};
+    return {checks,bounds_max_delta_m:delta,bounds_tolerance_m:1e-7,identical_file:a.sha256===b.sha256};
+  }
+  async function scaled(original){
+    const {source,report}=original;
+    check(report.extent[1]>0,"The original has zero Y extent.");
+    const factor=TARGET/report.extent[1];
+    const g=structuredClone(source.g), bin=new Uint8Array(source.bin);
+    const {bounds}=measure(bin,source.pos,factor,true);
+    const a=g.accessors[source.p.attributes.POSITION];
+    [a.min,a.max]=bounds;
+    const text=new TextEncoder().encode(JSON.stringify(g));
+    const length=Math.ceil(text.length/4)*4;
+    const result=new Uint8Array(28+length+bin.length);
+    const d=new DataView(result.buffer);
+    [MAGIC,2,result.length,length,JSON_CHUNK].forEach((v,i)=>d.setUint32(i*4,v,true));
+    result.fill(32,20,20+length);result.set(text,20);
+    d.setUint32(20+length,bin.length,true);d.setUint32(24+length,BIN_CHUNK,true);result.set(bin,28+length);
+    const name=report.file.replace(/\.glb$/i,"")+"_scaled.glb";
+    const after=(await inspect(result,name)).report;
+    const changes=compare(report,after);
+    check(Math.abs(after.extent[1]-TARGET)<1e-7,"Scale check failed. Verify the mesh origin and extent.");
+    for(const [key,ok] of Object.entries(changes.checks))if(!["Positions","Bounds"].includes(key))
+      check(ok,"Scaling affected another mesh attribute.");
+    for(const key of report.attributes)if(key!=="POSITION")check(report.attribute_sha256[key]===after.attribute_sha256[key],"Unexpected attribute change.");
+    return {bytes:result,report:after,factor};
+  }
+  return {inspect,compare,scaled,TARGET};
+})();
+</script>
+<script id="glb-ui">
+"use strict";
+const $=id=>document.getElementById(id);
+const statusText=(text,alert=false)=>{$("status").textContent=text;$("status").classList.toggle("alert",alert)};
+let A=null,B=null,lastSaved=null;
+function element(type,cls,text){
+  const el=document.createElement(type);el.className=cls;
+  if(text!==undefined)el.textContent=text;return el;
+}
+const num=n=>n.toLocaleString("en-US");
+const fixed=(n,d=9)=>n.toFixed(d);
+const uvName=s=>s.replace("TEXCOORD_","UV");
+function row(name,value,axis=false){
+  const line=element("div","row"+(axis?" axis":""));
+  line.append(element("span","label",name));
+  for(const item of [A,B]){
+    const c=element("div","cell");
+    if(item){
+      const v=value(item.report);
+      if(Array.isArray(v))c.append(...v);
+      else c.textContent=v;
+    }else{c.classList.add("dim");c.textContent="—"}
+    line.append(c);
+  }
+  return line;
+}
+function render(){
+  for(const [key,item,label] of [["fileA",A,"A · Original"],["fileB",B,"B · Second import"]]){
+    $(key).textContent=item?.report.file??label;$(key).title=item?.report.file??"";
+  }
+  const geo=$("geomRows"), mat=$("matRows");
+  geo.replaceChildren();mat.replaceChildren();
+  ["X · Width","Y · Height","Z · Depth"].forEach((label,i)=>{
+    const line=row(label,r=>[
+      element("div","extent",fixed(r.extent[i])+" m"),
+      element("div","range",fixed(r.bounds[0][i],7)+" → "+fixed(r.bounds[1][i],7))],true);
+    geo.append(line);
+  });
+  geo.append(row("Triangles",r=>num(r.triangles)),row("Vertices",r=>num(r.vertices)),
+    row("UV sets",r=>r.uv_sets.map(uvName).join(", ")||"None"),
+    row("Embedded",r=>num(r.images.length)+(r.images.length===1?" image":" images")));
+  const roles=[["Base colour","base_color"],["Occlusion","occlusion"],["Roughness","roughness"],
+    ["Metallic","metallic"],["Normal","normal"],["Emissive","emissive"]];
+  for(const [label,role] of roles){
+    mat.append(row(label,r=>{
+      const t=r.channels[role];
+      if(t){
+        const line=element("span","", "T"+t.texture+" → I"+t.image+" · "+t.channel+" · "+uvName(t.uv));
+        line.title="Embedded image "+t.image+" · "+(t.dimensions?t.dimensions.join(" × "):"JPEG")+" · "+t.sha256;
+        return [line];
+      }
+      if(["roughness","metallic"].includes(role))return "Factor "+r.factors[role];
+      if(role==="base_color")return "RGBA "+r.factors[role].join(" ");
+      return "No map";
+    }));
+  }
+  mat.append(row("Image sizes",r=>[...new Set(r.images.map(im=>im.dimensions?im.dimensions.join("×"):"JPEG"))].join(", ")||"None"));
+  const summary=$("summary");summary.replaceChildren();
+  if(B){
+    const {checks}=GLB.compare(A.report,B.report);
+    for(const [key,ok] of Object.entries(checks))
+      summary.append(element("span","badge "+(ok?"same":"diff"),key+(ok?" =":" ≠")));
+  } else {
+    summary.append(element("span","badge",A?"Bounds checked against the position buffer":"Choose a single static, indexed triangle mesh with baked transforms"));
+    if(A)summary.append(element("span","muted","Open a second file to compare geometry, UVs and materials."));
+  }
+  $("factor").textContent=A?.report.extent[1]?"Uniform scale × "+(GLB.TARGET/A.report.extent[1]).toPrecision(7):"Uniform scale";
+  $("saveScale").disabled=!A?.report.extent[1];$("saveReport").disabled=!A;$("second").disabled=!A;
+}
+function busy(active){
+  for(const id of ["first","second","saveScale","saveReport"])$(id).disabled=active;
+  if(!active)render();
+}
+function download(bytes,type,name){
+  const url=URL.createObjectURL(new Blob([bytes],{type}));
+  const a=document.createElement("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+for(const [button,key] of [["first","inputA"],["second","inputB"]]){
+  $(button).onclick=()=>{$(key).value="";$(key).click()};
+  $(key).onchange=async()=>{
+    const file=$(key).files[0];if(!file)return;
+    busy(true);statusText("Measuring mesh…");
+    try{
+      if(key==="inputA"){A=null;lastSaved=null}
+      B=null;
+      const item=await GLB.inspect(new Uint8Array(await file.arrayBuffer()),file.name);
+      if(key==="inputA"){A=item;statusText("Original measured")}
+      else{B=item;statusText("Comparison ready")}
+    }catch(error){statusText(error.message,true)}
+    finally{busy(false)}
+  };
+}
+$("saveScale").onclick=async()=>{
+  busy(true);statusText("Checking the scaled copy…");
+  try{
+    const result=await GLB.scaled(A);
+    lastSaved={target_y_m:GLB.TARGET,uniform_factor:result.factor,output:result.report};
+    download(result.bytes,"model/gltf-binary",result.report.file);
+    statusText("Scaled copy checked · Y "+fixed(result.report.extent[1])+" m");
+  }catch(error){statusText(error.message,true)}
+  finally{busy(false)}
+};
+$("saveReport").onclick=()=>{
+  const report={reference:"YCB 025 mug",target_height_m:GLB.TARGET,original:A.report,
+    second:B?.report??null,comparison:B?GLB.compare(A.report,B.report):null,scaled_copy:lastSaved};
+  download(JSON.stringify(report,null,2),"application/json","GLB_measurements.json");
+  statusText("Measurements ready");
+};
+render();
+</script>
+</body>
+</html>

@@ -1,8 +1,8 @@
 # Lecture 1 — Windows Setup, ComfyUI and Your First AI Image
 
-**Generative AI Full Course - Lecture 1: From a Fresh Windows PC to Your First AI Image**
+**Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch** (1:29:41)
 
-▶️ **[Watch Lecture 1](https://youtu.be/KgUhPAOjagI)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 1](https://www.youtube.com/watch?v=KgUhPAOjagI)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-1-from-a-fresh-windows-pc-to-your/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 You will build an isolated Python environment, prepare Windows development tools, install ComfyUI from source and generate an image with Z-Image Turbo. You will also save the workflow, recover its settings from the original PNG, share models between installations and back up before updating.
 

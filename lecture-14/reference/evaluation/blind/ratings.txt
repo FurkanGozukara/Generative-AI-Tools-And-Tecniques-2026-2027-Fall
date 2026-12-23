@@ -1,0 +1,6 @@
+# Is this usable as its scene in the brief: the same man as the reference (face, yellow knit cap, navy double-breasted peacoat with brass buttons, short grey beard), doing the scene's action in the scene's setting?
+# Scene 1: wide, at dawn: Elias walks up the cliff path toward a white lighthouse, carrying a brass oil lantern.
+# Scene 2: medium-wide: on the iron gallery of the lighthouse, Elias holds a brass telescope, ready to raise it toward the sea.
+# Scene 3: wide, in the morning: a red-hulled fishing boat crosses the calm bay toward the harbour while Elias waves from the lighthouse gallery in the foreground.
+# Write the numbers you accept after the colon, separated by spaces.
+accepted: 11 12 13 14 15 16 18 19 21 22 23 24

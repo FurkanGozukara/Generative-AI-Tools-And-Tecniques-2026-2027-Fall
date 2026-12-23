@@ -1,8 +1,8 @@
 # Lecture 3 — text-to-image experiments
 
-**Generative AI Full Course - Lecture 3: Control AI Images with Prompts, CFG & Model Recipes**
+**Generative AI Full Course - Lecture 3: Control AI Images with Prompts, CFG & Model Recipes** (40:42)
 
-▶️ **[Watch Lecture 3](https://youtu.be/A6s6Qhl9YBk)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 3](https://www.youtube.com/watch?v=A6s6Qhl9YBk)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-3-control-ai-images-with-prompts/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 Companion files for the completed 40:42 lecture, including the Civitai fine-tune and watercolor LoRA chapters 14–20.
 

@@ -1,0 +1,268 @@
+{
+  "id": "dde8e2cc-85e1-5901-a871-53420134bbd8",
+  "revision": 0,
+  "last_node_id": 103,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "type": "Load3D",
+      "flags": {},
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "links": []
+        },
+        {
+          "name": "mesh_path",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "normal",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "camera_info",
+          "type": "LOAD3D_CAMERA",
+          "links": []
+        },
+        {
+          "name": "recording_video",
+          "type": "VIDEO",
+          "links": []
+        },
+        {
+          "name": "model_3d",
+          "type": "FILE_3D",
+          "links": []
+        },
+        {
+          "name": "model_3d_info",
+          "type": "LOAD3D_MODEL_INFO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Load3D",
+        "cnr_id": "comfy-core",
+        "Resource Folder": ""
+      },
+      "widgets_values_named": {
+        "model_file": "3d/L13_mesh.glb",
+        "upload 3d model": "upload3dmodel",
+        "upload extra resources": "uploadExtraResources",
+        "clear": "clear",
+        "image": "",
+        "width": 1024,
+        "height": 1024
+      },
+      "widgets_values": [
+        "3d/L13_mesh.glb",
+        "upload3dmodel",
+        "uploadExtraResources",
+        "clear",
+        "",
+        1024,
+        1024
+      ],
+      "id": 101,
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        620,
+        850
+      ],
+      "title": "Triangle mesh",
+      "order": 0
+    },
+    {
+      "type": "Load3D",
+      "flags": {},
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "links": []
+        },
+        {
+          "name": "mesh_path",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "normal",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "camera_info",
+          "type": "LOAD3D_CAMERA",
+          "links": []
+        },
+        {
+          "name": "recording_video",
+          "type": "VIDEO",
+          "links": []
+        },
+        {
+          "name": "model_3d",
+          "type": "FILE_3D",
+          "links": []
+        },
+        {
+          "name": "model_3d_info",
+          "type": "LOAD3D_MODEL_INFO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Load3D",
+        "cnr_id": "comfy-core",
+        "Resource Folder": ""
+      },
+      "widgets_values_named": {
+        "model_file": "3d/L13_splat.ply",
+        "upload 3d model": "upload3dmodel",
+        "upload extra resources": "uploadExtraResources",
+        "clear": "clear",
+        "image": "",
+        "width": 1024,
+        "height": 1024
+      },
+      "widgets_values": [
+        "3d/L13_splat.ply",
+        "upload3dmodel",
+        "uploadExtraResources",
+        "clear",
+        "",
+        1024,
+        1024
+      ],
+      "id": 102,
+      "pos": [
+        655,
+        0
+      ],
+      "size": [
+        620,
+        850
+      ],
+      "title": "Gaussian splats from the mesh",
+      "order": 1
+    },
+    {
+      "type": "Load3D",
+      "flags": {},
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "links": []
+        },
+        {
+          "name": "mesh_path",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "normal",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "camera_info",
+          "type": "LOAD3D_CAMERA",
+          "links": []
+        },
+        {
+          "name": "recording_video",
+          "type": "VIDEO",
+          "links": []
+        },
+        {
+          "name": "model_3d",
+          "type": "FILE_3D",
+          "links": []
+        },
+        {
+          "name": "model_3d_info",
+          "type": "LOAD3D_MODEL_INFO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Load3D",
+        "cnr_id": "comfy-core",
+        "Resource Folder": ""
+      },
+      "widgets_values_named": {
+        "model_file": "3d/L13_points.ply",
+        "upload 3d model": "upload3dmodel",
+        "upload extra resources": "uploadExtraResources",
+        "clear": "clear",
+        "image": "",
+        "width": 1024,
+        "height": 1024
+      },
+      "widgets_values": [
+        "3d/L13_points.ply",
+        "upload3dmodel",
+        "uploadExtraResources",
+        "clear",
+        "",
+        1024,
+        1024
+      ],
+      "id": 103,
+      "pos": [
+        1310,
+        0
+      ],
+      "size": [
+        620,
+        850
+      ],
+      "title": "Measured point cloud",
+      "order": 2
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.63,
+      "offset": [
+        137,
+        165
+      ]
+    },
+    "frontendVersion": "1.61.17"
+  },
+  "version": 0.4
+}

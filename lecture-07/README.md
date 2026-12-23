@@ -1,8 +1,8 @@
 # Lecture 7 — Upscaling, Restoration & Professional Delivery
 
-**Generative AI Full Course - Lecture 7: FaceDetailer Max Size 512 vs 1024 - Keep the Same Face**
+**Generative AI Full Course - Lecture 7: Upscaling, Restoration & Professional Delivery in ComfyUI** (39:32)
 
-▶️ **[Watch Lecture 7](https://www.youtube.com/watch?v=mZ37pzoRrsI)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)**
+▶️ **[Watch Lecture 7](https://www.youtube.com/watch?v=mZ37pzoRrsI)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-7-facedetailer-max-size-512-vs-1024/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 [Download the complete companion ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/releases/download/lecture-07/Lecture_07_Companion_Files_20261101.zip) (about 118 MB) · [Lecture 7 release](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/releases/tag/lecture-07) · [Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)
 

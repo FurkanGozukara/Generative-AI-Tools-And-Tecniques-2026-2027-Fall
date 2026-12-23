@@ -1,0 +1,1392 @@
+{
+  "id": "fc166243-d056-5c41-9d07-70cee420be2e",
+  "revision": 0,
+  "last_node_id": 310,
+  "last_link_id": 311,
+  "config": {},
+  "version": 0.4,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        420,
+        85
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2,
+            102,
+            202,
+            302
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_int8_convrot.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        0,
+        150
+      ],
+      "size": [
+        420,
+        112
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1,
+            101,
+            201,
+            301
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_8b_int8_convrot.safetensors",
+        "qwen_image",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        0,
+        325
+      ],
+      "size": [
+        420,
+        62
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            7,
+            10,
+            107,
+            110,
+            207,
+            210,
+            307,
+            310
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_vae_bf16.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      }
+    },
+    {
+      "id": 11,
+      "type": "LoadImage",
+      "pos": [
+        0,
+        455
+      ],
+      "size": [
+        400,
+        388
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            9,
+            109,
+            209,
+            309
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "L13_mug_front.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "L13_mug_front.png",
+        "upload": "image"
+      },
+      "title": "Load Image · One front photograph"
+    },
+    {
+      "id": 4,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        495,
+        0
+      ],
+      "size": [
+        620,
+        468
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        },
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 9
+        },
+        {
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            4
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "Turntable product photography of the same dark red speckled enamel mug. Straight front view matching the camera angle of the reference photograph. Preserve the rolled rim, the white flecks, the shape and the proportions. Camera just above the rim. The upright mug sits centered against a seamless white backdrop and fills four fifths of the square image height.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "Turntable product photography of the same dark red speckled enamel mug. Straight front view matching the camera angle of the reference photograph. Preserve the rolled rim, the white flecks, the shape and the proportions. Camera just above the rim. The upright mug sits centered against a seamless white backdrop and fills four fifths of the square image height.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Qwen Image 2.1 · Front request"
+    },
+    {
+      "id": 6,
+      "type": "KSampler",
+      "pos": [
+        1180,
+        0
+      ],
+      "size": [
+        278,
+        342
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 3
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 4
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1302,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1302,
+        "control_after_generate": "fixed",
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Front request"
+    },
+    {
+      "id": 7,
+      "type": "VAEDecode",
+      "pos": [
+        1520,
+        0
+      ],
+      "size": [
+        280,
+        52
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 6
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 10,
+      "type": "SaveImage",
+      "pos": [
+        1520,
+        122
+      ],
+      "size": [
+        339,
+        357
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "lecture13/cup_front_1302"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture13/cup_front_1302"
+      },
+      "title": "Save Image · Front request"
+    },
+    {
+      "id": 104,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        495,
+        575
+      ],
+      "size": [
+        620,
+        468
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 101
+        },
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 109
+        },
+        {
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 110
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            103
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            104
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            111
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "Side elevation of the same red enamel camping mug, rotated a quarter turn. A slender red loop handle projects from the RIGHT side of the mug. Its large oval opening clearly shows the white studio background between loop and mug wall. Deep red enamel with small white flecks, original rolled rim and proportions. Complete mug centered on a seamless white background. Telephoto lens just above the rim, matching the reference elevation.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "Side elevation of the same red enamel camping mug, rotated a quarter turn. A slender red loop handle projects from the RIGHT side of the mug. Its large oval opening clearly shows the white studio background between loop and mug wall. Deep red enamel with small white flecks, original rolled rim and proportions. Complete mug centered on a seamless white background. Telephoto lens just above the rim, matching the reference elevation.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Qwen Image 2.1 · Left request"
+    },
+    {
+      "id": 106,
+      "type": "KSampler",
+      "pos": [
+        1180,
+        575
+      ],
+      "size": [
+        278,
+        342
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 102
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 103
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 104
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 111
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            106
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1301,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1301,
+        "control_after_generate": "fixed",
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Left request"
+    },
+    {
+      "id": 107,
+      "type": "VAEDecode",
+      "pos": [
+        1520,
+        575
+      ],
+      "size": [
+        280,
+        52
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 106
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 107
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            108
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 110,
+      "type": "SaveImage",
+      "pos": [
+        1520,
+        697
+      ],
+      "size": [
+        339,
+        357
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 108
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "lecture13/hyp_left_1301"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture13/hyp_left_1301"
+      },
+      "title": "Save Image · Left request"
+    },
+    {
+      "id": 204,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        495,
+        1150
+      ],
+      "size": [
+        620,
+        468
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 201
+        },
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 209
+        },
+        {
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 210
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            203
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            204
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            211
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "Product photograph of the opposite face of the same red enamel camping mug. The camera looks directly at its red loop handle, centered in front of the cylindrical wall. Seen exactly end on, the curved handle appears as a narrow raised vertical strip in the middle, with one attachment just below the lip and the other just above the base. Deep red enamel with small white flecks, original rolled rim and proportions. Complete mug centered on a seamless white background. Telephoto lens just above the rim, matching the reference elevation.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "Product photograph of the opposite face of the same red enamel camping mug. The camera looks directly at its red loop handle, centered in front of the cylindrical wall. Seen exactly end on, the curved handle appears as a narrow raised vertical strip in the middle, with one attachment just below the lip and the other just above the base. Deep red enamel with small white flecks, original rolled rim and proportions. Complete mug centered on a seamless white background. Telephoto lens just above the rim, matching the reference elevation.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Qwen Image 2.1 · Back request"
+    },
+    {
+      "id": 206,
+      "type": "KSampler",
+      "pos": [
+        1180,
+        1150
+      ],
+      "size": [
+        278,
+        342
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 202
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 203
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 204
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 211
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            206
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1304,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1304,
+        "control_after_generate": "fixed",
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Back request"
+    },
+    {
+      "id": 207,
+      "type": "VAEDecode",
+      "pos": [
+        1520,
+        1150
+      ],
+      "size": [
+        280,
+        52
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 206
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 207
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            208
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 210,
+      "type": "SaveImage",
+      "pos": [
+        1520,
+        1272
+      ],
+      "size": [
+        339,
+        357
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 208
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "lecture13/hyp_back_1304"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture13/hyp_back_1304"
+      },
+      "title": "Save Image · Back request"
+    },
+    {
+      "id": 304,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        495,
+        1725
+      ],
+      "size": [
+        620,
+        468
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 301
+        },
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 309
+        },
+        {
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 310
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            303
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            304
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            311
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "Side elevation of the same red enamel camping mug, rotated a quarter turn in the opposite direction. A slender red loop handle projects from the LEFT side of the mug. Its large oval opening clearly shows the white studio background between loop and mug wall. Deep red enamel with small white flecks, original rolled rim and proportions. Complete mug centered on a seamless white background. Telephoto lens just above the rim, matching the reference elevation.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "Side elevation of the same red enamel camping mug, rotated a quarter turn in the opposite direction. A slender red loop handle projects from the LEFT side of the mug. Its large oval opening clearly shows the white studio background between loop and mug wall. Deep red enamel with small white flecks, original rolled rim and proportions. Complete mug centered on a seamless white background. Telephoto lens just above the rim, matching the reference elevation.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Qwen Image 2.1 · Right request"
+    },
+    {
+      "id": 306,
+      "type": "KSampler",
+      "pos": [
+        1180,
+        1725
+      ],
+      "size": [
+        278,
+        342
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 302
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 303
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 304
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 311
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            306
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1304,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1304,
+        "control_after_generate": "fixed",
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Right request"
+    },
+    {
+      "id": 307,
+      "type": "VAEDecode",
+      "pos": [
+        1520,
+        1725
+      ],
+      "size": [
+        280,
+        52
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 306
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 307
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            308
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 310,
+      "type": "SaveImage",
+      "pos": [
+        1520,
+        1847
+      ],
+      "size": [
+        339,
+        357
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 308
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        "lecture13/hyp_right_1304"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "lecture13/hyp_right_1304"
+      },
+      "title": "Save Image · Right request"
+    }
+  ],
+  "links": [
+    [
+      2,
+      1,
+      0,
+      6,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      4,
+      0,
+      6,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      4,
+      4,
+      1,
+      6,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      6,
+      6,
+      0,
+      7,
+      0,
+      "LATENT"
+    ],
+    [
+      7,
+      3,
+      0,
+      7,
+      1,
+      "VAE"
+    ],
+    [
+      8,
+      7,
+      0,
+      10,
+      0,
+      "IMAGE"
+    ],
+    [
+      11,
+      4,
+      2,
+      6,
+      3,
+      "LATENT"
+    ],
+    [
+      1,
+      2,
+      0,
+      4,
+      0,
+      "CLIP"
+    ],
+    [
+      9,
+      11,
+      0,
+      4,
+      1,
+      "IMAGE"
+    ],
+    [
+      10,
+      3,
+      0,
+      4,
+      3,
+      "VAE"
+    ],
+    [
+      102,
+      1,
+      0,
+      106,
+      0,
+      "MODEL"
+    ],
+    [
+      103,
+      104,
+      0,
+      106,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      104,
+      104,
+      1,
+      106,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      106,
+      106,
+      0,
+      107,
+      0,
+      "LATENT"
+    ],
+    [
+      107,
+      3,
+      0,
+      107,
+      1,
+      "VAE"
+    ],
+    [
+      108,
+      107,
+      0,
+      110,
+      0,
+      "IMAGE"
+    ],
+    [
+      111,
+      104,
+      2,
+      106,
+      3,
+      "LATENT"
+    ],
+    [
+      101,
+      2,
+      0,
+      104,
+      0,
+      "CLIP"
+    ],
+    [
+      109,
+      11,
+      0,
+      104,
+      1,
+      "IMAGE"
+    ],
+    [
+      110,
+      3,
+      0,
+      104,
+      3,
+      "VAE"
+    ],
+    [
+      202,
+      1,
+      0,
+      206,
+      0,
+      "MODEL"
+    ],
+    [
+      203,
+      204,
+      0,
+      206,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      204,
+      204,
+      1,
+      206,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      206,
+      206,
+      0,
+      207,
+      0,
+      "LATENT"
+    ],
+    [
+      207,
+      3,
+      0,
+      207,
+      1,
+      "VAE"
+    ],
+    [
+      208,
+      207,
+      0,
+      210,
+      0,
+      "IMAGE"
+    ],
+    [
+      211,
+      204,
+      2,
+      206,
+      3,
+      "LATENT"
+    ],
+    [
+      201,
+      2,
+      0,
+      204,
+      0,
+      "CLIP"
+    ],
+    [
+      209,
+      11,
+      0,
+      204,
+      1,
+      "IMAGE"
+    ],
+    [
+      210,
+      3,
+      0,
+      204,
+      3,
+      "VAE"
+    ],
+    [
+      302,
+      1,
+      0,
+      306,
+      0,
+      "MODEL"
+    ],
+    [
+      303,
+      304,
+      0,
+      306,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      304,
+      304,
+      1,
+      306,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      306,
+      306,
+      0,
+      307,
+      0,
+      "LATENT"
+    ],
+    [
+      307,
+      3,
+      0,
+      307,
+      1,
+      "VAE"
+    ],
+    [
+      308,
+      307,
+      0,
+      310,
+      0,
+      "IMAGE"
+    ],
+    [
+      311,
+      304,
+      2,
+      306,
+      3,
+      "LATENT"
+    ],
+    [
+      301,
+      2,
+      0,
+      304,
+      0,
+      "CLIP"
+    ],
+    [
+      309,
+      11,
+      0,
+      304,
+      1,
+      "IMAGE"
+    ],
+    [
+      310,
+      3,
+      0,
+      304,
+      3,
+      "VAE"
+    ]
+  ],
+  "groups": [],
+  "extra": {
+    "ds": {
+      "scale": 0.64,
+      "offset": [
+        152,
+        210
+      ]
+    }
+  }
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_1_00001_.png",
+  "scene": "1",
+  "number": 1
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_1_00003_.png",
+  "scene": "1",
+  "number": 2
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_1_00004_.png",
+  "scene": "1",
+  "number": 3
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_1_00004_.png",
+  "scene": "1",
+  "number": 4
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_1_00003_.png",
+  "scene": "1",
+  "number": 5
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_1_00002_.png",
+  "scene": "1",
+  "number": 6
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_1_00001_.png",
+  "scene": "1",
+  "number": 7
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_1_00002_.png",
+  "scene": "1",
+  "number": 8
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_2_00003_.png",
+  "scene": "2",
+  "number": 9
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_2_00004_.png",
+  "scene": "2",
+  "number": 10
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_2_00002_.png",
+  "scene": "2",
+  "number": 11
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_2_00003_.png",
+  "scene": "2",
+  "number": 12
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_2_00004_.png",
+  "scene": "2",
+  "number": 13
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_2_00001_.png",
+  "scene": "2",
+  "number": 14
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_2_00002_.png",
+  "scene": "2",
+  "number": 15
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_2_00001_.png",
+  "scene": "2",
+  "number": 16
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_3_00002_.png",
+  "scene": "3",
+  "number": 17
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_3_00001_.png",
+  "scene": "3",
+  "number": 18
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_3_00004_.png",
+  "scene": "3",
+  "number": 19
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_3_00002_.png",
+  "scene": "3",
+  "number": 20
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_3_00003_.png",
+  "scene": "3",
+  "number": 21
+ },
+ {
+  "recipe": "Recipe A (Qwen Image 2.1, 25 steps)",
+  "file": "scene_3_00001_.png",
+  "scene": "3",
+  "number": 22
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_3_00004_.png",
+  "scene": "3",
+  "number": 23
+ },
+ {
+  "recipe": "Recipe B (Qwen Image 2.1, 12 steps)",
+  "file": "recipe_b_scene_3_00003_.png",
+  "scene": "3",
+  "number": 24
+ }
+]

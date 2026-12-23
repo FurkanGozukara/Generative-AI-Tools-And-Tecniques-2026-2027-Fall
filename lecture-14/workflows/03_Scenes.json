@@ -1,0 +1,1155 @@
+{
+  "id": "9ce66867-3e18-5aa3-89c9-1b063ed029aa",
+  "revision": 0,
+  "last_node_id": 304,
+  "last_link_id": 30,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        420,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            4,
+            14,
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_int8_convrot.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "title": "Load Diffusion Model · Qwen Image 2.1",
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        0,
+        130
+      ],
+      "size": [
+        420,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1,
+            11,
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_8b.safetensors",
+        "qwen_image",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_8b.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      },
+      "title": "Load CLIP · Qwen3-VL 8B",
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        0,
+        285
+      ],
+      "size": [
+        420,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            3,
+            9,
+            13,
+            19,
+            23,
+            29
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_vae_bf16.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      },
+      "title": "Load VAE · Qwen Image 2.1",
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 9,
+      "type": "LoadImageOutput",
+      "pos": [
+        0,
+        400
+      ],
+      "size": [
+        420,
+        420
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2,
+            12,
+            22
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImageOutput"
+      },
+      "widgets_values": [
+        "anchor_00001_.png [output]",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "anchor_00001_.png [output]"
+      },
+      "title": "Load Image (from Outputs) · anchor",
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 10,
+      "type": "EmptyLatentImage",
+      "pos": [
+        0,
+        870
+      ],
+      "size": [
+        320,
+        106
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            7,
+            17,
+            27
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        1344,
+        768,
+        4
+      ],
+      "widgets_values_named": {
+        "width": 1344,
+        "height": 768,
+        "batch_size": 4
+      },
+      "title": "Empty Latent · 1344 x 768 x 4"
+    },
+    {
+      "id": 101,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        500,
+        0
+      ],
+      "size": [
+        520,
+        400
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": 2
+        },
+        {
+          "name": "images.image_2",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 3,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            6
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "A wide shot captures a rugged cliff path at dawn, where Elias, a man in his sixties with a short grey beard, wears a mustard-yellow knit cap and a navy peacoat with brass buttons. He walks steadily toward a tall white lighthouse in the distance, carrying a brass oil lantern in his hand, while soft morning light illuminates the misty sea below.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "A wide shot captures a rugged cliff path at dawn, where Elias, a man in his sixties with a short grey beard, wears a mustard-yellow knit cap and a navy peacoat with brass buttons. He walks steadily toward a tall white lighthouse in the distance, carrying a brass oil lantern in his hand, while soft morning light illuminates the misty sea below.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Text Encode · Scene 1",
+      "color": "#503b2c",
+      "bgcolor": "#332922"
+    },
+    {
+      "id": 102,
+      "type": "KSampler",
+      "pos": [
+        1080,
+        0
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 4
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 5
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 6
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1432,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1432,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Scene 1 · 25 steps"
+    },
+    {
+      "id": 103,
+      "type": "VAEDecode",
+      "pos": [
+        1080,
+        310
+      ],
+      "size": [
+        210,
+        46
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 8
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "title": "VAE Decode · Scene 1"
+    },
+    {
+      "id": 104,
+      "type": "SaveImage",
+      "pos": [
+        1460,
+        0
+      ],
+      "size": [
+        640,
+        420
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "scene_1"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "scene_1"
+      },
+      "title": "Save Image · scene 1",
+      "color": "#233a2b",
+      "bgcolor": "#1b2e22"
+    },
+    {
+      "id": 201,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        500,
+        640
+      ],
+      "size": [
+        520,
+        400
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 11
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": 12
+        },
+        {
+          "name": "images.image_2",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 13,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            15
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            16
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "A medium-wide view shows Elias standing on the iron gallery of the white lighthouse, his mustard-yellow knit cap and navy coat contrasting against the pale morning sky. He holds a brass telescope lowered at his chest with both hands, looking toward the horizon where the sea meets the sky.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "A medium-wide view shows Elias standing on the iron gallery of the white lighthouse, his mustard-yellow knit cap and navy coat contrasting against the pale morning sky. He holds a brass telescope lowered at his chest with both hands, looking toward the horizon where the sea meets the sky.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Text Encode · Scene 2",
+      "color": "#503b2c",
+      "bgcolor": "#332922"
+    },
+    {
+      "id": 202,
+      "type": "KSampler",
+      "pos": [
+        1080,
+        640
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 14
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 15
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 16
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1436,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1436,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Scene 2 · 25 steps"
+    },
+    {
+      "id": 203,
+      "type": "VAEDecode",
+      "pos": [
+        1080,
+        950
+      ],
+      "size": [
+        210,
+        46
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 18
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            20
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "title": "VAE Decode · Scene 2"
+    },
+    {
+      "id": 204,
+      "type": "SaveImage",
+      "pos": [
+        1460,
+        640
+      ],
+      "size": [
+        640,
+        420
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "scene_2"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "scene_2"
+      },
+      "title": "Save Image · scene 2",
+      "color": "#233a2b",
+      "bgcolor": "#1b2e22"
+    },
+    {
+      "id": 301,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        500,
+        1280
+      ],
+      "size": [
+        520,
+        400
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 21
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": 22
+        },
+        {
+          "name": "images.image_2",
+          "type": "IMAGE",
+          "shape": 7,
+          "link": null
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 23,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            25
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            26
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21"
+      },
+      "widgets_values": [
+        "A wide shot frames the calm bay in the morning light, with a red-hulled fishing boat crossing the water toward the harbour in the background. In the foreground, Elias stands on the lighthouse gallery waving his hand, his grey beard and yellow cap visible against the white tower.",
+        "",
+        1024
+      ],
+      "widgets_values_named": {
+        "prompt": "A wide shot frames the calm bay in the morning light, with a red-hulled fishing boat crossing the water toward the harbour in the background. In the foreground, Elias stands on the lighthouse gallery waving his hand, his grey beard and yellow cap visible against the white tower.",
+        "negative_prompt": "",
+        "resolution": 1024
+      },
+      "title": "Text Encode · Scene 3",
+      "color": "#503b2c",
+      "bgcolor": "#332922"
+    },
+    {
+      "id": 302,
+      "type": "KSampler",
+      "pos": [
+        1080,
+        1280
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 24
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 25
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 26
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            28
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1436,
+        "fixed",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 1436,
+        "steps": 25,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      },
+      "title": "KSampler · Scene 3 · 25 steps"
+    },
+    {
+      "id": 303,
+      "type": "VAEDecode",
+      "pos": [
+        1080,
+        1590
+      ],
+      "size": [
+        210,
+        46
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 28
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 29
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            30
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "title": "VAE Decode · Scene 3"
+    },
+    {
+      "id": 304,
+      "type": "SaveImage",
+      "pos": [
+        1460,
+        1280
+      ],
+      "size": [
+        640,
+        420
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "scene_3"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "scene_3"
+      },
+      "title": "Save Image · scene 3",
+      "color": "#233a2b",
+      "bgcolor": "#1b2e22"
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      101,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      9,
+      0,
+      101,
+      1,
+      "IMAGE"
+    ],
+    [
+      3,
+      3,
+      0,
+      101,
+      3,
+      "VAE"
+    ],
+    [
+      4,
+      1,
+      0,
+      102,
+      0,
+      "MODEL"
+    ],
+    [
+      5,
+      101,
+      0,
+      102,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      6,
+      101,
+      1,
+      102,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      7,
+      10,
+      0,
+      102,
+      3,
+      "LATENT"
+    ],
+    [
+      8,
+      102,
+      0,
+      103,
+      0,
+      "LATENT"
+    ],
+    [
+      9,
+      3,
+      0,
+      103,
+      1,
+      "VAE"
+    ],
+    [
+      10,
+      103,
+      0,
+      104,
+      0,
+      "IMAGE"
+    ],
+    [
+      11,
+      2,
+      0,
+      201,
+      0,
+      "CLIP"
+    ],
+    [
+      12,
+      9,
+      0,
+      201,
+      1,
+      "IMAGE"
+    ],
+    [
+      13,
+      3,
+      0,
+      201,
+      3,
+      "VAE"
+    ],
+    [
+      14,
+      1,
+      0,
+      202,
+      0,
+      "MODEL"
+    ],
+    [
+      15,
+      201,
+      0,
+      202,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      16,
+      201,
+      1,
+      202,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      17,
+      10,
+      0,
+      202,
+      3,
+      "LATENT"
+    ],
+    [
+      18,
+      202,
+      0,
+      203,
+      0,
+      "LATENT"
+    ],
+    [
+      19,
+      3,
+      0,
+      203,
+      1,
+      "VAE"
+    ],
+    [
+      20,
+      203,
+      0,
+      204,
+      0,
+      "IMAGE"
+    ],
+    [
+      21,
+      2,
+      0,
+      301,
+      0,
+      "CLIP"
+    ],
+    [
+      22,
+      9,
+      0,
+      301,
+      1,
+      "IMAGE"
+    ],
+    [
+      23,
+      3,
+      0,
+      301,
+      3,
+      "VAE"
+    ],
+    [
+      24,
+      1,
+      0,
+      302,
+      0,
+      "MODEL"
+    ],
+    [
+      25,
+      301,
+      0,
+      302,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      26,
+      301,
+      1,
+      302,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      27,
+      10,
+      0,
+      302,
+      3,
+      "LATENT"
+    ],
+    [
+      28,
+      302,
+      0,
+      303,
+      0,
+      "LATENT"
+    ],
+    [
+      29,
+      3,
+      0,
+      303,
+      1,
+      "VAE"
+    ],
+    [
+      30,
+      303,
+      0,
+      304,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5,
+      "offset": [
+        40,
+        60
+      ]
+    }
+  },
+  "version": 0.4
+}

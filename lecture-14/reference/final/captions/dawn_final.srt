@@ -1,0 +1,11 @@
+1
+00:00:00,600 --> 00:00:03,440
+The keeper begins his watch at dawn.
+
+2
+00:00:05,767 --> 00:00:08,247
+He scans the horizon for any sign.
+
+3
+00:00:10,934 --> 00:00:13,454
+A boat returns safely to the harbour.
