@@ -1,10 +1,18 @@
-Build your Windows generative AI environment from scratch and generate your first local image with ComfyUI and Z-Image Turbo. This is Lecture 1 of the 14-lecture Generative AI Tools and Techniques full course. I explain the setup and how to save a reusable workflow. No previous Python or command-line experience is needed.
+Install ComfyUI on Windows and generate AI images on your own PC, starting from scratch: Python, Git, C++ tools, CUDA, then Z-Image Turbo. Lecture 1 of the 14-lecture Generative AI Full Course; no Python or command-line experience is needed.
 
 🔗 Links:
 
-Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+📘 Written notes and full transcript: [ https://furkangozukara.com/videos/generative-ai-full-course-lecture-1-from-a-fresh-windows-pc-to-your/ ]
 
-📦 Full course & Lecture 1 companion files: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
+🎓 Full course page: [ https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/ ]
+
+📦 Lecture 1 files on GitHub: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/tree/main/lecture-01 ]
+
+📦 Course repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
+
+📺 Full course playlist: [ https://www.youtube.com/playlist?list=PLUMEJUep1hiI ]
+
+Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
 
 ComfyUI auto installer (optional): [ https://www.patreon.com/posts/105023709 ]
 
@@ -14,10 +22,12 @@ Z-Image Turbo workflow and model downloads: [ https://docs.comfy.org/tutorials/i
 
 SECourses Discord: [ https://discord.com/invite/software-engineering-courses-secourses-772774097734074388 ]
 
-🎯 You will learn how to install Python, Git, C++ tools and CUDA, set PATH, isolate packages, install ComfyUI and Manager, download models, restore seeds and PNG workflows, share model folders, and back up before updating.
+🎯 You will learn to:
+- Install Python versions side by side, set PATH and isolate packages
+- Install ComfyUI and Manager and download the models
+- Restore seeds and PNG workflows, share model folders and back up before updates
 
-🧩 Main topics include cuDNN, FFmpeg, Node.js, TensorRT, page files, GPU memory, troubleshooting, and an overview of image, video, speech, music and 3D tools.
-Use the chapters to jump to the step you need.
+🧩 Also: cuDNN, FFmpeg, Node.js, TensorRT, page file and GPU memory.
 
 ⏱️ Chapters:
 0:00 Windows setup to your first AI image
@@ -94,13 +104,11 @@ Use the chapters to jump to the step you need.
 1:23:47 AI image models and FLUX.2
 1:24:36 Video models: Wan 2.2 and LTX
 1:25:26 Speech, music and 3D tools
-1:26:31 Open weights, APIs and model licenses
+1:26:31 Open weights and hosted APIs
 1:27:05 Local GPUs, RunPod and Comfy Cloud
 1:28:27 Interfaces and custom-node sources
 1:29:00 Model formats, access and next steps
 
-This video is for anyone getting started with local generative AI on Windows.
-
-💬 For help, check the pinned comment, join our Discord, or leave a comment. Support SECourses on Patreon for more guides, scripts and resources.
+💬 See the pinned comment, ask here or on Discord, support us on Patreon.
 
 #ComfyUI #GenerativeAI #ZImageTurbo

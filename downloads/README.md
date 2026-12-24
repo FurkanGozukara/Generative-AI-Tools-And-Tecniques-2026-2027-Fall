@@ -118,7 +118,7 @@ Extract the ZIP and open [`lecture-13/README.md`](../lecture-13/README.md). Imag
 
 Extract the ZIP and open [`lecture-14/README.md`](../lecture-14/README.md). The written brief, nine workflows from script to region repair, the assembly and measuring helpers, and the reference stages of the finished clip. (76 MB)
 
-▶️ [Watch Lecture 14](https://www.youtube.com/watch?v=otXnM0u6m-s) · 📺 [Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)
+▶️ [Watch Lecture 14](https://www.youtube.com/watch?v=otXnM0u6m-s) · 📝 [Lecture page with notes and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-14-consistent-character-ai-video/) · 📺 [Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)
 
 ## Check a download
 

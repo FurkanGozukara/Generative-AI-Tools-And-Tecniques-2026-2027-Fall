@@ -1,21 +1,24 @@
-Choose where an image changes in ComfyUI. Lecture 5 of this 14-lecture course covers masks, inpainting, outpainting, SAM3 selection, face edits, transparent PNGs and editable layers on Windows.
+Learn ComfyUI inpainting with masks: choose exactly where an image changes, by hand or with words through SAM3. Lecture 5 of the Generative AI Full Course also covers outpainting, face edits, transparent PNGs and editable layers on Windows.
 
 🔗 Links:
 
-Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+📘 Written notes and full transcript: [ https://furkangozukara.com/videos/generative-ai-full-course-lecture-5-hard-vs-soft-masks-differential/ ]
 
-📦 Full course resource repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
+🎓 Full course page: [ https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/ ]
 
-▶️ Lecture 1 — Windows setup and your first image: [ https://youtu.be/KgUhPAOjagI ]
+📦 Lecture 5 files on GitHub: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/tree/main/lecture-05 ]
+
+📦 Course repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
 
 📺 Full course playlist: [ https://www.youtube.com/playlist?list=PLUMEJUep1hiI ]
 
+Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+
 SECourses Discord: [ https://discord.com/invite/software-engineering-courses-secourses-772774097734074388 ]
 
-🎯 You will learn how to paint and inspect masks, repair an invented signature, extend a scene, select objects with words, edit a face through Crop-and-Stitch, and place a transparent lantern over a background.
+🎯 Repair an invented signature, extend a scene, edit a face with Crop-and-Stitch, place a transparent lantern.
 
-🧩 Main topics include Differential Diffusion, denoise, exact outside-region compositing, alpha polarity, Color Transfer and Qwen Image Layered.
-Use the chapters to revisit each operation, setting group and comparison.
+🧩 Differential Diffusion, denoise, alpha polarity, Color Transfer, Qwen Image Layered.
 
 ⏱️ Chapters:
 0:00 Choose where an image changes
@@ -102,8 +105,8 @@ Use the chapters to revisit each operation, setting group and comparison.
 51:06 Lesson files and model instructions
 51:24 Practice and Lecture 6 preview
 
-Follow Lecture 1 for Windows setup. The lesson files include source images, masks, workflows, saved results and model links.
+Windows setup: Lecture 1.
 
-💬 For help, check the pinned comment, join Discord or leave a comment. Support SECourses on Patreon for more guides and resources.
+💬 See the pinned comment, ask here or on Discord, support us on Patreon.
 
 #ComfyUI #GenerativeAI #Inpainting

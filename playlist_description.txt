@@ -1,43 +1,47 @@
-🎓 Learn generative AI from the foundations to advanced creative workflows in this 14-lecture full course from SECourses. ComfyUI is the main environment for connecting image, video, audio and 3D tools into workflows you can understand, customize and reuse.
+🎓 Learn generative AI on your own computer with this free 14-lecture ComfyUI course: AI images, photo editing, LoRA training, AI video, voice, music and 3D. Start on a fresh Windows PC without any Python experience and finish with a complete AI video that someone else can check and repeat.
 
-We begin with Windows setup, Python, CUDA and your first locally generated image. You do not need previous Python or command-line experience to start. The course then progresses through image creation and editing, workflow automation, LoRA training, video, speech, music and 3D asset generation.
+🔗 Links:
 
-🎯 You will learn how to choose models and settings, control composition, edit specific areas, improve image quality, build reusable workflows, prepare training data, manage GPU memory, diagnose failures and evaluate your results. Local and cloud execution options are discussed alongside source tracking.
+🎓 Course page with written notes and full transcripts: [ https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/ ]
 
-🗺️ COURSE ROADMAP — 14 LECTURES
-Lecture 1: Windows Setup, ComfyUI Installation & Your First AI Image
-Lecture 2: ComfyUI Nodes, Diffusion & Building Your First Workflow
-Lecture 3: Text-to-Image: Prompting, Models, LoRAs & Precision
-Lecture 4: AI Image Editing & Instruction-Based Transformation
-Lecture 5: Masks, Inpainting, Outpainting, Segmentation & Compositing
-Lecture 6: ControlNet, Depth, Pose & Composition Control
-Lecture 7: Upscaling, Restoration, Detailing & Image Delivery
-Lecture 8: Workflow Engineering, Automation, APIs & Custom Nodes
-Lecture 9: LoRA Training, Datasets, Captioning & Personalization
-Lecture 10: AI Video Generation: Foundations & GPU Performance
-Lecture 11: Video Control, Character Animation & Longer Videos
-Lecture 12: Audio, Speech, Voice & Music Generation
-Lecture 13: Image-to-3D & Textured Asset Generation
-Lecture 14: Quality Evaluation, Provenance & Production Delivery
+📦 Workflows and companion files of every lecture on GitHub: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
 
-The course covers techniques such as prompting, diffusion, model precision, LoRAs, ControlNet, segmentation, inpainting, outpainting, upscaling, API automation and character animation. Image, video, speech, music and 3D examples show how these ideas connect across different types of media.
-
-Start with Lecture 1 and follow the playlist in order. Each lecture builds on earlier concepts, with its own chapters and resource links in the video description. Return to individual chapters when you need a setup step, workflow technique or troubleshooting explanation.
-
-🔗 Resources & support:
-▶️ Watch Lecture 1: [ https://youtu.be/KgUhPAOjagI ]
-▶️ Watch Lecture 2: [ https://youtu.be/T2_z7ZaffyI ]
-▶️ Watch Lecture 3: [ https://youtu.be/A6s6Qhl9YBk ]
-▶️ Watch Lecture 4: [ https://youtu.be/abWxRSQFQz8 ]
-▶️ Watch Lecture 5: [ https://youtu.be/DJcgVASlg38 ]
-▶️ Watch Lecture 6: [ https://www.youtube.com/watch?v=h4-F5Jx-HQo ]
-▶️ Watch Lecture 7: [ https://www.youtube.com/watch?v=mZ37pzoRrsI ]
-📦 Course repository & lecture companion files: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
 Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+
 ComfyUI installer (optional): [ https://www.patreon.com/posts/105023709 ]
+
 Official ComfyUI documentation: [ https://docs.comfy.org/ ]
+
 SECourses Discord: [ https://discord.com/invite/software-engineering-courses-secourses-772774097734074388 ]
 
-💬 For questions, check the pinned comment on the relevant lecture, join our Discord or leave a comment. Support SECourses on Patreon for more tutorials, guides, scripts and resources.
+🎯 You will learn to:
+- install ComfyUI from source on Windows, or run it in Google Colab without a powerful GPU
+- build, read and repair ComfyUI workflows instead of only loading them
+- control images with prompts, seeds, CFG, masks, depth, pose and reference pictures
+- edit photos by instruction, inpaint, outpaint, upscale and restore
+- train your own LoRA inside ComfyUI
+- make AI video with Wan 2.2 and MiniMax H3, with speech, music and sound
+- turn one photo into a textured 3D model
+- automate ComfyUI with its API and Python, and test and document the result
+
+🗺️ Course roadmap, all 14 lectures:
+Lecture 1: Windows Setup, ComfyUI Installation & Your First AI Image (Python, CUDA, Z-Image Turbo)
+Lecture 2: ComfyUI Nodes, Diffusion & Building Your First Workflow (KSampler, VAE, seeds, CFG)
+Lecture 3: Text-to-Image: Prompting, Models, LoRAs & Precision (Qwen Image, FLUX, Civitai)
+Lecture 4: AI Image Editing by Instruction (consistent characters, storyboards, relighting)
+Lecture 5: Masks, Inpainting, Outpainting, Segmentation & Compositing (SAM3, Differential Diffusion)
+Lecture 6: ComfyUI in Google Colab, ControlNet, Depth, Pose & Composition Control
+Lecture 7: Upscaling, Restoration, Detailing & Image Delivery (SeedVR2, FaceDetailer)
+Lecture 8: Workflow Engineering, Automation, APIs & Custom Nodes (subgraphs, App Mode, Python)
+Lecture 9: LoRA Training, Datasets, Captioning & Personalization
+Lecture 10: AI Video Generation: Foundations & GPU Performance (Wan 2.2, MiniMax H3)
+Lecture 11: AI Video with Several Characters, Voices & Story Assembly
+Lecture 12: Audio, Speech, Voice Cloning & Music Generation (text to speech, captions, foley)
+Lecture 13: Image to 3D & Textured Assets (Pixal3D, GLB export, motion transfer)
+Lecture 14: Quality Evaluation, Provenance & Production Delivery
+
+Start with Lecture 1 and follow the playlist in order: each lecture builds on the earlier ones. Every video has chapters, so you can return to one setup step, workflow or fix. Its description links the written notes, the transcript and the files of that lecture.
+
+💬 Ask questions in the comments of the lecture or on Discord. Support SECourses on Patreon for more tutorials, guides and resources.
 
 #GenerativeAI #ComfyUI #FullCourse

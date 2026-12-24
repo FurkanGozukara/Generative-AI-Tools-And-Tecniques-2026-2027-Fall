@@ -1,1 +1,1 @@
-Generative AI Full Course - Lecture 2: Build a ComfyUI Workflow from Scratch with Z-Image Turbo
+Generative AI Full Course - Lecture 2: Make Your First AI Image in ComfyUI, Step by Step

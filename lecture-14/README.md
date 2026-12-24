@@ -2,7 +2,7 @@
 
 **Generative AI Full Course - Lecture 14: Consistent Character AI Video: One Image, Three Shots, Qwen** (34:36)
 
-▶️ **[Watch Lecture 14](https://www.youtube.com/watch?v=otXnM0u6m-s)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
+▶️ **[Watch Lecture 14](https://www.youtube.com/watch?v=otXnM0u6m-s)** · 📝 **[Lecture page: notes, chapters and transcript](https://furkangozukara.com/videos/generative-ai-full-course-lecture-14-consistent-character-ai-video/)** · 📺 **[Full course playlist](https://www.youtube.com/playlist?list=PLUMEJUep1hiI)** · 🎓 **[Full course page](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/)**
 
 Take one 15-second clip from a written brief to a finished file that another person can check and repeat. "Dawn at the lighthouse" has three shots of one fictional lighthouse keeper, Elias. Build it with seven graphs, repair only the stage that caused a fault, measure the result and hand over a record of the run.
 

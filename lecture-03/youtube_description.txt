@@ -1,22 +1,36 @@
-Turn a vague image request into a deliberate, reproducible ComfyUI recipe. In Lecture 3 of this 14-lecture Generative AI course, we improve poster prompts, compare layouts at fixed seeds, generate text with Qwen Image, explore guidance, then install a Civitai fine-tune and watercolor LoRA and compare its strengths. Follow the complete Windows workflow from prompt to saved result.
+Control AI images in ComfyUI with clear prompts, fixed seeds, CFG and matching model settings, so you can repeat a result. Lecture 3 of the Generative AI Full Course goes from a vague poster request to exact text with Qwen Image, a Civitai fine-tune and a watercolor LoRA.
 
 🔗 Links:
 
-Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+📘 Written notes and full transcript: [ https://furkangozukara.com/videos/generative-ai-full-course-lecture-3-control-ai-images-with-prompts/ ]
 
-📦 Full course resource repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
+🎓 Full course page: [ https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/ ]
 
-▶️ Lecture 1 — Windows setup and your first image: [ https://youtu.be/KgUhPAOjagI ]
+📦 Lecture 3 files on GitHub: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/tree/main/lecture-03 ]
 
-▶️ Lecture 2 — ComfyUI workflows and updating: [ https://youtu.be/T2_z7ZaffyI ]
+📦 Course repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
 
 📺 Full course playlist: [ https://www.youtube.com/playlist?list=PLUMEJUep1hiI ]
 
+Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+
+▶️ Lecture 1, Windows setup and your first image: [ https://youtu.be/KgUhPAOjagI ]
+
+▶️ Lecture 2, ComfyUI workflows and updating: [ https://youtu.be/T2_z7ZaffyI ]
+
 SECourses Discord: [ https://discord.com/invite/software-engineering-courses-secourses-772774097734074388 ]
 
-🎯 You will learn how to trace prompt conditioning, give explicit layout instructions, compare fixed seeds, inspect generated text, distinguish conventional CFG from embedded guidance, choose compatible Civitai versions, read an author recipe and license, install models in the right folders, connect a LoRA, compare strengths while keeping the other settings fixed, and compare weight precision with the same text encoders.
+🎯 You will learn how to:
+- Trace a prompt through the text encoder into conditioning
+- Give explicit layout instructions and compare them at fixed seeds
+- Generate a title and a price with Qwen Image and check the letters
+- Tell conventional CFG from embedded guidance
+- Choose a compatible Civitai version, read the author's recipe and install models in the right folders
+- Connect a LoRA and compare its strengths while the other settings stay fixed
+- Compare weight precision with the same text encoders
 
-🧩 Main topics include ComfyUI, Z-Image Turbo, illustrative tokenization, Qwen Image, FLUX, Klein 9B, Civitai fine-tunes, LoRA adapters, trigger words, watercolor style, seeds, CFG, samplers, schedulers, scaled FP8 and workflow JSON.
+🧩 Main topics: ComfyUI, Z-Image Turbo, illustrative tokenization, Qwen Image, FLUX, Klein 9B, Civitai fine-tunes, LoRA adapters, trigger words, watercolor style, seeds, CFG, samplers, schedulers, scaled FP8 and workflow JSON.
+
 Use the chapters to jump to prompt layout, generated text, guidance, Civitai installation or the watercolor LoRA comparison.
 
 ⏱️ Chapters:
@@ -46,14 +60,14 @@ Use the chapters to jump to prompt layout, generated text, guidance, Civitai ins
 38:59 Save the graph and exact source versions
 39:57 Use deliberate prompts and reproducible model choices
 
-Use the supplied workflows and model source manifest. Community weights are not included; model_sources.md lists the Civitai pages, exact files, hashes and terms. The exact local FLUX FP8 download is unverified; the materials provide a verified BF16 route.
-
-The tokenizer demonstration is illustrative; its token counts are not the image models’ counts.
-
-After git pull --ff-only and python -m pip install -r requirements.txt, restart ComfyUI using the startup route from Lecture 2, then refresh the browser. A browser refresh alone does not load updated backend code.
+📌 Good to know:
+- Use the supplied workflows and the model source list. Community weights are not included; model_sources.md lists the Civitai pages, exact files and hashes.
+- The exact local FLUX FP8 download is unverified; the materials provide a verified BF16 route.
+- The tokenizer demonstration is illustrative; its token counts are not the image models' counts.
+- After git pull --ff-only and python -m pip install -r requirements.txt, restart ComfyUI using the startup route from Lecture 2, then refresh the browser. A browser refresh alone does not load updated backend code.
 
 This video is for anyone who wants more control over local AI images and a repeatable way to compare prompts, models and adapters.
 
-💬 Check the pinned comment for resources and updates. Support the course on Patreon, join the SECourses Discord, or leave your workflow questions in the comments.
+💬 The pinned comment has the links, jump points and an exercise. Support the course on Patreon, join the SECourses Discord, or leave your workflow questions in the comments.
 
-#ComfyUI #GenerativeAI #Civitai #LoRA #FLUX
+#ComfyUI #GenerativeAI #LoRA

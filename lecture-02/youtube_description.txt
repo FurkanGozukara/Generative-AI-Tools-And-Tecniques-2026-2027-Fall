@@ -1,14 +1,20 @@
-Build a ComfyUI image workflow from individual nodes and follow the data from a written prompt to saved pixels. In Lecture 2 of this 14-lecture Generative AI course, we use Z-Image-Turbo on Windows to connect the model loaders, conditioning, latent, sampler and decoder, then test the controls on real outputs.
+Learn how a ComfyUI workflow works by building one node by node, from a written prompt to a saved image with Z-Image Turbo. In Lecture 2 of the Generative AI Full Course we connect the models, conditioning, latent, sampler and decoder on Windows, then test the controls on real outputs.
 
 🔗 Links:
 
-Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+📘 Written notes and full transcript: [ https://furkangozukara.com/videos/generative-ai-full-course-lecture-2-build-a-comfyui-workflow-from/ ]
 
-📦 Full course resource repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
+🎓 Full course page: [ https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/ ]
 
-▶️ Lecture 1 — Windows setup and your first image: [ https://youtu.be/KgUhPAOjagI ]
+📦 Lecture 2 files on GitHub: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/tree/main/lecture-02 ]
+
+📦 Course repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
 
 📺 Full course playlist: [ https://www.youtube.com/playlist?list=PLUMEJUep1hiI ]
+
+Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+
+▶️ Lecture 1, Windows setup and your first image: [ https://youtu.be/KgUhPAOjagI ]
 
 Official ComfyUI manual installation: [ https://docs.comfy.org/installation/manual_install ]
 
@@ -16,9 +22,15 @@ Z-Image Turbo workflow and model downloads: [ https://docs.comfy.org/tutorials/i
 
 SECourses Discord: [ https://discord.com/invite/software-engineering-courses-secourses-772774097734074388 ]
 
-🎯 You will learn how to update an existing ComfyUI installation, inspect a grouped template, refresh model files, build and connect the graph, read socket types, measure warm generation time, test repeatability, compare resolution, sampling steps and guidance, and recover a workflow from its original PNG.
+🎯 You will learn how to:
+- Update an existing ComfyUI installation and refresh model files without restarting the server
+- Inspect a grouped template, then build and connect the graph yourself and read the socket types
+- Measure warm generation time and test whether a result repeats with the same seed
+- Compare resolution, sampling steps and guidance by changing one setting at a time
+- Recover a workflow from its original PNG and export it as JSON
 
-🧩 Main topics include CLIP conditioning, latent images, ModelSamplingAuraFlow, KSampler, VAE Decode, fixed and random seeds, execution caching, CFG, controlled comparisons, PNG metadata and workflow JSON.
+🧩 Main topics: CLIP conditioning, latent images, ModelSamplingAuraFlow, KSampler, VAE Decode, fixed and random seeds, execution caching, CFG, negative prompts at guidance one, controlled comparisons, PNG metadata and workflow JSON.
+
 Use the chapters to follow the build or jump to a particular setting and comparison.
 
 ⏱️ Chapters:
@@ -43,6 +55,6 @@ Use the chapters to follow the build or jump to a particular setting and compari
 
 This video is for anyone who has a working ComfyUI installation and wants to understand the graph behind an image. Follow Lecture 1 first if you need the Windows setup.
 
-💬 For help, check the pinned comment, join our Discord, or leave a comment. Support SECourses on Patreon for more guides, scripts and resources.
+💬 The pinned comment has the links and a small exercise. Ask in the comments or on our Discord. Support SECourses on Patreon for more guides, scripts and resources.
 
 #ComfyUI #GenerativeAI #ZImageTurbo

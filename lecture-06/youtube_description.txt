@@ -1,21 +1,20 @@
-▶️ Watch Lecture 6: [ https://www.youtube.com/watch?v=h4-F5Jx-HQo ]
-
-Run ComfyUI in Colab, then direct structure and composition with ControlNet, depth, edges, pose and masks.
+Run ComfyUI in Google Colab, no powerful GPU needed, then use ControlNet locally. Generative AI Full Course, Lecture 6.
 
 🔗 Links:
 
-Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+📘 Written notes and full transcript: [ https://furkangozukara.com/videos/generative-ai-full-course-lecture-6-stack-depth-pose-for-structural/ ]
 
-📦 Full course resource repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
+🎓 Full course page: [ https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/ ]
+
+📦 Lecture 6 files on GitHub: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/tree/main/lecture-06 ]
+
+📦 Course repository: [ https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall ]
 
 📺 Full course playlist: [ https://www.youtube.com/playlist?list=PLUMEJUep1hiI ]
 
+Windows AI requirements guide: [ https://www.patreon.com/posts/111553210 ]
+
 SECourses Discord: [ https://discord.com/invite/software-engineering-courses-secourses-772774097734074388 ]
-
-🎯 Learn cloud setup, uploads, downloads and backups, then compare controls and place subjects independently.
-
-🧩 Qwen-Image, InstantX Union, Depth Anything 3, Canny, AnyLine, SDPose and SAM3.1.
-Use the chapters to revisit each operation and comparison.
 
 ⏱️ Chapters:
 0:00 ComfyUI in Colab and structural control
@@ -99,8 +98,6 @@ Use the chapters to revisit each operation and comparison.
 1:06:09 Export subjects, masks and the final graph
 1:07:11 Reopen saved projects and use the learner files
 
-Materials include the notebook, graphs, inputs, maps and results. Download model weights separately.
-
-💬 Ask in the comments or Discord. Support SECourses on Patreon for more guides and resources.
+💬 Files, exercise: pinned comment.
 
 #ComfyUI #ControlNet #GoogleColab

@@ -1,1 +1,1 @@
-Generative AI Full Course - Lecture 5: Select Objects with Words Using SAM3
+Generative AI Full Course - Lecture 5: SAM3 vs Hand-Painted Masks: Select Objects with Words

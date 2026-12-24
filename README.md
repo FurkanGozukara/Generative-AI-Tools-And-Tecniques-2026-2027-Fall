@@ -32,7 +32,7 @@ All 14 lectures are published with their companion materials. Each ZIP holds the
 | 11 | Video Control, Character Animation & Longer Videos | [Watch](https://www.youtube.com/watch?v=wZFrQNxbqF0) (57:49) | [Lecture page](https://furkangozukara.com/videos/generative-ai-full-course-lecture-11-four-characters-three-voices-one/) | [Guide and files](lecture-11/README.md) · [ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_11_Companion_Files.zip) |
 | 12 | Audio, Speech, Voice & Music Generation | [Watch](https://www.youtube.com/watch?v=Bnt4TsosWaA) (57:34) | [Lecture page](https://furkangozukara.com/videos/generative-ai-full-course-lecture-12-local-ai-voice-and-music-on-your/) | [Guide and files](lecture-12/README.md) · [ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_12_Companion_Files.zip) |
 | 13 | Image-to-3D & Textured Asset Generation | [Watch](https://www.youtube.com/watch?v=WeICHQ2kpLA) (33:37) | [Lecture page](https://furkangozukara.com/videos/generative-ai-full-course-lecture-13-pixal3d-in-comfyui-follow-a/) | [Guide and files](lecture-13/README.md) · [ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_13_Companion_Files.zip) (80 MB) |
-| 14 | Quality Evaluation, Provenance & Production Delivery | [Watch](https://www.youtube.com/watch?v=otXnM0u6m-s) (34:36) |  | [Guide and files](lecture-14/README.md) · [ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_14_Companion_Files.zip) (76 MB) |
+| 14 | Quality Evaluation, Provenance & Production Delivery | [Watch](https://www.youtube.com/watch?v=otXnM0u6m-s) (34:36) | [Lecture page](https://furkangozukara.com/videos/generative-ai-full-course-lecture-14-consistent-character-ai-video/) | [Guide and files](lecture-14/README.md) · [ZIP](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall/raw/refs/heads/main/downloads/Lecture_14_Companion_Files.zip) (76 MB) |
 
 ## How to use the repository
 
@@ -53,3 +53,10 @@ Download models and software from their linked publishers. The course's recorded
 - [SECourses Discord](https://discord.com/invite/software-engineering-courses-secourses-772774097734074388)
 
 For a setup question, include the command you ran, the first relevant error and the software versions. Remove passwords, access tokens, email addresses and other account details before sharing logs.
+
+<!-- other-courses:start -->
+## More full courses
+
+- **Blender Full Course**: [files on GitHub](https://github.com/FurkanGozukara/Blender-Full-Tutorial-Lecture-2026-2027) · [course page with written notes](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/) · [YouTube playlist](https://www.youtube.com/playlist?list=PLYUs-JVhJLWg)
+- **Software Engineering Full Course (slides in English and Turkish)**: [files on GitHub](https://github.com/FurkanGozukara/Software-Engineering-Full-Lecture-2026-2027-Fall) · [course page with written notes](https://furkangozukara.com/playlists/software-engineering-full-course-requirements-design-testing-delivery/) · [YouTube playlist](https://www.youtube.com/playlist?list=PLS3U3BEQ-9C0)
+<!-- other-courses:end -->
